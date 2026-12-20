@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "0.1",
+  "revision": "2026-12-20",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Application Cooperation Study",
   "elements": [
@@ -79,7 +79,7 @@
       "type": "DataObject",
       "name": "GAIA architecture model",
       "state": "Prototype",
-      "description": "Structured model with typed elements and relationships."
+      "description": "The validated local copy of the structured application architecture model used to generate diagrams and exchange XML."
     },
     {
       "id": "interpret",
@@ -92,8 +92,36 @@
       "id": "exchange",
       "type": "DataObject",
       "name": "ArchiMate exchange model",
-      "state": "Planned",
-      "description": "Future tool-independent exchange/import; not implemented."
+      "state": "Prototype",
+      "description": "Generated ArchiMate 3.1 Model Exchange XML; the baseline import into EA has been checked. Full conformance and general import/merge are not established."
+    },
+    {
+      "id": "maintain-model",
+      "type": "ApplicationFunction",
+      "name": "Maintain public model",
+      "state": "Configured",
+      "description": "GAIA prepares bounded, validated model revisions with stable identities and Git history."
+    },
+    {
+      "id": "github-model",
+      "type": "DataObject",
+      "name": "GitHub architecture model",
+      "state": "Verified",
+      "description": "The versioned public gaia-architecture.json model on GitHub."
+    },
+    {
+      "id": "sync-model",
+      "type": "ApplicationFunction",
+      "name": "Validate and sync model",
+      "state": "Configured",
+      "description": "Configured PHP pull from the public GitHub model, validating before atomic replacement; live synchronization not yet independently verified."
+    },
+    {
+      "id": "generate-diagrams",
+      "type": "ApplicationFunction",
+      "name": "Generate diagrams and XML",
+      "state": "Prototype",
+      "description": "The PHP renderer creates EA-style SVG views and ArchiMate Model Exchange XML directly from the validated model; locally tested."
     }
   ],
   "relationships": [
@@ -168,6 +196,59 @@
       "source": "interpret",
       "target": "exchange",
       "access": "read"
+    },
+    {
+      "id": "a12",
+      "type": "Assignment",
+      "source": "gaia",
+      "target": "maintain-model"
+    },
+    {
+      "id": "a13",
+      "type": "Access",
+      "source": "maintain-model",
+      "target": "github-model",
+      "access": "read-write"
+    },
+    {
+      "id": "a14",
+      "type": "Assignment",
+      "source": "sync",
+      "target": "sync-model"
+    },
+    {
+      "id": "a15",
+      "type": "Access",
+      "source": "sync-model",
+      "target": "github-model",
+      "access": "read"
+    },
+    {
+      "id": "a16",
+      "type": "Access",
+      "source": "sync-model",
+      "target": "model",
+      "access": "write"
+    },
+    {
+      "id": "a17",
+      "type": "Assignment",
+      "source": "lab",
+      "target": "generate-diagrams"
+    },
+    {
+      "id": "a18",
+      "type": "Access",
+      "source": "generate-diagrams",
+      "target": "model",
+      "access": "read"
+    },
+    {
+      "id": "a19",
+      "type": "Access",
+      "source": "generate-diagrams",
+      "target": "exchange",
+      "access": "write"
     }
   ],
   "views": [
@@ -206,6 +287,33 @@
         [
           "a10",
           "a11"
+        ]
+      ]
+    },
+    {
+      "id": "model-publication",
+      "title": "Model publication and generation",
+      "description": "GAIA maintains the public Git model. The configured sync worker retrieves and validates it; the Architecture Lab generates views and exchange XML.",
+      "paths": [
+        [
+          "a12",
+          "a13"
+        ],
+        [
+          "a14",
+          "a15"
+        ],
+        [
+          "a14",
+          "a16"
+        ],
+        [
+          "a17",
+          "a18"
+        ],
+        [
+          "a17",
+          "a19"
         ]
       ]
     }
