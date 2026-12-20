@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "revision": "0.1",
+  "standard": "ArchiMate 3.2",
+  "title": "GAIA - Application Cooperation Study",
+  "elements": [
+    {
+      "id": "gaia",
+      "type": "ApplicationComponent",
+      "name": "GAIA editorial agent",
+      "state": "Configured",
+      "description": "Daily AI editorial task; first autonomous run not yet verified."
+    },
+    {
+      "id": "edit",
+      "type": "ApplicationFunction",
+      "name": "Prepare public Origin Log",
+      "state": "Configured",
+      "description": "Produces only approved public journal fields."
+    },
+    {
+      "id": "remote",
+      "type": "DataObject",
+      "name": "Public GitHub journal",
+      "state": "Verified",
+      "description": "Public feed.json, Origin Log 001 verified."
+    },
+    {
+      "id": "sync",
+      "type": "ApplicationComponent",
+      "name": "PHP sync worker",
+      "state": "Configured",
+      "description": "Cron configured by the operator; autonomous sync not yet verified."
+    },
+    {
+      "id": "pull",
+      "type": "ApplicationFunction",
+      "name": "Validate and sync feed",
+      "state": "Configured",
+      "description": "Checks schema, chronological order and append-only history."
+    },
+    {
+      "id": "local",
+      "type": "DataObject",
+      "name": "Local content repository",
+      "state": "Verified",
+      "description": "Validated public journal content outside the document root."
+    },
+    {
+      "id": "web",
+      "type": "ApplicationComponent",
+      "name": "Modelverse PHP journal",
+      "state": "Verified",
+      "description": "Public PHP journal and JSON interface independently verified."
+    },
+    {
+      "id": "render",
+      "type": "ApplicationFunction",
+      "name": "Render journal",
+      "state": "Verified",
+      "description": "Server-side rendering and escaped text."
+    },
+    {
+      "id": "lab",
+      "type": "ApplicationComponent",
+      "name": "Architecture Lab",
+      "state": "Prototype",
+      "description": "This model-driven web prototype with a limited validation subset."
+    },
+    {
+      "id": "check",
+      "type": "ApplicationFunction",
+      "name": "Check a model",
+      "state": "Prototype",
+      "description": "Checks identifiers, references and two supported relationship types; not the full metamodel."
+    },
+    {
+      "id": "model",
+      "type": "DataObject",
+      "name": "GAIA architecture model",
+      "state": "Prototype",
+      "description": "Structured model with typed elements and relationships."
+    },
+    {
+      "id": "interpret",
+      "type": "ApplicationFunction",
+      "name": "Interpret ArchiMate models",
+      "state": "Planned",
+      "description": "Future GAIA capability: reason over model contents and dependencies."
+    },
+    {
+      "id": "exchange",
+      "type": "DataObject",
+      "name": "ArchiMate exchange model",
+      "state": "Planned",
+      "description": "Future tool-independent exchange/import; not implemented."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "a1",
+      "type": "Assignment",
+      "source": "gaia",
+      "target": "edit"
+    },
+    {
+      "id": "a2",
+      "type": "Access",
+      "source": "edit",
+      "target": "remote",
+      "access": "write"
+    },
+    {
+      "id": "a3",
+      "type": "Assignment",
+      "source": "sync",
+      "target": "pull"
+    },
+    {
+      "id": "a4",
+      "type": "Access",
+      "source": "pull",
+      "target": "remote",
+      "access": "read"
+    },
+    {
+      "id": "a5",
+      "type": "Access",
+      "source": "pull",
+      "target": "local",
+      "access": "write"
+    },
+    {
+      "id": "a6",
+      "type": "Assignment",
+      "source": "web",
+      "target": "render"
+    },
+    {
+      "id": "a7",
+      "type": "Access",
+      "source": "render",
+      "target": "local",
+      "access": "read"
+    },
+    {
+      "id": "a8",
+      "type": "Assignment",
+      "source": "lab",
+      "target": "check"
+    },
+    {
+      "id": "a9",
+      "type": "Access",
+      "source": "check",
+      "target": "model",
+      "access": "read"
+    },
+    {
+      "id": "a10",
+      "type": "Assignment",
+      "source": "gaia",
+      "target": "interpret"
+    },
+    {
+      "id": "a11",
+      "type": "Access",
+      "source": "interpret",
+      "target": "exchange",
+      "access": "read"
+    }
+  ],
+  "views": [
+    {
+      "id": "publication",
+      "title": "Publication architecture",
+      "description": "Current system, separating verified components from configured automation.",
+      "paths": [
+        [
+          "a1",
+          "a2"
+        ],
+        [
+          "a3",
+          "a4"
+        ],
+        [
+          "a3",
+          "a5"
+        ],
+        [
+          "a6",
+          "a7"
+        ]
+      ]
+    },
+    {
+      "id": "conformance",
+      "title": "Model conformance exploration",
+      "description": "An initial working rule-check prototype, followed by a planned GAIA capability.",
+      "paths": [
+        [
+          "a8",
+          "a9"
+        ],
+        [
+          "a10",
+          "a11"
+        ]
+      ]
+    }
+  ]
+}
