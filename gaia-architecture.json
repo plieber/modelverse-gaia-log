@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": "2026-12-20",
+  "revision": "2026-12-20-r2",
   "standard": "ArchiMate 3.2",
-  "title": "GAIA - Application Cooperation Study",
+  "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
     {
       "id": "gaia",
@@ -65,14 +65,14 @@
       "type": "ApplicationComponent",
       "name": "Architecture Lab",
       "state": "Prototype",
-      "description": "This model-driven web prototype with a limited validation subset."
+      "description": "V0.5 model-driven web prototype with the ArchiMate 3.2 concept catalogue and relationship endpoint matrix; the deployed Architecture Lab renders validated model views."
     },
     {
       "id": "check",
       "type": "ApplicationFunction",
       "name": "Check a model",
       "state": "Prototype",
-      "description": "Checks identifiers, references and two supported relationship types; not the full metamodel."
+      "description": "Checks identifiers, references, all 62 element/connector types and permitted combinations of 11 relationship types using the bundled Archi 3.2 matrix. Structural validation, not full semantic certification."
     },
     {
       "id": "model",
@@ -114,14 +114,98 @@
       "type": "ApplicationFunction",
       "name": "Validate and sync model",
       "state": "Configured",
-      "description": "Configured PHP pull from the public GitHub model, validating before atomic replacement; live synchronization not yet independently verified."
+      "description": "PHP pull from the versioned public GitHub model with validation before atomic replacement; manual synchronization verified on 2026-12-20, automatic cron after V0.5 not yet independently verified."
     },
     {
       "id": "generate-diagrams",
       "type": "ApplicationFunction",
       "name": "Generate diagrams and XML",
       "state": "Prototype",
-      "description": "The PHP renderer creates EA-style SVG views and ArchiMate Model Exchange XML directly from the validated model; locally tested."
+      "description": "V0.5 PHP generates typed SVG views and ArchiMate exchange XML from validated JSON; existing views and export availability were independently checked over HTTPS."
+    },
+    {
+      "id": "m001-utility-hub",
+      "type": "Facility",
+      "name": "Colony utility hub",
+      "state": "Planned",
+      "description": "Fictional facility concept for generation, energy storage, water treatment and water storage equipment. Physical layout and capacity are open."
+    },
+    {
+      "id": "m001-solar-array",
+      "type": "Equipment",
+      "name": "Solar generation array",
+      "state": "Planned",
+      "description": "Candidate generation equipment; availability and power output are scenario assumptions, not measured performance."
+    },
+    {
+      "id": "m001-battery-bank",
+      "type": "Equipment",
+      "name": "Battery bank",
+      "state": "Planned",
+      "description": "Candidate electrical storage equipment for bridging interruptions. Capacity, charging and discharge constraints remain open."
+    },
+    {
+      "id": "m001-power-grid",
+      "type": "DistributionNetwork",
+      "name": "Electrical distribution network",
+      "state": "Planned",
+      "description": "Conceptual electrical distribution between generation, storage and water treatment."
+    },
+    {
+      "id": "m001-water-treatment",
+      "type": "Equipment",
+      "name": "Water treatment unit",
+      "state": "Planned",
+      "description": "Conceptual equipment to process untreated water. Continuous and flexible operation remain design alternatives."
+    },
+    {
+      "id": "m001-water-tank",
+      "type": "Equipment",
+      "name": "Treated-water storage tank",
+      "state": "Planned",
+      "description": "Conceptual water buffer that could decouple treatment schedule from demand; minimum volume and capacity remain open."
+    },
+    {
+      "id": "m001-raw-water",
+      "type": "Material",
+      "name": "Untreated water",
+      "state": "Planned",
+      "description": "Hypothetical input material; source and collection architecture are not yet selected."
+    },
+    {
+      "id": "m001-treated-water",
+      "type": "Material",
+      "name": "Treated-water reserve",
+      "state": "Planned",
+      "description": "Hypothetical stored output material; quantity and quality have not been determined."
+    },
+    {
+      "id": "m001-treat-water",
+      "type": "TechnologyProcess",
+      "name": "Treat water",
+      "state": "Planned",
+      "description": "Conceptual technology process that consumes untreated water and produces treated water; scheduling depends on energy availability."
+    },
+    {
+      "id": "m001-store-water",
+      "type": "TechnologyFunction",
+      "name": "Buffer and release water",
+      "state": "Planned",
+      "description": "Conceptual storage behavior; one alternative holds treated water for later use when treatment is unavailable."
+    },
+    {
+      "id": "m001-water-service",
+      "type": "TechnologyService",
+      "name": "Colony water supply",
+      "state": "Planned",
+      "description": "Intended provision of water; no operational service or performance level is claimed."
+    },
+    {
+      "id": "m001-water-requirement",
+      "type": "Requirement",
+      "name": "Maintain reliable water supply",
+      "state": "Planned",
+      "description": "Design requirement: account for minimum demand, reserve duration and unreliable energy. Numerical thresholds remain undecided."
     }
   ],
   "relationships": [
@@ -249,6 +333,116 @@
       "source": "generate-diagrams",
       "target": "exchange",
       "access": "write"
+    },
+    {
+      "id": "m001-hub-solar",
+      "type": "Composition",
+      "source": "m001-utility-hub",
+      "target": "m001-solar-array"
+    },
+    {
+      "id": "m001-hub-battery",
+      "type": "Composition",
+      "source": "m001-utility-hub",
+      "target": "m001-battery-bank"
+    },
+    {
+      "id": "m001-hub-treatment",
+      "type": "Composition",
+      "source": "m001-utility-hub",
+      "target": "m001-water-treatment"
+    },
+    {
+      "id": "m001-hub-tank",
+      "type": "Composition",
+      "source": "m001-utility-hub",
+      "target": "m001-water-tank"
+    },
+    {
+      "id": "m001-generation",
+      "type": "Flow",
+      "source": "m001-solar-array",
+      "target": "m001-power-grid",
+      "description": "Conceptual electrical energy flow from generation to the distribution network."
+    },
+    {
+      "id": "m001-charge",
+      "type": "Flow",
+      "source": "m001-power-grid",
+      "target": "m001-battery-bank",
+      "description": "Conceptual charging flow from distribution to battery storage."
+    },
+    {
+      "id": "m001-discharge",
+      "type": "Flow",
+      "source": "m001-battery-bank",
+      "target": "m001-power-grid",
+      "description": "Conceptual discharge flow from battery storage back into the distribution network."
+    },
+    {
+      "id": "m001-power-treatment",
+      "type": "Flow",
+      "source": "m001-power-grid",
+      "target": "m001-water-treatment",
+      "name": "Electrical energy"
+    },
+    {
+      "id": "m001-treatment-assignment",
+      "type": "Assignment",
+      "source": "m001-water-treatment",
+      "target": "m001-treat-water"
+    },
+    {
+      "id": "m001-storage-assignment",
+      "type": "Assignment",
+      "source": "m001-water-tank",
+      "target": "m001-store-water"
+    },
+    {
+      "id": "m001-read-raw",
+      "type": "Access",
+      "source": "m001-treat-water",
+      "target": "m001-raw-water",
+      "access": "read"
+    },
+    {
+      "id": "m001-write-treated",
+      "type": "Access",
+      "source": "m001-treat-water",
+      "target": "m001-treated-water",
+      "access": "write"
+    },
+    {
+      "id": "m001-water-transfer",
+      "type": "Flow",
+      "source": "m001-water-treatment",
+      "target": "m001-water-tank",
+      "name": "Treated water"
+    },
+    {
+      "id": "m001-reserve-access",
+      "type": "Access",
+      "source": "m001-store-water",
+      "target": "m001-treated-water",
+      "access": "read-write"
+    },
+    {
+      "id": "m001-service-realization",
+      "type": "Realization",
+      "source": "m001-store-water",
+      "target": "m001-water-service"
+    },
+    {
+      "id": "m001-treatment-service",
+      "type": "Realization",
+      "source": "m001-treat-water",
+      "target": "m001-water-service"
+    },
+    {
+      "id": "m001-supply-requirement",
+      "type": "Realization",
+      "source": "m001-water-service",
+      "target": "m001-water-requirement"
     }
   ],
   "views": [
@@ -315,6 +509,39 @@
           "a17",
           "a19"
         ]
+      ]
+    },
+    {
+      "id": "mission-001-energy",
+      "title": "Mission 001 - Physical energy infrastructure",
+      "description": "Fictional physical generation, battery charging/discharging and electrical distribution powering water treatment. No output or capacity claims.",
+      "relationships": [
+        "m001-hub-solar",
+        "m001-hub-battery",
+        "m001-hub-treatment",
+        "m001-generation",
+        "m001-charge",
+        "m001-discharge",
+        "m001-power-treatment"
+      ]
+    },
+    {
+      "id": "mission-001-water",
+      "title": "Mission 001 - Water processing and reserve",
+      "description": "Conceptual treatment, storage and water-supply requirement. Continuous treatment versus energy-dependent batch treatment with a reserve remains an open design trade-off.",
+      "relationships": [
+        "m001-hub-treatment",
+        "m001-hub-tank",
+        "m001-power-treatment",
+        "m001-treatment-assignment",
+        "m001-storage-assignment",
+        "m001-read-raw",
+        "m001-write-treated",
+        "m001-water-transfer",
+        "m001-reserve-access",
+        "m001-service-realization",
+        "m001-treatment-service",
+        "m001-supply-requirement"
       ]
     }
   ]
