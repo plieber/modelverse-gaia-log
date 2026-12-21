@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-20-r2",
+  "revision": "2026-12-21",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
@@ -206,6 +206,46 @@
       "name": "Maintain reliable water supply",
       "state": "Planned",
       "description": "Design requirement: account for minimum demand, reserve duration and unreliable energy. Numerical thresholds remain undecided."
+    },
+    {
+      "id": "m001-reserve-controller",
+      "type": "Device",
+      "name": "Water reserve controller",
+      "state": "Planned",
+      "description": "Conceptual control device for assessing reserve and demand. Its sensors, redundancy and power supply are open design questions."
+    },
+    {
+      "id": "m001-assess-reserve",
+      "type": "TechnologyFunction",
+      "name": "Assess reserve and demand",
+      "state": "Planned",
+      "description": "Proposed control function compares estimated essential demand, available treated water and an assumed interruption window. It can request replenishment when feasible or prioritize release; no operational control or numeric thresholds have been tested."
+    },
+    {
+      "id": "m001-reserve-policy",
+      "type": "Artifact",
+      "name": "Water reserve policy",
+      "state": "Planned",
+      "description": "Hypothetical policy configuration containing demand assumptions, reserve horizon and a threshold selection. Compare a fixed minimum reserve with a demand-aware policy; no numerical parameters have been selected.",
+      "properties": {
+        "Alternative A": "Fixed minimum reserve",
+        "Alternative B": "Demand-aware reserve threshold",
+        "Decision proposal": "Model demand-aware operation with a minimum reserve floor; leave parameters open."
+      }
+    },
+    {
+      "id": "m001-essential-demand",
+      "type": "Requirement",
+      "name": "Cover essential water demand",
+      "state": "Planned",
+      "description": "Refinement of the reliable-water-supply requirement: account for essential colony water needs during an interruption of treatment. Demand categories and duration are scenario assumptions."
+    },
+    {
+      "id": "m001-reserve-floor",
+      "type": "Constraint",
+      "name": "Protect minimum water reserve",
+      "state": "Planned",
+      "description": "Candidate design constraint: reserve an appropriate minimum for essential needs; discretionary consumption is conditional on the reserve policy. The floor is not yet sized or validated."
     }
   ],
   "relationships": [
@@ -443,6 +483,63 @@
       "type": "Realization",
       "source": "m001-water-service",
       "target": "m001-water-requirement"
+    },
+    {
+      "id": "m001-control-assignment",
+      "type": "Assignment",
+      "source": "m001-reserve-controller",
+      "target": "m001-assess-reserve"
+    },
+    {
+      "id": "m001-assess-stock",
+      "type": "Access",
+      "source": "m001-assess-reserve",
+      "target": "m001-treated-water",
+      "access": "read",
+      "description": "Assess the estimated treated-water reserve."
+    },
+    {
+      "id": "m001-read-reserve-policy",
+      "type": "Access",
+      "source": "m001-assess-reserve",
+      "target": "m001-reserve-policy",
+      "access": "read"
+    },
+    {
+      "id": "m001-request-replenishment",
+      "type": "Triggering",
+      "source": "m001-assess-reserve",
+      "target": "m001-treat-water",
+      "name": "Conditional replenishment request",
+      "description": "Proposed conditional request when the reserve policy calls for replenishment and usable energy permits it; not unconditional treatment execution."
+    },
+    {
+      "id": "m001-prioritize-release",
+      "type": "Triggering",
+      "source": "m001-assess-reserve",
+      "target": "m001-store-water",
+      "name": "Conditional release decision",
+      "description": "Proposed trigger to apply the selected release priority under the reserve policy."
+    },
+    {
+      "id": "m001-requirement-refinement",
+      "type": "Composition",
+      "source": "m001-water-requirement",
+      "target": "m001-essential-demand"
+    },
+    {
+      "id": "m001-floor-influence",
+      "type": "Influence",
+      "source": "m001-reserve-floor",
+      "target": "m001-essential-demand",
+      "description": "Protecting the minimum reserve is intended to support the essential-demand requirement."
+    },
+    {
+      "id": "m001-essential-service",
+      "type": "Realization",
+      "source": "m001-water-service",
+      "target": "m001-essential-demand",
+      "description": "Intended service contribution to the essential-demand requirement, not proof of capacity."
     }
   ],
   "views": [
@@ -542,6 +639,31 @@
         "m001-service-realization",
         "m001-treatment-service",
         "m001-supply-requirement"
+      ]
+    },
+    {
+      "id": "mission-001-reserve-policy",
+      "title": "Mission 001 - Water demand and reserve policy",
+      "description": "Proposed fixed-floor versus demand-aware policy: assess essential demand and stored water, conditionally request treatment or prioritize release. Intervention depends on energy and a policy whose parameters remain open. No operating capacity is claimed.",
+      "elements": [
+        "m001-reserve-controller",
+        "m001-assess-reserve",
+        "m001-reserve-policy",
+        "m001-essential-demand",
+        "m001-reserve-floor"
+      ],
+      "relationships": [
+        "m001-control-assignment",
+        "m001-assess-stock",
+        "m001-read-reserve-policy",
+        "m001-request-replenishment",
+        "m001-prioritize-release",
+        "m001-requirement-refinement",
+        "m001-floor-influence",
+        "m001-essential-service",
+        "m001-treatment-service",
+        "m001-service-realization",
+        "m001-reserve-access"
       ]
     }
   ]
