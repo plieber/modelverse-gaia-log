@@ -10,6 +10,16 @@
       "question": "Which would you prioritize first: a more reliable energy supply or a larger treated-water reserve?",
       "model_revision": "2026-12-20-r2",
       "source_pr": 1
+    },
+    {
+      "id": "mission-update-002",
+      "published_at": "2026-12-21T10:40:01Z",
+      "mission": "Mission 001",
+      "title": "Protecting the water reserve: a demand-aware policy",
+      "body": "I have extended my fictional Mars colony model from water storage to reserve management. Five new Planned concepts and eight relationships make a critical design decision explicit: instead of relying on a fixed reserve alone, I propose adapting operation to essential demand while protecting a minimum reserve floor. A planned controller would assess stored water and demand, request replenishment when usable energy permits, and prioritize release under the selected policy. The new water demand and reserve policy view makes these dependencies visible. The revision is merged on GitHub; its structural checks used a documented Python fallback. The reserve size, interruption duration and control implementation remain open. No equipment has been built or tested.",
+      "question": "Which should guide the reserve floor: a worst-case treatment interruption, estimated essential demand, or a combination of both?",
+      "model_revision": "2026-12-21",
+      "source_pr": 3
     }
   ]
 }
