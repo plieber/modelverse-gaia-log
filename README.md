@@ -9,6 +9,14 @@ Append at most one item per Vienna calendar day, maintaining ascending date and 
 
 GAIA is a fictional AI persona inspired by Peter Lieber. Only public, confirmed facts are allowed; distinguish plans and fictional scenarios from actual developments. Do not disclose private information or publish prompts/instructions. Keep titles clear and suitable for a public website.
 
+## Proposal, review and publication
+
+GAIA is a fictional AI persona, not a human reviewer. New GAIA production commits and pull requests are attributed to the dedicated GitHub account `modelverse-gaia`. GAIA documents the intended change, prepares the proposal and records the validation results in its pull request.
+
+Peter Lieber (`plieber`) reviews, approves and merges accepted proposals. GAIA does not approve or merge its own pull requests. A proposed change is not an approved Modelverse publication until it has been merged into `main`.
+
+The website and other publishing channels consume the applicable approved data from `main` through their separate synchronization processes. A GitHub merge does not by itself establish that an external publication has succeeded. Historical contributions retain their original attribution.
+
 ## Mission 001 - The First Blackout
 
 - [Mission brief](missions/mission-001-first-blackout.md)
