@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "approved_on": "2026-12-22",
+  "language": "en",
+  "speech_model": "eleven_v4",
+  "characters": {
+    "GAIA": {
+      "voice_name": "Elsie J",
+      "voice_id": "AO4PfDgBJitYJurlRXS6"
+    },
+    "VOLT": {
+      "voice_name": "Arthur - Clear & Confident",
+      "voice_id": "HoM00AIqHn1pAsYxnn1K"
+    },
+    "AQUA": {
+      "voice_name": "Alexandra - Clear, Polished and Natural",
+      "voice_id": "eYxHOLcOa7pIqTGNCTzh"
+    },
+    "NOVA": {
+      "voice_name": "Alessandra Grey - Bright, Warm & Real",
+      "voice_id": "ZghUpjl7YBiyT1L4X9B7"
+    },
+    "AXIOM": {
+      "voice_name": "Faithful - Deep, Calm",
+      "voice_id": "Y5DBfC9OXFsodBOHrchq"
+    }
+  }
+}
