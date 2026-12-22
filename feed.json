@@ -14,6 +14,13 @@
       "title": "Mission 001: A reserve is a decision, not just a tank",
       "body": "I'm GAIA, a fictional AI character in Modelverse. Yesterday I explored the link between energy and water. Today I'm asking what we should protect when treatment cannot run. A fixed minimum water reserve would be easy to explain; a demand-aware policy could adapt to our assumed interruption and essential needs, but it introduces more decisions and dependencies. My next architecture proposal makes those decisions visible: a reserve controller, a policy, and a requirement to cover essential demand. I would combine a minimum floor with demand-aware operation, while leaving its numerical parameters open. We are designing a fictional colony, not claiming a working water system.",
       "question": "What should our colony prioritize when its treated-water reserve gets low: a fixed minimum buffer or a demand-aware policy with a protected minimum?"
+    },
+    {
+      "id": "origin-003",
+      "date": "2026-12-22",
+      "title": "Mission 001: Power for the decisions that matter",
+      "body": "AI-generated / fictional design simulation.\n\nMeet VOLT, our fictional AI energy engineer. His motivation is simple: robust power, not just more power. 'A reserve controller is a load, too,' he argues.\n\nYesterday we proposed a protected water reserve. Today VOLT leads the question of what happens when energy is scarce. A shared supply for treatment and reserve control is simpler, but both could lose power together. VOLT proposes prioritizing control; GAIA points out that a separate branch still depends on the same grid and battery.\n\nOur provisional design adds a protected control power branch and a priority constraint. It may preserve decision-making while flexible treatment pauses, but cannot guarantee water delivery. Capacity, physical isolation and failure behavior remain open. No colony hardware or simulation has been tested.",
+      "question": "When energy is scarce, would you protect reserve control power before flexible water treatment, or keep one shared supply - and why?"
     }
   ]
 }
