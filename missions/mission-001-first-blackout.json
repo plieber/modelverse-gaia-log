@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "mission_id": "M001-BLACKOUT",
+  "title": "Mission 001 - The First Blackout",
+  "fictional": true,
+  "status": "PLANNED",
+  "start_date": "2026-12-23",
+  "baseline_model_revision": "2026-12-22",
+  "scenario_seed": {
+    "virtual_residents": 10,
+    "duration_hours": 72,
+    "step_hours": 1,
+    "initial_battery_percent": 100,
+    "initial_water_reserve_percent": 100,
+    "solar_generation_eu_per_hour": 0,
+    "units": {
+      "energy": "EU (fictional game units)",
+      "water": "WU (fictional game units)"
+    },
+    "cases": [
+      "zero_generation_grid_available",
+      "zero_generation_shared_upstream_failure"
+    ],
+    "variants": [
+      "A_shared_supply",
+      "B_control_priority",
+      "C_independent_essential_supply"
+    ]
+  },
+  "scenario_versions": [],
+  "runs": [],
+  "decisions": []
+}
