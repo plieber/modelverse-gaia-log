@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-21",
+  "revision": "2026-12-22",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
@@ -246,6 +246,20 @@
       "name": "Protect minimum water reserve",
       "state": "Planned",
       "description": "Candidate design constraint: reserve an appropriate minimum for essential needs; discretionary consumption is conditional on the reserve policy. The floor is not yet sized or validated."
+    },
+    {
+      "id": "m001-control-power-branch",
+      "type": "DistributionNetwork",
+      "name": "Protected control power branch",
+      "state": "Planned",
+      "description": "Proposed logical distribution branch for reserve control, with priority over flexible treatment when power is scarce. Shared upstream grid and battery remain common dependencies; physical separation, capacity and protection are not established."
+    },
+    {
+      "id": "m001-control-power-priority",
+      "type": "Constraint",
+      "name": "Preserve essential control power",
+      "state": "Planned",
+      "description": "Proposed priority constraint: retain power for reserve assessment and release decisions before discretionary treatment loads, subject to availability and essential-supply needs. No electrical ratings or guaranteed operation are assumed."
     }
   ],
   "relationships": [
@@ -540,6 +554,35 @@
       "source": "m001-water-service",
       "target": "m001-essential-demand",
       "description": "Intended service contribution to the essential-demand requirement, not proof of capacity."
+    },
+    {
+      "id": "m001-grid-control-branch",
+      "type": "Flow",
+      "source": "m001-power-grid",
+      "target": "m001-control-power-branch",
+      "name": "Priority electrical supply",
+      "description": "Conceptual supply from the shared grid; no independent energy source is implied."
+    },
+    {
+      "id": "m001-control-branch-device",
+      "type": "Flow",
+      "source": "m001-control-power-branch",
+      "target": "m001-reserve-controller",
+      "name": "Control power"
+    },
+    {
+      "id": "m001-priority-branch",
+      "type": "Association",
+      "source": "m001-control-power-priority",
+      "target": "m001-control-power-branch",
+      "description": "The proposed branch is subject to the priority constraint."
+    },
+    {
+      "id": "m001-priority-essential",
+      "type": "Influence",
+      "source": "m001-control-power-priority",
+      "target": "m001-essential-demand",
+      "description": "Keeping reserve assessment available is intended to support essential water demand; it does not guarantee delivery."
     }
   ],
   "views": [
@@ -664,6 +707,23 @@
         "m001-treatment-service",
         "m001-service-realization",
         "m001-reserve-access"
+      ]
+    },
+    {
+      "id": "mission-001-control-power",
+      "title": "Mission 001 - Protect reserve control power",
+      "description": "Provisional comparison: shared upstream energy supply, proposed priority branch for water reserve control and flexible treatment path. No independent backup or sized protection is implied.",
+      "relationships": [
+        "m001-generation",
+        "m001-discharge",
+        "m001-power-treatment",
+        "m001-grid-control-branch",
+        "m001-control-branch-device",
+        "m001-priority-branch",
+        "m001-priority-essential",
+        "m001-control-assignment",
+        "m001-prioritize-release",
+        "m001-request-replenishment"
       ]
     }
   ]

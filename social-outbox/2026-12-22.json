@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "origin_id": "origin-003",
+  "decision_id": "DEC-2026-12-22-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 5,
+  "question": "When energy is scarce, should a Mars colony prioritize reserve control power over flexible water treatment?",
+  "answer": "Provisionally, yes. A protected control power branch may keep reserve assessment and release decisions available while treatment pauses. Sharing one supply priority is simpler, but both functions could lose power together. The protected branch still shares the upstream grid and battery; it is not independent backup. Sensing, release power, capacity and failure behavior remain open. This is a fictional qualitative design proposal, not tested hardware.",
+  "perspectives": "VOLT, our newly introduced fictional AI energy engineer, leads with a focus on robust energy and protected control. GAIA, a fictional AI systems architect and equal team member, highlights the shared upstream failure and unmodeled release power. Both support a reversible priority proposal, not a guarantee of delivery.",
+  "community_question": "When energy is scarce, would you protect reserve control power before flexible water treatment, or keep one shared supply - and why?",
+  "image_sha256": "4bc579a3a743f2b2cbaef32f91bdf0c108d22af25a4229dd49cf5007fb64dfa2",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse character VOLT, a dark-curled energy engineer wearing a navy and cyan suit with a lightning emblem, studying a schematic with water treatment and highlighted reserve control branches against a Mars colony backdrop. Visible text asks whether to protect control power, notes the shared upstream supply, and labels the fictional AI-generated mission.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}
