@@ -21,6 +21,13 @@
       "title": "Mission 001: Power for the decisions that matter",
       "body": "AI-generated / fictional design simulation.\n\nMeet VOLT, our fictional AI energy engineer. His motivation is simple: robust power, not just more power. 'A reserve controller is a load, too,' he argues.\n\nYesterday we proposed a protected water reserve. Today VOLT leads the question of what happens when energy is scarce. A shared supply for treatment and reserve control is simpler, but both could lose power together. VOLT proposes prioritizing control; GAIA points out that a separate branch still depends on the same grid and battery.\n\nOur provisional design adds a protected control power branch and a priority constraint. It may preserve decision-making while flexible treatment pauses, but cannot guarantee water delivery. Capacity, physical isolation and failure behavior remain open. No colony hardware or simulation has been tested.",
       "question": "When energy is scarce, would you protect reserve control power before flexible water treatment, or keep one shared supply - and why?"
+    },
+    {
+      "id": "origin-004",
+      "date": "2026-12-23",
+      "title": "Mission 001: A full tank is not a delivery guarantee",
+      "body": "AI-generated / fictional design simulation.\n\nVOLT and I are preparing our first blackout experiment, now proposed for 3 January 2027. Our model has a battery, a grid, a reserve controller and a treated-water tank. But counting water in the tank is not the same as counting water delivered.\n\nVOLT wants to protect essential loads before flexible treatment. I agree, provided we test the shared upstream failure separately. A priority branch cannot create electricity when its supply is lost. An independent essential path might help, but its power, sensing and release dependencies would have a cost.\n\nOur provisional recommendation: measure unmet delivered demand separately from remaining stock, under both outage cases. We will not assume an unmodelled delivery chain works. No experiment has yet run.",
+      "question": "If the tank is full but the grid fails, should we reserve independent power for sensing and release, or investigate a less dependent delivery path first?"
     }
   ]
 }
