@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-22",
+  "revision": "2026-12-23",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
@@ -8,8 +8,8 @@
       "id": "gaia",
       "type": "ApplicationComponent",
       "name": "GAIA editorial agent",
-      "state": "Configured",
-      "description": "Daily AI editorial task; first autonomous run not yet verified."
+      "state": "Verified",
+      "description": "Daily AI editorial task; autonomous Origin Log publication confirmed by the operator on 2026-12-23. Origin Log 004 independently verified on the live website and GitHub main."
     },
     {
       "id": "edit",
@@ -29,8 +29,8 @@
       "id": "sync",
       "type": "ApplicationComponent",
       "name": "PHP sync worker",
-      "state": "Configured",
-      "description": "Cron configured by the operator; autonomous sync not yet verified."
+      "state": "Verified",
+      "description": "Cron-driven PHP synchronization confirmed by the operator on 2026-12-23; current Origin Log, Mission Log and architecture revision independently matched to GitHub main."
     },
     {
       "id": "pull",
@@ -113,8 +113,8 @@
       "id": "sync-model",
       "type": "ApplicationFunction",
       "name": "Validate and sync model",
-      "state": "Configured",
-      "description": "PHP pull from the versioned public GitHub model with validation before atomic replacement; manual synchronization verified on 2026-12-20, automatic cron after V0.5 not yet independently verified."
+      "state": "Verified",
+      "description": "PHP pull from the versioned public GitHub model with validation before atomic replacement; autonomous synchronization confirmed by the operator on 2026-12-23. The live model revision 2026-12-22 matched GitHub main before this verification update."
     },
     {
       "id": "generate-diagrams",
