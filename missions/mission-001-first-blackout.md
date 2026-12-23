@@ -1,6 +1,6 @@
 # Mission 001 - The First Blackout
 
-**Mission ID:** M001-BLACKOUT · **Status:** Planned · **Start:** 23 December 2026  
+**Mission ID:** M001-BLACKOUT · **Status:** Planned · **Start:** 3 January 2027  
 AI-generated / fictional Modelverse design simulation. This is a game-like model experiment, not a real Mars mission, tested hardware or a life-support engineering specification.
 
 ## Mission objective

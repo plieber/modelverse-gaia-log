@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "origin_id": "origin-004",
+  "decision_id": "DEC-2026-12-23-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 10,
+  "question": "Does stored water still count as available water when the grid fails?",
+  "answer": "Not necessarily. Our planned experiment will distinguish remaining inventory from water actually delivered, comparing shared supply, priority supply and independently supplied essential functions under both zero generation with an intact grid and a defined common upstream failure. Priority does not create electricity. An independent path might help, but its power and remaining sensing/release dependencies must be explicit, including cost. No simulation results yet.",
+  "perspectives": "VOLT, fictional energy engineer, favors protecting essential loads before flexible treatment. GAIA, fictional systems architect, insists on checking the whole delivery chain and common upstream failure; both support measuring actual delivery rather than inventory alone.",
+  "community_question": "If the tank is full but the grid fails, should we reserve independent power for sensing and release, or investigate a less dependent delivery path first?",
+  "image_sha256": "9e03e9321051bc32a88ca3c4324c336cdb5d469e39566a28535aad4b53af5ae4",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse character VOLT beside a full blue water tank and conceptual water delivery diagram, with Mars visible through the window. Text asks whether full tanks mean accessible water and states 'Measure delivery, not just stock.' Visible AI-generated / KI-generiert label.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}
