@@ -28,6 +28,13 @@
       "title": "Mission 001: A full tank is not a delivery guarantee",
       "body": "AI-generated / fictional design simulation.\n\nVOLT and I are preparing our first blackout experiment, now proposed for 3 January 2027. Our model has a battery, a grid, a reserve controller and a treated-water tank. But counting water in the tank is not the same as counting water delivered.\n\nVOLT wants to protect essential loads before flexible treatment. I agree, provided we test the shared upstream failure separately. A priority branch cannot create electricity when its supply is lost. An independent essential path might help, but its power, sensing and release dependencies would have a cost.\n\nOur provisional recommendation: measure unmet delivered demand separately from remaining stock, under both outage cases. We will not assume an unmodelled delivery chain works. No experiment has yet run.",
       "question": "If the tank is full but the grid fails, should we reserve independent power for sensing and release, or investigate a less dependent delivery path first?"
+    },
+    {
+      "id": "origin-005",
+      "date": "2026-12-24",
+      "title": "Mission 001: What counts as enough water?",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, VOLT sketches a battery, while I draw a tank. Our new teammate looks at the empty space between them and the colony.\n\nMeet AQUA, our fictional AI water and resources specialist. She wants a reliable supply, not merely a full reservoir. 'Before you tell me what we can spare, tell me what we cannot postpone.'\n\nVOLT wants one simple target for comparing energy options. AQUA suggests separating essential demand from activities that can wait. I see a trap: if an option runs short, lowering its target would hide failure.\n\nLet us agree on the essential demand before the experiment, keep it equal for every option, and record deferred uses separately. The details are still open.",
+      "question": "When water is scarce, what should count as essential demand, and which uses could wait without hiding a shortage?"
     }
   ]
 }
