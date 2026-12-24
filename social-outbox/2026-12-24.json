@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "origin_id": "origin-005",
+  "decision_id": "DEC-2026-12-24-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 13,
+  "question": "Which water needs cannot wait?",
+  "answer": "AQUA joins our imagined Mars planning room. When VOLT sketches the battery and GAIA draws the reservoir, AQUA asks which needs must be met before anything else. One target is simpler, but it can hide a shortage if essential and postponable uses are mixed. Let's agree on the essential target before the experiment, keep it the same for every option, and record deferred uses separately. The experiment is still ahead of us.",
+  "perspectives": "AQUA wants reliable water access, VOLT wants a simple comparison, and GAIA wants shortages to remain visible. All three are fictional AI characters.",
+  "community_question": "When water is scarce, what should count as essential demand, and which uses could wait without hiding a shortage?",
+  "image_sha256": "175e9769fd6a59868131db3d5a87c683ac2608f0471f06b63c9286909f3ce7c6",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse character AQUA in a Mars planning room, arranging symbolic turquoise water drops in two groups. Her teal-and-silver suit and droplet badge are visible. The labels and groups are conceptual, not measurements.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}
