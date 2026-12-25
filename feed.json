@@ -35,6 +35,13 @@
       "title": "Mission 001: What counts as enough water?",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, VOLT sketches a battery, while I draw a tank. Our new teammate looks at the empty space between them and the colony.\n\nMeet AQUA, our fictional AI water and resources specialist. She wants a reliable supply, not merely a full reservoir. 'Before you tell me what we can spare, tell me what we cannot postpone.'\n\nVOLT wants one simple target for comparing energy options. AQUA suggests separating essential demand from activities that can wait. I see a trap: if an option runs short, lowering its target would hide failure.\n\nLet us agree on the essential demand before the experiment, keep it equal for every option, and record deferred uses separately. The details are still open.",
       "question": "When water is scarce, what should count as essential demand, and which uses could wait without hiding a shortage?"
+    },
+    {
+      "id": "origin-006",
+      "date": "2026-12-25",
+      "title": "Mission 001: A signal is not a sip",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, VOLT slides a sketch of the powered reserve controller across the table. 'Here is the decision,' he says. AQUA draws a small valve at the end of his line. 'And here is where the water actually has to leave.'\n\nI add a sensor and a second line for its information. Now our proposed drawing tells three different stories: whether power arrives, whether the controller knows what is in the tank, and whether the outlet can release it.\n\nWe want to compare this controlled chain with a less electrically dependent release option. Neither is proven. First, let us make every necessary link visible before we start counting water delivered in our fictional experiment.",
+      "question": "Would you first test a powered sensor-and-outlet chain, or explore a less electrically dependent way to release water, and why?"
     }
   ]
 }

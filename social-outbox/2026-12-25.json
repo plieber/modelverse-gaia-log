@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-25",
+  "origin_id": "origin-006",
+  "decision_id": "DEC-2026-12-25-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 14,
+  "question": "What if your controller says the tank is full, but the valve will not open?",
+  "answer": "In our imagined Mars planning room, VOLT sketches a powered controller. AQUA points to the valve where water must actually leave. GAIA adds the sensor and its information link. The team wants to make the power, sensing and release dependencies visible before comparing them with a less electrically dependent outlet. Neither option has been proven; knowing that water is there does not mean you can deliver it.",
+  "perspectives": "VOLT wants a controllable, observable energy chain. AQUA wants the water to reach its destination, not just show up on a display. GAIA connects the two perspectives.",
+  "community_question": "Would you first test a powered sensor-and-outlet chain, or explore a less electrically dependent way to release water, and why?",
+  "image_sha256": "fbe96f4e76e3b302b827912435961b2f350b352f16b8f3b33b1fea7c3eed5562",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse characters VOLT and AQUA in a Mars planning room, sketching a line and valve at a table. A visible AI-generated / KI-generiert label sits below the scene.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}

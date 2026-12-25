@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-23",
+  "revision": "2026-12-25",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
@@ -260,6 +260,20 @@
       "name": "Preserve essential control power",
       "state": "Planned",
       "description": "Proposed priority constraint: retain power for reserve assessment and release decisions before discretionary treatment loads, subject to availability and essential-supply needs. No electrical ratings or guaranteed operation are assumed."
+    },
+    {
+      "id": "m001-reserve-sensor",
+      "type": "Device",
+      "name": "Candidate reserve sensor",
+      "state": "Planned",
+      "description": "Proposed powered sensing device for the controlled delivery candidate, providing reserve information to the controller. Sensing method, energy cost, accuracy and behavior during faults remain assumptions."
+    },
+    {
+      "id": "m001-release-actuator",
+      "type": "Equipment",
+      "name": "Candidate controlled water outlet",
+      "state": "Planned",
+      "description": "Proposed powered release mechanism for the controlled delivery candidate. It supports the release portion of reserve storage behavior; physical actuation, capacity, failure position and downstream distribution remain unverified."
     }
   ],
   "relationships": [
@@ -583,6 +597,62 @@
       "source": "m001-control-power-priority",
       "target": "m001-essential-demand",
       "description": "Keeping reserve assessment available is intended to support essential water demand; it does not guarantee delivery."
+    },
+    {
+      "id": "m001-sensor-tank",
+      "type": "Association",
+      "source": "m001-reserve-sensor",
+      "target": "m001-water-tank",
+      "name": "Reserve sensing boundary",
+      "description": "Candidate sensor observes the treated-water reserve; no measurement accuracy is established."
+    },
+    {
+      "id": "m001-branch-sensor-power",
+      "type": "Flow",
+      "source": "m001-control-power-branch",
+      "target": "m001-reserve-sensor",
+      "name": "Sensing power",
+      "description": "Candidate powered sensor shares the upstream grid in variant B."
+    },
+    {
+      "id": "m001-sensor-control-data",
+      "type": "Flow",
+      "source": "m001-reserve-sensor",
+      "target": "m001-reserve-controller",
+      "name": "Reserve information",
+      "description": "Candidate information flow; availability during an interruption is an open assumption."
+    },
+    {
+      "id": "m001-branch-release-power",
+      "type": "Flow",
+      "source": "m001-control-power-branch",
+      "target": "m001-release-actuator",
+      "name": "Release power",
+      "description": "Proposed actuator load in the shared-upstream priority candidate; energy cost remains open."
+    },
+    {
+      "id": "m001-control-release-command",
+      "type": "Flow",
+      "source": "m001-reserve-controller",
+      "target": "m001-release-actuator",
+      "name": "Release command",
+      "description": "Proposed control signal, not evidence that water flows or the required outlet can act."
+    },
+    {
+      "id": "m001-tank-release-water",
+      "type": "Flow",
+      "source": "m001-water-tank",
+      "target": "m001-release-actuator",
+      "name": "Water at candidate outlet",
+      "description": "Conceptual physical flow from reserve to outlet; downstream delivery remains a gap."
+    },
+    {
+      "id": "m001-release-support",
+      "type": "Serving",
+      "source": "m001-release-actuator",
+      "target": "m001-store-water",
+      "name": "Support controlled release",
+      "description": "Candidate mechanism supports release behavior; this is not a guarantee of essential service."
     }
   ],
   "views": [
@@ -724,6 +794,29 @@
         "m001-control-assignment",
         "m001-prioritize-release",
         "m001-request-replenishment"
+      ]
+    },
+    {
+      "id": "mission-001-delivery-chain",
+      "title": "Mission 001 - Candidate essential water delivery chain",
+      "description": "Proposed shared-upstream priority candidate (B): distinguish power to sensing/control/release, information and water at the outlet. The model exposes dependencies but does not establish physical independence, sufficient capacity or downstream delivery.",
+      "relationships": [
+        "m001-discharge",
+        "m001-grid-control-branch",
+        "m001-control-branch-device",
+        "m001-control-assignment",
+        "m001-prioritize-release",
+        "m001-storage-assignment",
+        "m001-reserve-access",
+        "m001-service-realization",
+        "m001-essential-service",
+        "m001-sensor-tank",
+        "m001-branch-sensor-power",
+        "m001-sensor-control-data",
+        "m001-branch-release-power",
+        "m001-control-release-command",
+        "m001-tank-release-water",
+        "m001-release-support"
       ]
     }
   ]
