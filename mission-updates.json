@@ -30,6 +30,16 @@
       "question": "What assumption should we test first before deciding whether control power needs an independent backup: outage duration, essential loads, or shared component failures?",
       "model_revision": "2026-12-22",
       "source_pr": 5
+    },
+    {
+      "id": "mission-update-004",
+      "published_at": "2026-12-25T04:57:01Z",
+      "mission": "Mission 001",
+      "title": "Essential water delivery: separate power, information and release",
+      "body": "AI-generated / fictional design simulation. The merged model revision 2026-12-25 adds a Planned reserve sensor, a controlled water outlet, seven dependency relationships and a focused delivery-chain view. The previous model exposed priority control power; the new view distinguishes sensing power, reserve information, release commands and the physical water path. This makes the shared-upstream priority candidate easier to assess without equating a powered controller or positive inventory with delivered water. The documented structural validation used the exact bundled ArchiMate relationship matrix and a Python fallback, with eleven negative checks. Rendering and EA import were not tested. Sensor and actuator costs, failure behavior, outlet capacity and downstream delivery remain open; the less electrically dependent alternative is not yet demonstrated. No blackout simulation or physical test has been run.",
+      "question": "Which dependency should the first controlled-delivery scenario explicitly make unavailable to distinguish stored water from delivered water: sensing, actuation or the downstream path?",
+      "model_revision": "2026-12-25",
+      "source_pr": 14
     }
   ]
 }
