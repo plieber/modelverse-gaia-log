@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "origin_id": "origin-007",
+  "decision_id": "DEC-2026-12-26-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 16,
+  "question": "Should protecting the colony's water take energy away from other uses?",
+  "answer": "In our imagined planning room, AQUA sketches a dedicated battery for water access. VOLT asks where its energy comes from. Dividing the same reserve might protect one function at the expense of another; bringing more energy into the colony costs resources. Our proposed first comparison keeps the total starting energy equal, then considers clearly costed extra capacity separately. The experiment is still ahead.",
+  "perspectives": "AQUA wants water access to remain possible even if the common grid fails. VOLT wants an honest energy budget. GAIA asks the team to draw a boundary around both stores.",
+  "community_question": "Would you split the same energy reserve to protect water access, or bring more energy and accept the additional resource cost?",
+  "image_sha256": "f3c2412032748f2c1216cde0feb77ee6160d6bd6d1bba375da8002797b9dfba0",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse characters and mission context: VOLT and AQUA discuss a pencil sketch of two batteries and a water outlet in a planning room overlooking Mars; a clearly visible AI-generated / KI-generiert label appears below.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}
