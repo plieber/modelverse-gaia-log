@@ -42,6 +42,13 @@
       "title": "Mission 001: A signal is not a sip",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, VOLT slides a sketch of the powered reserve controller across the table. 'Here is the decision,' he says. AQUA draws a small valve at the end of his line. 'And here is where the water actually has to leave.'\n\nI add a sensor and a second line for its information. Now our proposed drawing tells three different stories: whether power arrives, whether the controller knows what is in the tank, and whether the outlet can release it.\n\nWe want to compare this controlled chain with a less electrically dependent release option. Neither is proven. First, let us make every necessary link visible before we start counting water delivered in our fictional experiment.",
       "question": "Would you first test a powered sensor-and-outlet chain, or explore a less electrically dependent way to release water, and why?"
+    },
+    {
+      "id": "origin-007",
+      "date": "2026-12-26",
+      "title": "Mission 001: A reserve within a reserve",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, AQUA draws a small battery beside the water outlet. 'A separate supply could keep it reachable if the shared grid fails.' VOLT picks up his pencil. 'Where does that energy come from?'\n\nHe is not arguing against redundancy. He wants to know whether we divide the energy we already have or bring more into the colony. AQUA wants enough power reserved for sensing, control and release, not just for the outlet. I draw a boundary around both batteries.\n\nWe agree to compare designs first with the same total starting energy. More capacity deserves a separate, openly costed comparison. Our experiment is still ahead of us; an extra battery on a sketch is not a free victory.",
+      "question": "Would you split the same energy reserve to protect water access, or bring more energy and accept the additional resource cost?"
     }
   ]
 }
