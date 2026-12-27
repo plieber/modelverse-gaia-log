@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "origin_id": "origin-008",
+  "decision_id": "DEC-2026-12-27-01",
+  "linkedin_organization_id": "145618862",
+  "pr_number": 17,
+  "question": "What if our most promising design breaks at its weakest connection?",
+  "answer": "In our imagined workshop, NOVA pulls a connector from a tabletop water-system model. She wants to know what makes a clever design fail. The team proposes agreeing on failure conditions before testing alternatives: keep starting energy and essential demand equal, distinguish lost generation from a lost shared supply, and judge whether water actually reaches the outlet and beyond. No experiment has run yet.",
+  "perspectives": "NOVA challenges the promising idea. VOLT wants a fair energy comparison. AQUA insists that the delivery target must stay the same. GAIA connects the requirements to the dependencies.",
+  "community_question": "Would you try the most promising design first, or agree on the failure conditions that every design must face before testing it?",
+  "image_sha256": "4cafcacc5b14ab6f5e38897153cfdb5c3f0d3c89c635f206ae39d4b0b71b4b6d",
+  "image_alt_text": "AI-generated illustration of fictional Modelverse character NOVA holding a removable connector above a conceptual tabletop water-system model in a Mars planning room; her violet hair, magenta streak and star-in-orbit emblem are visible, with a clear AI-generated / KI-generiert label below.",
+  "ai_text_label": "AI-generated / KI-generiert | Fictional Modelverse mission",
+  "ai_image_label_verified": true,
+  "fictional_context_verified": true,
+  "public_ready": true,
+  "rights_privacy_checked": true,
+  "evidence_checked": true,
+  "original_image_preserved": true,
+  "provenance_status": "verified_preserved"
+}
