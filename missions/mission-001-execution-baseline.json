@@ -427,7 +427,20 @@
         "result artifact and SHA-256, full provenance and replay verdict"
       ]
     },
-    "operator_approval_scope": "scenario_parameterization_and_run_authorization_not_baseline_selection"
+    "operator_approval_scope": "scenario_parameterization_and_run_authorization_not_baseline_selection",
+    "execution_modes": {
+      "ea_backed_mission_comparison": {
+        "ea_artifact_and_guid_mapping_hashes": "required before EA-backed execution or reproduction claims",
+        "separate_operator_authorization_required": true
+      },
+      "non_ea_scratch_computation": {
+        "scope": "separately authorized, exploratory, noncanonical, never described as EA or a mission run",
+        "ea_artifact_and_guid_mapping_hashes": "not applicable only when EA is not used; null with explicit reason",
+        "required_evidence": "immutable model/scenario/overlay/input/engine/config/output hashes plus replay evidence",
+        "separate_operator_authorization_required": true,
+        "current_authorization": null
+      }
+    }
   },
   "future_versioning": {
     "immutable_reference_fields": [
@@ -437,9 +450,9 @@
       "Git blob SHA-1 or SHA-256 for binary artifacts"
     ],
     "scenario_rule": "Separate scenario version for any parameter, model pin, overlay, input, engine, or evaluation semantics change; never mutate recorded versions or runs.",
-    "run_rule": "Append uniquely identified run references to exact immutable scenario version, architecture and variant overlay, EA/import mapping and simulator build/config/input/output hashes. Keep original mission baseline date unchanged; explicitly record execution model per scenario.",
+    "run_rule": "Append uniquely identified canonical run references to exact immutable scenario, architecture and variant overlay, simulator build/config/input/output hashes, and EA/import mapping hashes when EA-backed. Separately authorized non-EA scratch computations are exploratory only, keep EA fields null with a documented not-applicable reason, and do not append canonical mission runs. Keep original mission baseline date unchanged; explicitly record execution model per scenario.",
     "tag_policy": "Optional protected annotated/signed tags as convenience labels; full commit + blob SHA are authoritative. Retain objects in durable archive/mirror; do not rely on mutable main, date string or tag alone.",
-    "release_gate": "Execution baseline approved 2026-12-27; repository record must be merged, parameterized comparison validated, all existing governance/release gates satisfied and run separately authorized. 2027-01-03 is only a mission lower bound. Reverify refs; if later architecture desired, propose new explicitly authorized scenario version instead of silently repinning."
+    "release_gate": "Reported operator baseline selection 2026-12-27; repository record must be manually merged, parameterized comparison validated, all existing governance/release gates satisfied and run separately authorized. No separately authorized scratch computation or EA run currently exists. 2027-01-03 is only a mission lower bound. Reverify refs; if later architecture desired, propose new explicitly authorized scenario version instead of silently repinning."
   },
   "verification": {
     "observed_on": "2026-12-27",
@@ -447,7 +460,79 @@
     "ea_import_performed": false,
     "simulation_performed": false,
     "existing_model_or_mission_modified": false,
-    "decision_documentation_pr_only": true
+    "decision_documentation_pr_only": true,
+    "git_object_observations": {
+      "observed_on": "2026-12-27",
+      "source": "GitHub Contents API at exact commit/path; base64 raw byte response",
+      "hash_algorithm": "SHA-1 of ASCII blob header, decimal byte length, NUL, raw bytes",
+      "reproduction": "git rev-parse <commit>:<path>; git cat-file blob <commit>:<path> | git hash-object --stdin",
+      "rows": [
+        {
+          "role": "historical source",
+          "commit_sha": "dd3821ea79e0a859d98dac86f43328c57358b986",
+          "path": "gaia-architecture.json",
+          "byte_length": 23313,
+          "reported_git_blob_sha1": "266ed88c25325638df14f8ad2f8f12ad1a7d2150",
+          "recomputed_git_blob_sha1": "266ed88c25325638df14f8ad2f8f12ad1a7d2150",
+          "match": true
+        },
+        {
+          "role": "historical merge",
+          "commit_sha": "4dcb4fe3b6e2a71119e72429a9ce7c3f1e82c562",
+          "path": "gaia-architecture.json",
+          "byte_length": 23313,
+          "reported_git_blob_sha1": "266ed88c25325638df14f8ad2f8f12ad1a7d2150",
+          "recomputed_git_blob_sha1": "266ed88c25325638df14f8ad2f8f12ad1a7d2150",
+          "match": true
+        },
+        {
+          "role": "execution source",
+          "commit_sha": "314ce4a5acb3ae40e7482b02ad2353deda645624",
+          "path": "gaia-architecture.json",
+          "byte_length": 27444,
+          "reported_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "recomputed_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "match": true
+        },
+        {
+          "role": "execution merge",
+          "commit_sha": "cc1a3697b1db89eebe9816ee75301f8559288c0c",
+          "path": "gaia-architecture.json",
+          "byte_length": 27444,
+          "reported_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "recomputed_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "match": true
+        },
+        {
+          "role": "evidence snapshot",
+          "commit_sha": "7107129d0fa27adefbaa7a0db19348db1244739d",
+          "path": "gaia-architecture.json",
+          "byte_length": 27444,
+          "reported_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "recomputed_git_blob_sha1": "573d08a46d4c1b18eea4d8702a45350fd210530b",
+          "match": true
+        },
+        {
+          "role": "mission definition",
+          "commit_sha": "7107129d0fa27adefbaa7a0db19348db1244739d",
+          "path": "missions/mission-001-first-blackout.json",
+          "byte_length": 831,
+          "reported_git_blob_sha1": "bbcfac9c61035e50c2fe10b5a07ca17576d53897",
+          "recomputed_git_blob_sha1": "bbcfac9c61035e50c2fe10b5a07ca17576d53897",
+          "match": true
+        },
+        {
+          "role": "mission brief",
+          "commit_sha": "7107129d0fa27adefbaa7a0db19348db1244739d",
+          "path": "missions/mission-001-first-blackout.md",
+          "byte_length": 5007,
+          "reported_git_blob_sha1": "021225dc48649f9a9b60f8508dfa7109b6c1a627",
+          "recomputed_git_blob_sha1": "021225dc48649f9a9b60f8508dfa7109b6c1a627",
+          "match": true
+        }
+      ],
+      "limits": "Read-only observations using repository bytes; not an independent human approval or runtime result."
+    }
   },
   "baseline_approval": {
     "status": "approved",
@@ -474,5 +559,12 @@
     },
     "observed_identical_at_commit": "7107129d0fa27adefbaa7a0db19348db1244739d",
     "model_states_are_design_candidates_not_operational_proof": true
+  },
+  "baseline_approval_provenance": {
+    "classification": "operator_reported_selection_only",
+    "independently_authenticated_approval_record": null,
+    "github_approval_review_established": false,
+    "repository_acceptance": "pending_manual_operator_merge",
+    "limitation": "The proposed decision records reported baseline selection; it is not independent proof of human approval, run authorization or a GitHub approval. Verify any later independent approval separately."
   }
 }
