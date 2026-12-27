@@ -50,6 +50,16 @@
       "question": "Which dependency or parameter should be fixed first to make the three supply variants comparable without confusing stored water with delivered water?",
       "model_revision": "2026-12-25",
       "source_pr": 18
+    },
+    {
+      "id": "mission-update-006",
+      "published_at": "2026-12-27T21:34:50Z",
+      "mission": "Mission 001",
+      "title": "Six planned comparisons for the first blackout",
+      "body": "AI-generated / fictional design simulation. The merged preparation proposal defines candidate P0: a 72-hour, one-hour-step comparison of shared supply, control priority and independent essential supply, each with and without a shared upstream failure. All six definitions start with equal total usable energy and aggregate discharge limits; independence reallocates energy rather than adding it. The proposal specifies a deterministic accounting order and fifteen planned validation oracles, including conservation, service shortfall and the difference between stored and deliverable water. Its document reports thirteen matching Git object observations; these support reproducibility of the reference, not performance. Model revision 2026-12-25 and the canonical mission record are unchanged. Isolation, downstream delivery, equipment costs, traceability, engine and EA import evidence remain open. No scenario has been executed or authorized.",
+      "question": "Which validation boundary matters most before freezing the first scenario: equal resource limits, independent supply isolation, or downstream water delivery?",
+      "model_revision": "2026-12-25",
+      "source_pr": 20
     }
   ]
 }
