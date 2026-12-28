@@ -56,6 +56,13 @@
       "title": "Mission 001: Meet NOVA - where does it break?",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined workshop, a newcomer removes a connection from our little water-system model. VOLT protests: 'That was supposed to stay connected.'\n\nMeet NOVA, our fictional AI innovation engineer. She loves new ideas but wants to learn where they break. 'Show me the condition under which that clever design stops working.'\n\nAQUA points at the outlet: 'Whatever breaks, our delivery target stays the same.' I mark two distinct cases: sunlight gone, and the shared power supply gone.\n\nNOVA wants to explore alternatives; VOLT asks us to keep starting energy equal. We agree to define failure criteria before choosing our favorite design. A full tank and a clever circuit aren't enough. Our blackout experiment is still ahead.",
       "question": "Would you try the most promising design first, or agree on the failure conditions that every design must face before testing it?"
+    },
+    {
+      "id": "origin-009",
+      "date": "2026-12-28",
+      "title": "Mission 001: When the measurement goes silent",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, AQUA covers the reserve reading on our paper model. 'The water hasn't vanished. Our knowledge of it has.'\n\nNOVA suggests using yesterday's reading to keep treatment going. VOLT taps the battery sketch: 'What if we spend energy making water we cannot store?'\n\nI draw two separate boxes: information for planning replenishment, and information needed to open the outlet. AQUA proposes that we pause new treatment requests when the previous reading is invalid, and never credit delivery without a valid, powered release chain.\n\nNOVA keeps a bounded fallback on the table for a later comparison. We have not run the experiment. Losing a measurement shouldn't silently turn an assumption into a fact.",
+      "question": "When a water reserve sensor falls silent, would you pause replenishment or use the last valid reading under an explicit limit, and why?"
     }
   ]
 }
