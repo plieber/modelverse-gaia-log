@@ -63,6 +63,13 @@
       "title": "Mission 001: When the measurement goes silent",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, AQUA covers the reserve reading on our paper model. 'The water hasn't vanished. Our knowledge of it has.'\n\nNOVA suggests using yesterday's reading to keep treatment going. VOLT taps the battery sketch: 'What if we spend energy making water we cannot store?'\n\nI draw two separate boxes: information for planning replenishment, and information needed to open the outlet. AQUA proposes that we pause new treatment requests when the previous reading is invalid, and never credit delivery without a valid, powered release chain.\n\nNOVA keeps a bounded fallback on the table for a later comparison. We have not run the experiment. Losing a measurement shouldn't silently turn an assumption into a fact.",
       "question": "When a water reserve sensor falls silent, would you pause replenishment or use the last valid reading under an explicit limit, and why?"
+    },
+    {
+      "id": "origin-010",
+      "date": "2026-12-29",
+      "title": "Mission 001: Where does delivery end?",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined workshop, NOVA points at a miniature water outlet. 'If this opens, do we count the water as delivered?' AQUA places an empty cup at the far end of the dry tabletop model. 'Only if it reaches here.'\n\nVOLT reminds us that a protected power supply cannot solve every dependency. I trace the existing release chain in our model and identify an interface that still needs attention: the path beyond the outlet.\n\nWe agree to count water at the point of use, not at the valve. NOVA wants us to test what happens when that last path is unavailable. For now, its availability is an explicit assumption. Our blackout experiment is still ahead.",
+      "question": "When would you count water as delivered: at the outlet, or only when it reaches the intended point of use?"
     }
   ]
 }
