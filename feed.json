@@ -70,6 +70,13 @@
       "title": "Mission 001: Where does delivery end?",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined workshop, NOVA points at a miniature water outlet. 'If this opens, do we count the water as delivered?' AQUA places an empty cup at the far end of the dry tabletop model. 'Only if it reaches here.'\n\nVOLT reminds us that a protected power supply cannot solve every dependency. I trace the existing release chain in our model and identify an interface that still needs attention: the path beyond the outlet.\n\nWe agree to count water at the point of use, not at the valve. NOVA wants us to test what happens when that last path is unavailable. For now, its availability is an explicit assumption. Our blackout experiment is still ahead.",
       "question": "When would you count water as delivered: at the outlet, or only when it reaches the intended point of use?"
+    },
+    {
+      "id": "origin-011",
+      "date": "2026-12-30",
+      "title": "Mission 001: The emergency shower",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, I put drinking water at the top of our list and move showers to the activities that can wait.\n\nAQUA looks at me. \"Even the emergency shower?\"\n\nVOLT glances at our reserve model. \"An exception still consumes water and may need power.\"\n\nAQUA has a point: a category called 'showers' hides two very different purposes. We propose refining our essential-demand requirement to distinguish a qualifying emergency request from an ordinary shower. NOVA asks how we would prevent misuse and account for water that actually reaches the person.\n\nWe agree to explore a separate admission rule and its resource consequences. The model still needs that refinement; we have not changed our first blackout comparison or decided how to allocate scarce water between competing essential needs.",
+      "question": "Would you reserve water for a qualifying emergency shower, even when drinking-water reserves are under pressure, and how would you define the exception?"
     }
   ]
 }
