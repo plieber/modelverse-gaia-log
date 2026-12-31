@@ -1,0 +1,1887 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-5196b4a6-60d3-515c-a4d3-3eca99221060" version="2026-12-31">
+  <name>GAIA - Architecture and Mission 001 Studies</name>
+  <elements>
+    <element identifier="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" xsi:type="ApplicationComponent">
+      <name>GAIA editorial agent</name>
+      <documentation>Daily AI editorial task; autonomous Origin Log publication confirmed by the operator on 2026-12-23. Origin Log 004 independently verified on the live website and GitHub main.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" xsi:type="ApplicationFunction">
+      <name>Prepare public Origin Log</name>
+      <documentation>Produces only approved public journal fields.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-907a4b80-668c-5254-a258-8930ff54c8ce" xsi:type="DataObject">
+      <name>Public GitHub journal</name>
+      <documentation>Public feed.json, Origin Log 001 verified.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-779928ee-406b-5fec-bec9-c401c6f2090f" xsi:type="ApplicationComponent">
+      <name>PHP sync worker</name>
+      <documentation>Cron-driven PHP synchronization confirmed by the operator on 2026-12-23; current Origin Log, Mission Log and architecture revision independently matched to GitHub main.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" xsi:type="ApplicationFunction">
+      <name>Validate and sync feed</name>
+      <documentation>Checks schema, chronological order and append-only history.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-db195ab2-3706-5ba5-b163-9f91b2a181d4" xsi:type="DataObject">
+      <name>Local content repository</name>
+      <documentation>Validated public journal content outside the document root.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-a40d113f-1931-576d-99db-6cfa9d010f5e" xsi:type="ApplicationComponent">
+      <name>Modelverse PHP journal</name>
+      <documentation>Public PHP journal and JSON interface independently verified.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" xsi:type="ApplicationFunction">
+      <name>Render journal</name>
+      <documentation>Server-side rendering and escaped text.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" xsi:type="ApplicationComponent">
+      <name>Architecture Lab</name>
+      <documentation>V0.5 model-driven web prototype with the ArchiMate 3.2 concept catalogue and relationship endpoint matrix; the deployed Architecture Lab renders validated model views.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Prototype</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e" xsi:type="ApplicationFunction">
+      <name>Check a model</name>
+      <documentation>Checks identifiers, references, all 62 element/connector types and permitted combinations of 11 relationship types using the bundled Archi 3.2 matrix. Structural validation, not full semantic certification.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Prototype</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-0794acf3-9785-52da-aff4-31214b8e7223" xsi:type="DataObject">
+      <name>GAIA architecture model</name>
+      <documentation>The validated local copy of the structured application architecture model used to generate diagrams and exchange XML.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Prototype</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2a43acad-25b6-51dd-b66d-159987d4d089" xsi:type="ApplicationFunction">
+      <name>Interpret ArchiMate models</name>
+      <documentation>Future GAIA capability: reason over model contents and dependencies.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" xsi:type="DataObject">
+      <name>ArchiMate exchange model</name>
+      <documentation>Generated ArchiMate 3.1 Model Exchange XML; the baseline import into EA has been checked. Full conformance and general import/merge are not established.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Prototype</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-f89a7778-43db-5e35-b90f-99abe848d6ee" xsi:type="ApplicationFunction">
+      <name>Maintain public model</name>
+      <documentation>GAIA prepares bounded, validated model revisions with stable identities and Git history.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-82a3157f-9d97-5751-95eb-36d88ee7fa66" xsi:type="DataObject">
+      <name>GitHub architecture model</name>
+      <documentation>The versioned public gaia-architecture.json model on GitHub.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" xsi:type="ApplicationFunction">
+      <name>Validate and sync model</name>
+      <documentation>PHP pull from the versioned public GitHub model with validation before atomic replacement; autonomous synchronization confirmed by the operator on 2026-12-23. The live model revision 2026-12-22 matched GitHub main before this verification update.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Verified</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" xsi:type="ApplicationFunction">
+      <name>Generate diagrams and XML</name>
+      <documentation>V0.5 PHP generates typed SVG views and ArchiMate exchange XML from validated JSON; existing views and export availability were independently checked over HTTPS.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Prototype</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" xsi:type="Facility">
+      <name>Colony utility hub</name>
+      <documentation>Fictional facility concept for generation, energy storage, water treatment and water storage equipment. Physical layout and capacity are open.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-64ca8376-2073-5666-a40b-391fa0d2d26d" xsi:type="Equipment">
+      <name>Solar generation array</name>
+      <documentation>Candidate generation equipment; availability and power output are scenario assumptions, not measured performance.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-523205d4-17b9-5842-bc10-560022dc7e5b" xsi:type="Equipment">
+      <name>Battery bank</name>
+      <documentation>Candidate electrical storage equipment for bridging interruptions. Capacity, charging and discharge constraints remain open.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" xsi:type="DistributionNetwork">
+      <name>Electrical distribution network</name>
+      <documentation>Conceptual electrical distribution between generation, storage and water treatment.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" xsi:type="Equipment">
+      <name>Water treatment unit</name>
+      <documentation>Conceptual equipment to process untreated water. Continuous and flexible operation remain design alternatives.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-ce757d3f-a154-568f-8177-8549b72d7678" xsi:type="Equipment">
+      <name>Treated-water storage tank</name>
+      <documentation>Conceptual water buffer that could decouple treatment schedule from demand; minimum volume and capacity remain open.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1f69a230-6e60-5b5a-92db-7eb745485aaf" xsi:type="Material">
+      <name>Untreated water</name>
+      <documentation>Hypothetical input material; source and collection architecture are not yet selected.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9e78d17e-0961-5234-b035-d2cbe11b4368" xsi:type="Material">
+      <name>Treated-water reserve</name>
+      <documentation>Hypothetical stored output material; quantity and quality have not been determined.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-588a9be1-c465-571a-bb0d-1a155364dd2c" xsi:type="TechnologyProcess">
+      <name>Treat water</name>
+      <documentation>Conceptual technology process that consumes untreated water and produces treated water; scheduling depends on energy availability.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-8db7276a-9593-5421-87ac-b3b18df4ae13" xsi:type="TechnologyFunction">
+      <name>Buffer and release water</name>
+      <documentation>Conceptual storage behavior; one alternative holds treated water for later use when treatment is unavailable.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-325a2ed9-2014-55d5-af6f-96badc8f0297" xsi:type="TechnologyService">
+      <name>Colony water supply</name>
+      <documentation>Intended provision of water; no operational service or performance level is claimed.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" xsi:type="Requirement">
+      <name>Maintain reliable water supply</name>
+      <documentation>Design requirement: account for minimum demand, reserve duration and unreliable energy. Numerical thresholds remain undecided.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" xsi:type="Device">
+      <name>Water reserve controller</name>
+      <documentation>Conceptual control device for assessing reserve and demand. Its sensors, redundancy and power supply are open design questions.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1efa5291-76bd-5b08-b537-0958b63a2649" xsi:type="TechnologyFunction">
+      <name>Assess reserve and demand</name>
+      <documentation>Proposed control function compares estimated essential demand, available treated water and an assumed interruption window. It can request replenishment when feasible or prioritize release; no operational control or numeric thresholds have been tested.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-5ce770b3-9f3a-564b-a216-b6a6ce80ed2f" xsi:type="Artifact">
+      <name>Water reserve policy</name>
+      <documentation>Hypothetical policy configuration containing demand assumptions, reserve horizon and a threshold selection. Compare a fixed minimum reserve with a demand-aware policy; no numerical parameters have been selected.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+        <property propertyDefinitionRef="id-2bf00a8f-c2f7-575f-b8a0-91532913f927">
+          <value>Fixed minimum reserve</value>
+        </property>
+        <property propertyDefinitionRef="id-e309c990-ec1e-5f2a-a39a-7d3148b7dfe3">
+          <value>Demand-aware reserve threshold</value>
+        </property>
+        <property propertyDefinitionRef="id-3c8729bc-fcbc-52fc-821a-01cf20160043">
+          <value>Model demand-aware operation with a minimum reserve floor; leave parameters open.</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-4dc644f2-3218-54e8-a512-4279862e0798" xsi:type="Requirement">
+      <name>Cover essential water demand</name>
+      <documentation>Refinement of the reliable-water-supply requirement: account for essential colony water needs during an interruption of treatment. Demand categories and duration are scenario assumptions.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-73d78a4b-3d36-5a46-9faf-756451f12d78" xsi:type="Constraint">
+      <name>Protect minimum water reserve</name>
+      <documentation>Candidate design constraint: reserve an appropriate minimum for essential needs; discretionary consumption is conditional on the reserve policy. The floor is not yet sized or validated.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-13543634-005d-5341-87ab-d763c7c0c01c" xsi:type="DistributionNetwork">
+      <name>Protected control power branch</name>
+      <documentation>Proposed logical distribution branch for reserve control, with priority over flexible treatment when power is scarce. Shared upstream grid and battery remain common dependencies; physical separation, capacity and protection are not established.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6" xsi:type="Constraint">
+      <name>Preserve essential control power</name>
+      <documentation>Proposed priority constraint: retain power for reserve assessment and release decisions before discretionary treatment loads, subject to availability and essential-supply needs. No electrical ratings or guaranteed operation are assumed.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-7c3b9686-8952-545c-a861-533aa5df7525" xsi:type="Device">
+      <name>Candidate reserve sensor</name>
+      <documentation>Proposed powered sensing device for the controlled delivery candidate, providing reserve information to the controller. Sensing method, energy cost, accuracy and behavior during faults remain assumptions.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" xsi:type="Equipment">
+      <name>Candidate controlled water outlet</name>
+      <documentation>Proposed powered release mechanism for the controlled delivery candidate. It supports the release portion of reserve storage behavior; physical actuation, capacity, failure position and downstream distribution remain unverified.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Planned</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-00555522-9cb0-5704-a26f-62943b1de17d" xsi:type="BusinessRole">
+      <name>Human decision authority</name>
+      <documentation>Decides escalations and retains any reserved merge.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9656f4dd-ca7f-5ede-960d-826a2c066125" xsi:type="BusinessRole">
+      <name>Proposal author</name>
+      <documentation>Prepares the change and keeps corrections on its original proposal.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-4e284fe2-e5aa-538a-8ed4-0f745e0b7cff" xsi:type="BusinessRole">
+      <name>Independent reviewer</name>
+      <documentation>Evaluates the current evidence and identifies concrete findings.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-c5af196d-ec65-5217-88cf-3350eb306910" xsi:type="BusinessProcess">
+      <name>Review and release a proposal</name>
+      <documentation>Coordinate one change from proposal through independently checked release.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" xsi:type="BusinessProcess">
+      <name>Prepare proposal</name>
+      <documentation>Record intent, scope and evidence before asking for review.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="BusinessProcess">
+      <name>Review current revision</name>
+      <documentation>Review the submitted version against its baseline.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-2578ed75-08d3-5300-9a46-974b8396b0d4" xsi:type="BusinessProcess">
+      <name>Correct proposal</name>
+      <documentation>Apply a verified finding to the same proposal and request another review.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" xsi:type="BusinessProcess">
+      <name>Determine release authority</name>
+      <documentation>Separate a review verdict from the right to merge.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-39759278-737c-5d14-a598-e178811a28f0" xsi:type="BusinessProcess">
+      <name>Resolve exceptions</name>
+      <documentation>Refer unsupported cases, conflicting evidence and unresolved findings for a human decision.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" xsi:type="BusinessProcess">
+      <name>Merge approved revision</name>
+      <documentation>Check the current revision and authority once more before accepting the change.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-00eb10e7-c9f1-5261-85db-103c936f99c7" xsi:type="BusinessProcess">
+      <name>Verify publication</name>
+      <documentation>Check the intended destination independently of the merge result.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-516b394e-4269-5ebd-b221-1b698bdd723c" xsi:type="BusinessObject">
+      <name>Change proposal</name>
+      <documentation>Business record for one proposal and its exact revision.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-f1074d93-df01-5e44-adca-7d2ce875b619" xsi:type="BusinessObject">
+      <name>Independent review record</name>
+      <documentation>Business record for one proposal and its exact revision.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9a779d54-a195-5400-b891-3776480739ed" xsi:type="BusinessObject">
+      <name>Release decision</name>
+      <documentation>Business record for one proposal and its exact revision.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-b1357c3a-4428-5595-8de0-d7096e0d2a44" xsi:type="ApplicationComponent">
+      <name>Independent review agent</name>
+      <documentation>Technical support for the reviewer role within supported content scopes.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-74698fb3-a4e3-52b5-aed9-055598cd9ed8" xsi:type="ApplicationComponent">
+      <name>GitHub</name>
+      <documentation>Hosts change proposals and their review records.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-3ec76007-f616-5f00-8994-3c26f1e660a1" xsi:type="ApplicationFunction">
+      <name>Check a submitted change</name>
+      <documentation>Check a submitted change.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-1d64d98d-512a-58e1-8a73-cd4111b11b5c" xsi:type="ApplicationFunction">
+      <name>Track proposal revisions</name>
+      <documentation>Track proposal revisions.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9a4ed64b-fb04-52a0-8b29-d4833e1feb14" xsi:type="ApplicationService">
+      <name>Review evidence service</name>
+      <documentation>Review evidence service supports the business process.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-125b9bd4-702d-559f-bb89-e5c84e2b621a" xsi:type="ApplicationService">
+      <name>Change tracking service</name>
+      <documentation>Change tracking service supports the business process.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-5d3f1d61-60b1-5275-82ca-957f1a89ef8a" xsi:type="Requirement">
+      <name>Keep corrections on one proposal</name>
+      <documentation>Keep corrections on one proposal.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-284c0583-44b1-5487-b5f1-c8865167a995" xsi:type="Requirement">
+      <name>Bind review to the current revision</name>
+      <documentation>Bind review to the current revision.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-dda4fa7b-3ba6-5b30-873f-f6826376f3cc" xsi:type="Requirement">
+      <name>Limit autonomous revisions to two</name>
+      <documentation>Limit autonomous revisions to two.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-9fc72d17-ebc3-5a94-803d-a0d0ad1de643" xsi:type="Requirement">
+      <name>Honor the human merge reservation</name>
+      <documentation>Honor the human merge reservation.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+    <element identifier="id-e98148d3-9523-58d2-a749-4c5f10d8b32c" xsi:type="Requirement">
+      <name>Keep mandatory checks binding</name>
+      <documentation>Keep mandatory checks binding.</documentation>
+      <properties>
+        <property propertyDefinitionRef="id-b11358bc-fffe-5c12-924e-48b64a21f30d">
+          <value>Configured</value>
+        </property>
+      </properties>
+    </element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-32d533e7-66f0-55f9-8f14-f9e0c4cea4bb" source="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" target="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" xsi:type="Assignment"/>
+    <relationship identifier="id-d431eb9b-75da-5dc6-8c6d-539f5b7af3e8" source="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" target="id-907a4b80-668c-5254-a258-8930ff54c8ce" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-b38d9220-8d53-5dc5-9d9c-e71270f377be" source="id-779928ee-406b-5fec-bec9-c401c6f2090f" target="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" xsi:type="Assignment"/>
+    <relationship identifier="id-3f9aea65-7b77-59db-bf3b-be43e5d3a405" source="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" target="id-907a4b80-668c-5254-a258-8930ff54c8ce" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-2c76d15f-c3d4-544a-ad73-5755af15ac9c" source="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" target="id-db195ab2-3706-5ba5-b163-9f91b2a181d4" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-5d225b21-20c3-53ed-b16c-cc5912c3775b" source="id-a40d113f-1931-576d-99db-6cfa9d010f5e" target="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" xsi:type="Assignment"/>
+    <relationship identifier="id-5c0c0011-360e-54c7-8ab4-e635aede5036" source="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" target="id-db195ab2-3706-5ba5-b163-9f91b2a181d4" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-02b53275-7a9b-5323-823d-9b1e1d84f512" source="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" target="id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e" xsi:type="Assignment"/>
+    <relationship identifier="id-320ca5ab-e0e5-5b47-9d2b-6f8547880095" source="id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e" target="id-0794acf3-9785-52da-aff4-31214b8e7223" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-63dfed7f-2d68-5878-af8b-abcaaaf8cd2f" source="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" target="id-2a43acad-25b6-51dd-b66d-159987d4d089" xsi:type="Assignment"/>
+    <relationship identifier="id-79925938-38dc-5fc0-a701-0f253bcd5314" source="id-2a43acad-25b6-51dd-b66d-159987d4d089" target="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-f434fe97-e862-5887-86b0-d037d05c3505" source="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" target="id-f89a7778-43db-5e35-b90f-99abe848d6ee" xsi:type="Assignment"/>
+    <relationship identifier="id-70672863-09b3-5b7f-8319-685fb6b5a9c6" source="id-f89a7778-43db-5e35-b90f-99abe848d6ee" target="id-82a3157f-9d97-5751-95eb-36d88ee7fa66" xsi:type="Access" accessType="ReadWrite"/>
+    <relationship identifier="id-6f61efb5-f42c-5d35-b063-4c8cc9209c01" source="id-779928ee-406b-5fec-bec9-c401c6f2090f" target="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" xsi:type="Assignment"/>
+    <relationship identifier="id-937d8169-f6d0-55a6-9c95-741ee4ec5925" source="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" target="id-82a3157f-9d97-5751-95eb-36d88ee7fa66" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-0fa81e0d-96fc-5645-8eb1-f11ffbe3e0ce" source="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" target="id-0794acf3-9785-52da-aff4-31214b8e7223" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-1af6613d-d169-567c-8f36-52cca68677b9" source="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" target="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" xsi:type="Assignment"/>
+    <relationship identifier="id-c54e0210-b40d-57e2-9bb1-a9b2c5fb93cd" source="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" target="id-0794acf3-9785-52da-aff4-31214b8e7223" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-b0bdc661-8dba-58c7-855e-7b94cb6f4547" source="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" target="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-a57f8a6c-af41-5391-9ac6-f2d3c34158fe" source="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" target="id-64ca8376-2073-5666-a40b-391fa0d2d26d" xsi:type="Composition"/>
+    <relationship identifier="id-40f412ad-5a01-591f-9ded-2fb879fe0552" source="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" target="id-523205d4-17b9-5842-bc10-560022dc7e5b" xsi:type="Composition"/>
+    <relationship identifier="id-cede5a29-d567-5c2a-bd13-4faafbbf10c6" source="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" target="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" xsi:type="Composition"/>
+    <relationship identifier="id-47d86468-6142-5d5d-b1d7-01fd84981dae" source="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" target="id-ce757d3f-a154-568f-8177-8549b72d7678" xsi:type="Composition"/>
+    <relationship identifier="id-386450aa-b2e3-5370-a265-d9b8c90b320b" source="id-64ca8376-2073-5666-a40b-391fa0d2d26d" target="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" xsi:type="Flow">
+      <documentation>Conceptual electrical energy flow from generation to the distribution network.</documentation>
+    </relationship>
+    <relationship identifier="id-632f5845-7a57-556e-bb0a-859f4d8ff5b3" source="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" target="id-523205d4-17b9-5842-bc10-560022dc7e5b" xsi:type="Flow">
+      <documentation>Conceptual charging flow from distribution to battery storage.</documentation>
+    </relationship>
+    <relationship identifier="id-97586984-d29a-57b7-a751-717d489b20e2" source="id-523205d4-17b9-5842-bc10-560022dc7e5b" target="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" xsi:type="Flow">
+      <documentation>Conceptual discharge flow from battery storage back into the distribution network.</documentation>
+    </relationship>
+    <relationship identifier="id-1caf7d71-cae0-5345-b8c1-b993eb741843" source="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" target="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" xsi:type="Flow">
+      <name>Electrical energy</name>
+    </relationship>
+    <relationship identifier="id-68a98152-1131-5fc9-adf4-12ca52dad3d1" source="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" target="id-588a9be1-c465-571a-bb0d-1a155364dd2c" xsi:type="Assignment"/>
+    <relationship identifier="id-4749104f-5f93-5b51-9a53-05c551fe39ea" source="id-ce757d3f-a154-568f-8177-8549b72d7678" target="id-8db7276a-9593-5421-87ac-b3b18df4ae13" xsi:type="Assignment"/>
+    <relationship identifier="id-f5096b65-c30d-52c7-8af6-01283f8b58e3" source="id-588a9be1-c465-571a-bb0d-1a155364dd2c" target="id-1f69a230-6e60-5b5a-92db-7eb745485aaf" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-0aa81d19-798f-5805-9455-c3f2f758443c" source="id-588a9be1-c465-571a-bb0d-1a155364dd2c" target="id-9e78d17e-0961-5234-b035-d2cbe11b4368" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-c33496fa-6d24-5c8e-9ffd-8d1bd6ad59a0" source="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" target="id-ce757d3f-a154-568f-8177-8549b72d7678" xsi:type="Flow">
+      <name>Treated water</name>
+    </relationship>
+    <relationship identifier="id-f04e272e-7e1f-5c91-9cdd-3ea8b809939a" source="id-8db7276a-9593-5421-87ac-b3b18df4ae13" target="id-9e78d17e-0961-5234-b035-d2cbe11b4368" xsi:type="Access" accessType="ReadWrite"/>
+    <relationship identifier="id-b5e01cc3-dfdb-5a6d-9aea-3c81a6fc6ebe" source="id-8db7276a-9593-5421-87ac-b3b18df4ae13" target="id-325a2ed9-2014-55d5-af6f-96badc8f0297" xsi:type="Realization"/>
+    <relationship identifier="id-5dd9398b-2bd5-59bd-a2a8-1526ceff4138" source="id-588a9be1-c465-571a-bb0d-1a155364dd2c" target="id-325a2ed9-2014-55d5-af6f-96badc8f0297" xsi:type="Realization"/>
+    <relationship identifier="id-ba7fac3f-c143-5e06-b43a-cff6c382c77b" source="id-325a2ed9-2014-55d5-af6f-96badc8f0297" target="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" xsi:type="Realization"/>
+    <relationship identifier="id-485ef6e6-c959-5444-9891-0ae6b92c46c9" source="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" target="id-1efa5291-76bd-5b08-b537-0958b63a2649" xsi:type="Assignment"/>
+    <relationship identifier="id-6b581fbc-31e8-533a-9300-deb1975d21bf" source="id-1efa5291-76bd-5b08-b537-0958b63a2649" target="id-9e78d17e-0961-5234-b035-d2cbe11b4368" xsi:type="Access" accessType="Read">
+      <documentation>Assess the estimated treated-water reserve.</documentation>
+    </relationship>
+    <relationship identifier="id-285651fe-bd55-555a-9e06-9a2196e9345a" source="id-1efa5291-76bd-5b08-b537-0958b63a2649" target="id-5ce770b3-9f3a-564b-a216-b6a6ce80ed2f" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-3b9cad90-28a7-5568-a0c9-fe7d5061e7a6" source="id-1efa5291-76bd-5b08-b537-0958b63a2649" target="id-588a9be1-c465-571a-bb0d-1a155364dd2c" xsi:type="Triggering">
+      <name>Conditional replenishment request</name>
+      <documentation>Proposed conditional request when the reserve policy calls for replenishment and usable energy permits it; not unconditional treatment execution.</documentation>
+    </relationship>
+    <relationship identifier="id-0d6be88d-1578-56ff-805b-9f851c61a92f" source="id-1efa5291-76bd-5b08-b537-0958b63a2649" target="id-8db7276a-9593-5421-87ac-b3b18df4ae13" xsi:type="Triggering">
+      <name>Conditional release decision</name>
+      <documentation>Proposed trigger to apply the selected release priority under the reserve policy.</documentation>
+    </relationship>
+    <relationship identifier="id-404768c7-b171-53b8-8a3a-44c480c89085" source="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" target="id-4dc644f2-3218-54e8-a512-4279862e0798" xsi:type="Composition"/>
+    <relationship identifier="id-7a7bc181-e8fe-5fca-95ec-773596527b7d" source="id-73d78a4b-3d36-5a46-9faf-756451f12d78" target="id-4dc644f2-3218-54e8-a512-4279862e0798" xsi:type="Influence">
+      <documentation>Protecting the minimum reserve is intended to support the essential-demand requirement.</documentation>
+    </relationship>
+    <relationship identifier="id-f0795e17-b430-5867-b3c7-dd0185038e5b" source="id-325a2ed9-2014-55d5-af6f-96badc8f0297" target="id-4dc644f2-3218-54e8-a512-4279862e0798" xsi:type="Realization">
+      <documentation>Intended service contribution to the essential-demand requirement, not proof of capacity.</documentation>
+    </relationship>
+    <relationship identifier="id-10f437b0-68f4-58e2-b224-89dd782ded8b" source="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" target="id-13543634-005d-5341-87ab-d763c7c0c01c" xsi:type="Flow">
+      <name>Priority electrical supply</name>
+      <documentation>Conceptual supply from the shared grid; no independent energy source is implied.</documentation>
+    </relationship>
+    <relationship identifier="id-abc2a5f4-1a92-52c0-b77c-51a4ebe4f793" source="id-13543634-005d-5341-87ab-d763c7c0c01c" target="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" xsi:type="Flow">
+      <name>Control power</name>
+    </relationship>
+    <relationship identifier="id-abe15580-8164-5d81-8c70-94e326e88525" source="id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6" target="id-13543634-005d-5341-87ab-d763c7c0c01c" xsi:type="Association">
+      <documentation>The proposed branch is subject to the priority constraint.</documentation>
+    </relationship>
+    <relationship identifier="id-1fb4aa31-0e99-52db-817b-e34377280ed7" source="id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6" target="id-4dc644f2-3218-54e8-a512-4279862e0798" xsi:type="Influence">
+      <documentation>Keeping reserve assessment available is intended to support essential water demand; it does not guarantee delivery.</documentation>
+    </relationship>
+    <relationship identifier="id-870f6de8-2fae-5bfa-8084-b20a50762bb2" source="id-7c3b9686-8952-545c-a861-533aa5df7525" target="id-ce757d3f-a154-568f-8177-8549b72d7678" xsi:type="Association">
+      <name>Reserve sensing boundary</name>
+      <documentation>Candidate sensor observes the treated-water reserve; no measurement accuracy is established.</documentation>
+    </relationship>
+    <relationship identifier="id-da35b004-10dc-52d2-ac9a-7f8c803162bd" source="id-13543634-005d-5341-87ab-d763c7c0c01c" target="id-7c3b9686-8952-545c-a861-533aa5df7525" xsi:type="Flow">
+      <name>Sensing power</name>
+      <documentation>Candidate powered sensor shares the upstream grid in variant B.</documentation>
+    </relationship>
+    <relationship identifier="id-e952a190-c385-5aec-99ff-7ffa407ad346" source="id-7c3b9686-8952-545c-a861-533aa5df7525" target="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" xsi:type="Flow">
+      <name>Reserve information</name>
+      <documentation>Candidate information flow; availability during an interruption is an open assumption.</documentation>
+    </relationship>
+    <relationship identifier="id-0cc528cb-faab-5541-9c39-9abb516f9789" source="id-13543634-005d-5341-87ab-d763c7c0c01c" target="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" xsi:type="Flow">
+      <name>Release power</name>
+      <documentation>Proposed actuator load in the shared-upstream priority candidate; energy cost remains open.</documentation>
+    </relationship>
+    <relationship identifier="id-48c903cf-dc4f-543c-a628-dc5425122448" source="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" target="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" xsi:type="Flow">
+      <name>Release command</name>
+      <documentation>Proposed control signal, not evidence that water flows or the required outlet can act.</documentation>
+    </relationship>
+    <relationship identifier="id-1f0b9f1d-afc1-58d1-b898-761547eaaa56" source="id-ce757d3f-a154-568f-8177-8549b72d7678" target="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" xsi:type="Flow">
+      <name>Water at candidate outlet</name>
+      <documentation>Conceptual physical flow from reserve to outlet; downstream delivery remains a gap.</documentation>
+    </relationship>
+    <relationship identifier="id-feb5aafd-5f93-5ee5-8dd0-7db5e75a5b49" source="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" target="id-8db7276a-9593-5421-87ac-b3b18df4ae13" xsi:type="Serving">
+      <name>Support controlled release</name>
+      <documentation>Candidate mechanism supports release behavior; this is not a guarantee of essential service.</documentation>
+    </relationship>
+    <relationship identifier="id-f7d19605-26d2-5600-96fc-a76d2a02a642" source="id-9656f4dd-ca7f-5ede-960d-826a2c066125" target="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" xsi:type="Assignment"/>
+    <relationship identifier="id-f594f641-9259-5501-b326-2e53591180af" source="id-9656f4dd-ca7f-5ede-960d-826a2c066125" target="id-2578ed75-08d3-5300-9a46-974b8396b0d4" xsi:type="Assignment"/>
+    <relationship identifier="id-39f65d73-e431-51d7-ac56-31887e665891" source="id-4e284fe2-e5aa-538a-8ed4-0f745e0b7cff" target="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="Assignment"/>
+    <relationship identifier="id-07413061-7d62-533b-8470-92f21d7211de" source="id-00555522-9cb0-5704-a26f-62943b1de17d" target="id-39759278-737c-5d14-a598-e178811a28f0" xsi:type="Assignment"/>
+    <relationship identifier="id-7713efb2-e4f4-5dac-bb8b-adb80e89c673" source="id-00555522-9cb0-5704-a26f-62943b1de17d" target="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" xsi:type="Assignment"/>
+    <relationship identifier="id-75c16404-8413-5069-8c2d-60c056ae1ef4" source="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" target="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="Triggering"/>
+    <relationship identifier="id-90552198-d522-5108-8aa2-cd7488223b25" source="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" target="id-2578ed75-08d3-5300-9a46-974b8396b0d4" xsi:type="Triggering"/>
+    <relationship identifier="id-dc08d2e7-cc71-594b-82e5-355e5a6c5899" source="id-2578ed75-08d3-5300-9a46-974b8396b0d4" target="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="Triggering"/>
+    <relationship identifier="id-40f09a71-cdb0-5f9c-a4f5-0f8d0acb13d2" source="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" target="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" xsi:type="Triggering"/>
+    <relationship identifier="id-52d97ce8-b837-5bfe-9c04-0151d1c3950d" source="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" target="id-39759278-737c-5d14-a598-e178811a28f0" xsi:type="Triggering"/>
+    <relationship identifier="id-e257ce33-5bb5-58a1-a84f-db377ddc940c" source="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" target="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" xsi:type="Triggering"/>
+    <relationship identifier="id-7d071382-2279-5699-bea8-a3df1b4a6db6" source="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" target="id-00eb10e7-c9f1-5261-85db-103c936f99c7" xsi:type="Triggering"/>
+    <relationship identifier="id-d59c9952-23a6-5d13-a23b-5f9e9a7c47b7" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" xsi:type="Composition"/>
+    <relationship identifier="id-6e19d9c0-add4-5b2b-931b-6b9c62e264fe" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="Composition"/>
+    <relationship identifier="id-69ba9097-452a-558c-a96a-593def69f3e2" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-2578ed75-08d3-5300-9a46-974b8396b0d4" xsi:type="Composition"/>
+    <relationship identifier="id-0366ba58-ea59-5e91-9da9-9f10d9726c95" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" xsi:type="Composition"/>
+    <relationship identifier="id-3b92bce3-dbf1-576c-a36a-2e12fae145ef" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-39759278-737c-5d14-a598-e178811a28f0" xsi:type="Composition"/>
+    <relationship identifier="id-7cbd3845-597b-5148-b3b0-d7dcf2efe9cd" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" xsi:type="Composition"/>
+    <relationship identifier="id-bb3e8b82-5431-5040-87ad-f59fff074415" source="id-c5af196d-ec65-5217-88cf-3350eb306910" target="id-00eb10e7-c9f1-5261-85db-103c936f99c7" xsi:type="Composition"/>
+    <relationship identifier="id-0232fb48-c808-544f-8e37-63c0f5e7fee1" source="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" target="id-516b394e-4269-5ebd-b221-1b698bdd723c" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-fc67173e-6a9d-5b31-b38e-873defc5f234" source="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" target="id-516b394e-4269-5ebd-b221-1b698bdd723c" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-74116c53-fc4c-59b8-9111-f930f7b38191" source="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" target="id-f1074d93-df01-5e44-adca-7d2ce875b619" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-06ff941b-eeb4-5ba2-8e59-4f1a264beb8c" source="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" target="id-f1074d93-df01-5e44-adca-7d2ce875b619" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-e31fbce4-a988-55f1-b0d1-d45cb87b3884" source="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" target="id-9a779d54-a195-5400-b891-3776480739ed" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-41272295-1033-5cff-a01e-755babaf88a8" source="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" target="id-9a779d54-a195-5400-b891-3776480739ed" xsi:type="Access" accessType="Read"/>
+    <relationship identifier="id-c2286d11-10ad-5d30-aac4-fdd324876943" source="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" target="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" xsi:type="Serving"/>
+    <relationship identifier="id-4392e8d2-addd-539e-bbab-8a0b4ff4cc54" source="id-b1357c3a-4428-5595-8de0-d7096e0d2a44" target="id-3ec76007-f616-5f00-8994-3c26f1e660a1" xsi:type="Assignment"/>
+    <relationship identifier="id-a3f1de07-aaae-5999-a3ef-e1b71cb9bc74" source="id-3ec76007-f616-5f00-8994-3c26f1e660a1" target="id-9a4ed64b-fb04-52a0-8b29-d4833e1feb14" xsi:type="Realization"/>
+    <relationship identifier="id-88f60cbe-36b3-5ab3-882d-c22f4a4f0a61" source="id-9a4ed64b-fb04-52a0-8b29-d4833e1feb14" target="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" xsi:type="Serving"/>
+    <relationship identifier="id-a739a09a-7ea0-511f-9fc4-5ad05dc39052" source="id-74698fb3-a4e3-52b5-aed9-055598cd9ed8" target="id-1d64d98d-512a-58e1-8a73-cd4111b11b5c" xsi:type="Assignment"/>
+    <relationship identifier="id-d7c458c7-529d-50db-81ea-529341b54c0e" source="id-1d64d98d-512a-58e1-8a73-cd4111b11b5c" target="id-125b9bd4-702d-559f-bb89-e5c84e2b621a" xsi:type="Realization"/>
+    <relationship identifier="id-1bb861b7-42ff-5a04-bb6a-aee719b4694c" source="id-125b9bd4-702d-559f-bb89-e5c84e2b621a" target="id-2578ed75-08d3-5300-9a46-974b8396b0d4" xsi:type="Serving"/>
+    <relationship identifier="id-ef06b2ff-5e53-5406-94da-49eb63f2fb4d" source="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" target="id-00eb10e7-c9f1-5261-85db-103c936f99c7" xsi:type="Serving"/>
+    <relationship identifier="id-b950d977-2cd5-5b46-a8e5-5f921e781d0d" source="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" target="id-00eb10e7-c9f1-5261-85db-103c936f99c7" xsi:type="Serving"/>
+    <relationship identifier="id-744c43d7-fd89-564a-bf73-bad519f28647" source="id-2578ed75-08d3-5300-9a46-974b8396b0d4" target="id-5d3f1d61-60b1-5275-82ca-957f1a89ef8a" xsi:type="Realization"/>
+    <relationship identifier="id-05e3cb48-997b-52a2-ab67-c034dc9448ff" source="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" target="id-284c0583-44b1-5487-b5f1-c8865167a995" xsi:type="Realization"/>
+    <relationship identifier="id-bc284c45-535a-5f17-9d69-0cbac4a4526d" source="id-2578ed75-08d3-5300-9a46-974b8396b0d4" target="id-dda4fa7b-3ba6-5b30-873f-f6826376f3cc" xsi:type="Realization"/>
+    <relationship identifier="id-66c15edc-fc16-53cc-80b1-9eb94b183aaa" source="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" target="id-9fc72d17-ebc3-5a94-803d-a0d0ad1de643" xsi:type="Realization"/>
+    <relationship identifier="id-918b0eb1-b791-5d03-9525-d9e2a264bcb6" source="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" target="id-e98148d3-9523-58d2-a749-4c5f10d8b32c" xsi:type="Realization"/>
+  </relationships>
+  <propertyDefinitions>
+    <propertyDefinition identifier="id-b11358bc-fffe-5c12-924e-48b64a21f30d" type="string">
+      <name>Baseline status</name>
+    </propertyDefinition>
+    <propertyDefinition identifier="id-3c8729bc-fcbc-52fc-821a-01cf20160043" type="string">
+      <name>Decision proposal</name>
+    </propertyDefinition>
+    <propertyDefinition identifier="id-2bf00a8f-c2f7-575f-b8a0-91532913f927" type="string">
+      <name>Alternative A</name>
+    </propertyDefinition>
+    <propertyDefinition identifier="id-e309c990-ec1e-5f2a-a39a-7d3148b7dfe3" type="string">
+      <name>Alternative B</name>
+    </propertyDefinition>
+  </propertyDefinitions>
+  <views>
+    <diagrams>
+      <view identifier="id-81d8ded4-97fb-5da8-a38a-ab4fadb8d450" xsi:type="Diagram">
+        <name>Publication architecture</name>
+        <documentation>Current system, separating verified components from configured automation.</documentation>
+        <node identifier="id-5d6efd53-79ee-5084-92ef-16d5516afb80" elementRef="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e43ce296-34e3-50e4-b128-523d28841bb0" elementRef="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" x="42" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-543f9438-b27f-518d-b761-ea140e16c3fc" elementRef="id-db195ab2-3706-5ba5-b163-9f91b2a181d4" x="546" y="104" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f693dc26-481e-592c-890b-296446fc0383" elementRef="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-fe357820-1c66-501a-a3b4-0c0b5afa6850" elementRef="id-907a4b80-668c-5254-a258-8930ff54c8ce" x="546" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-266be11b-a949-5dd1-a08b-fa0aa041d18b" elementRef="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-eba15337-5ca3-568c-989a-bab9fef528a3" elementRef="id-779928ee-406b-5fec-bec9-c401c6f2090f" x="42" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c5ab03cc-845f-5be6-8334-b968f50f79ac" elementRef="id-a40d113f-1931-576d-99db-6cfa9d010f5e" x="42" y="50" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-571b20ed-d06e-5f01-936d-032f496a81f5" relationshipRef="id-32d533e7-66f0-55f9-8f14-f9e0c4cea4bb" source="id-e43ce296-34e3-50e4-b128-523d28841bb0" target="id-5d6efd53-79ee-5084-92ef-16d5516afb80" xsi:type="Relationship">
+          <bendpoint x="245" y="292"/>
+          <bendpoint x="265" y="292"/>
+        </connection>
+        <connection identifier="id-8a9f1305-20ce-51e8-ad9d-2c55494d6a99" relationshipRef="id-d431eb9b-75da-5dc6-8c6d-539f5b7af3e8" source="id-5d6efd53-79ee-5084-92ef-16d5516afb80" target="id-fe357820-1c66-501a-a3b4-0c0b5afa6850" xsi:type="Relationship">
+          <bendpoint x="497" y="269"/>
+          <bendpoint x="517" y="264"/>
+        </connection>
+        <connection identifier="id-99fcefa4-5ef0-5f15-9583-511608c43bed" relationshipRef="id-b38d9220-8d53-5dc5-9d9c-e71270f377be" source="id-eba15337-5ca3-568c-989a-bab9fef528a3" target="id-f693dc26-481e-592c-890b-296446fc0383" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="186"/>
+        </connection>
+        <connection identifier="id-29a6c302-f015-54dd-83a6-e8080ec80726" relationshipRef="id-3f9aea65-7b77-59db-bf3b-be43e5d3a405" source="id-f693dc26-481e-592c-890b-296446fc0383" target="id-fe357820-1c66-501a-a3b4-0c0b5afa6850" xsi:type="Relationship">
+          <bendpoint x="497" y="210"/>
+          <bendpoint x="517" y="214"/>
+        </connection>
+        <connection identifier="id-e21da3bb-f7fd-5f6a-9b82-8196677e8f49" relationshipRef="id-2c76d15f-c3d4-544a-ad73-5755af15ac9c" source="id-f693dc26-481e-592c-890b-296446fc0383" target="id-543f9438-b27f-518d-b761-ea140e16c3fc" xsi:type="Relationship">
+          <bendpoint x="497" y="164"/>
+          <bendpoint x="517" y="159"/>
+        </connection>
+        <connection identifier="id-91e6c984-406e-573e-895d-3a383b17380c" relationshipRef="id-5d225b21-20c3-53ed-b16c-cc5912c3775b" source="id-c5ab03cc-845f-5be6-8334-b968f50f79ac" target="id-266be11b-a949-5dd1-a08b-fa0aa041d18b" xsi:type="Relationship">
+          <bendpoint x="245" y="82"/>
+          <bendpoint x="265" y="82"/>
+        </connection>
+        <connection identifier="id-01c5452d-a45b-51f8-a092-587340a9b401" relationshipRef="id-5c0c0011-360e-54c7-8ab4-e635aede5036" source="id-266be11b-a949-5dd1-a08b-fa0aa041d18b" target="id-543f9438-b27f-518d-b761-ea140e16c3fc" xsi:type="Relationship">
+          <bendpoint x="497" y="105"/>
+          <bendpoint x="517" y="109"/>
+        </connection>
+      </view>
+      <view identifier="id-48f4856e-cb8d-5d4e-b298-13f5410baeba" xsi:type="Diagram">
+        <name>Model conformance exploration</name>
+        <documentation>An initial working rule-check prototype, followed by a planned GAIA capability.</documentation>
+        <node identifier="id-44055a74-fc87-5ccd-b049-e50d2528ba3b" elementRef="id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-8b30fe20-44ba-59fa-80d7-5fdce2c9c2ce" elementRef="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" x="546" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-aee118b3-efeb-55cd-8be9-42caf9cca0a3" elementRef="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" x="42" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-6dc83b01-c86f-5635-b78f-26f245b6e153" elementRef="id-2a43acad-25b6-51dd-b66d-159987d4d089" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1d329668-15d0-5d8b-b091-421c5b5636b7" elementRef="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" x="42" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c512fcdf-07d2-533d-8b03-c9aa7c6ffd4e" elementRef="id-0794acf3-9785-52da-aff4-31214b8e7223" x="546" y="156" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-1e6adada-8584-5098-bcaf-cd9f43107e4d" relationshipRef="id-02b53275-7a9b-5323-823d-9b1e1d84f512" source="id-1d329668-15d0-5d8b-b091-421c5b5636b7" target="id-44055a74-fc87-5ccd-b049-e50d2528ba3b" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="186"/>
+        </connection>
+        <connection identifier="id-13199098-4f9d-5bb3-affe-3ca5c28f1a2b" relationshipRef="id-320ca5ab-e0e5-5b47-9d2b-6f8547880095" source="id-44055a74-fc87-5ccd-b049-e50d2528ba3b" target="id-c512fcdf-07d2-533d-8b03-c9aa7c6ffd4e" xsi:type="Relationship">
+          <bendpoint x="497" y="186"/>
+          <bendpoint x="517" y="186"/>
+        </connection>
+        <connection identifier="id-36bff69d-2ab9-5c7e-83a9-d4cafde25da3" relationshipRef="id-63dfed7f-2d68-5878-af8b-abcaaaf8cd2f" source="id-aee118b3-efeb-55cd-8be9-42caf9cca0a3" target="id-6dc83b01-c86f-5635-b78f-26f245b6e153" xsi:type="Relationship">
+          <bendpoint x="245" y="82"/>
+          <bendpoint x="265" y="82"/>
+        </connection>
+        <connection identifier="id-a0bdd676-3707-531d-81db-fee9fa9b376e" relationshipRef="id-79925938-38dc-5fc0-a701-0f253bcd5314" source="id-6dc83b01-c86f-5635-b78f-26f245b6e153" target="id-8b30fe20-44ba-59fa-80d7-5fdce2c9c2ce" xsi:type="Relationship">
+          <bendpoint x="497" y="82"/>
+          <bendpoint x="517" y="82"/>
+        </connection>
+      </view>
+      <view identifier="id-2f07c6e5-f6ce-56f3-b82f-2de9501c5f4c" xsi:type="Diagram">
+        <name>Model publication and generation</name>
+        <documentation>GAIA maintains the public Git model. The configured sync worker retrieves and validates it; the Architecture Lab generates views and exchange XML.</documentation>
+        <node identifier="id-8bd8fc57-9a52-56fc-b831-9f97b79a0937" elementRef="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" x="546" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-88a7154d-9c70-505a-95da-51876efce11a" elementRef="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" x="42" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-135dbb80-74ce-526f-a91c-650460e38915" elementRef="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e89d6aa0-1c1a-5290-9fec-5fb0055187c5" elementRef="id-82a3157f-9d97-5751-95eb-36d88ee7fa66" x="546" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-72c9ec3d-4127-575b-98a7-9b311568f996" elementRef="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" x="42" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-2ee9a9fa-1d32-518d-877d-0e5fcd135453" elementRef="id-f89a7778-43db-5e35-b90f-99abe848d6ee" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-63150ce5-37e1-5966-a287-970920d3d097" elementRef="id-0794acf3-9785-52da-aff4-31214b8e7223" x="546" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d11c4035-7097-5612-9343-11f303fd47cb" elementRef="id-779928ee-406b-5fec-bec9-c401c6f2090f" x="42" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-73366722-0156-5d3e-b125-a672b5f6ab78" elementRef="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-3d8a8812-1e55-5926-98ac-85719d896388" relationshipRef="id-f434fe97-e862-5887-86b0-d037d05c3505" source="id-88a7154d-9c70-505a-95da-51876efce11a" target="id-2ee9a9fa-1d32-518d-877d-0e5fcd135453" xsi:type="Relationship">
+          <bendpoint x="245" y="82"/>
+          <bendpoint x="265" y="82"/>
+        </connection>
+        <connection identifier="id-ed25bb37-ff76-598f-8db5-73e13d3953f0" relationshipRef="id-70672863-09b3-5b7f-8319-685fb6b5a9c6" source="id-2ee9a9fa-1d32-518d-877d-0e5fcd135453" target="id-e89d6aa0-1c1a-5290-9fec-5fb0055187c5" xsi:type="Relationship">
+          <bendpoint x="497" y="82"/>
+          <bendpoint x="517" y="82"/>
+        </connection>
+        <connection identifier="id-61e62e5e-305d-573a-aa35-589f8b8cf6c0" relationshipRef="id-6f61efb5-f42c-5d35-b063-4c8cc9209c01" source="id-d11c4035-7097-5612-9343-11f303fd47cb" target="id-73366722-0156-5d3e-b125-a672b5f6ab78" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="186"/>
+        </connection>
+        <connection identifier="id-b6a960c2-2a35-5f32-9dd0-ef36ad19c861" relationshipRef="id-937d8169-f6d0-55a6-9c95-741ee4ec5925" source="id-73366722-0156-5d3e-b125-a672b5f6ab78" target="id-e89d6aa0-1c1a-5290-9fec-5fb0055187c5" xsi:type="Relationship">
+          <bendpoint x="490" y="143"/>
+          <bendpoint x="523" y="129"/>
+        </connection>
+        <connection identifier="id-6bffc181-c735-5740-a645-0f2c0ae606b0" relationshipRef="id-0fa81e0d-96fc-5645-8eb1-f11ffbe3e0ce" source="id-73366722-0156-5d3e-b125-a672b5f6ab78" target="id-63150ce5-37e1-5966-a287-970920d3d097" xsi:type="Relationship">
+          <bendpoint x="497" y="186"/>
+          <bendpoint x="517" y="186"/>
+        </connection>
+        <connection identifier="id-3768d704-b640-522b-91ec-a1cac864a922" relationshipRef="id-1af6613d-d169-567c-8f36-52cca68677b9" source="id-72c9ec3d-4127-575b-98a7-9b311568f996" target="id-135dbb80-74ce-526f-a91c-650460e38915" xsi:type="Relationship">
+          <bendpoint x="245" y="292"/>
+          <bendpoint x="265" y="292"/>
+        </connection>
+        <connection identifier="id-1b6e5e72-af06-5a76-b99a-cfdce5deadae" relationshipRef="id-c54e0210-b40d-57e2-9bb1-a9b2c5fb93cd" source="id-135dbb80-74ce-526f-a91c-650460e38915" target="id-63150ce5-37e1-5966-a287-970920d3d097" xsi:type="Relationship">
+          <bendpoint x="490" y="248"/>
+          <bendpoint x="523" y="234"/>
+        </connection>
+        <connection identifier="id-b41a5d6a-89f3-50bc-880f-ab82b5b7ecb0" relationshipRef="id-b0bdc661-8dba-58c7-855e-7b94cb6f4547" source="id-135dbb80-74ce-526f-a91c-650460e38915" target="id-8bd8fc57-9a52-56fc-b831-9f97b79a0937" xsi:type="Relationship">
+          <bendpoint x="497" y="292"/>
+          <bendpoint x="517" y="292"/>
+        </connection>
+      </view>
+      <view identifier="id-400e30fb-d8f2-5d44-aaa5-426daa612894" xsi:type="Diagram">
+        <name>Mission 001 - Physical energy infrastructure</name>
+        <documentation>Fictional physical generation, battery charging/discharging and electrical distribution powering water treatment. No output or capacity claims.</documentation>
+        <node identifier="id-97c4fb63-ea2d-5030-a126-2d663e303fdd" elementRef="id-523205d4-17b9-5842-bc10-560022dc7e5b" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-320984b1-d5de-5513-8584-0d79909ccf1c" elementRef="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" x="546" y="104" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-4c8fdf72-8c86-53bd-b4ac-abc98bfee0a3" elementRef="id-64ca8376-2073-5666-a40b-391fa0d2d26d" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c99ec4af-8ced-5538-aa7e-a49ac082f269" elementRef="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" x="42" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-fb8fa2bc-bcc1-5752-805e-ba65d2adebad" elementRef="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" x="798" y="204" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-17e5fa32-6b84-5684-b389-f8b52e16a1e3" relationshipRef="id-a57f8a6c-af41-5391-9ac6-f2d3c34158fe" source="id-c99ec4af-8ced-5538-aa7e-a49ac082f269" target="id-4c8fdf72-8c86-53bd-b4ac-abc98bfee0a3" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="186"/>
+        </connection>
+        <connection identifier="id-56699028-b6a1-5177-8921-cd20d34fd865" relationshipRef="id-40f412ad-5a01-591f-9ded-2fb879fe0552" source="id-c99ec4af-8ced-5538-aa7e-a49ac082f269" target="id-97c4fb63-ea2d-5030-a126-2d663e303fdd" xsi:type="Relationship">
+          <bendpoint x="238" y="143"/>
+          <bendpoint x="271" y="129"/>
+        </connection>
+        <connection identifier="id-a67fb739-166b-5c90-ae4e-bf47f3a081bb" relationshipRef="id-cede5a29-d567-5c2a-bd13-4faafbbf10c6" source="id-c99ec4af-8ced-5538-aa7e-a49ac082f269" target="id-fb8fa2bc-bcc1-5752-805e-ba65d2adebad" xsi:type="Relationship">
+          <bendpoint x="262" y="228"/>
+          <bendpoint x="294" y="238"/>
+          <bendpoint x="478" y="238"/>
+          <bendpoint x="666" y="237"/>
+        </connection>
+        <connection identifier="id-1adc81e6-b207-5217-b687-9645f93796ac" relationshipRef="id-386450aa-b2e3-5370-a265-d9b8c90b320b" source="id-4c8fdf72-8c86-53bd-b4ac-abc98bfee0a3" target="id-320984b1-d5de-5513-8584-0d79909ccf1c" xsi:type="Relationship">
+          <bendpoint x="497" y="164"/>
+          <bendpoint x="517" y="159"/>
+        </connection>
+        <connection identifier="id-8a319a6d-d2f8-5783-900b-fc164618929e" relationshipRef="id-632f5845-7a57-556e-bb0a-859f4d8ff5b3" source="id-320984b1-d5de-5513-8584-0d79909ccf1c" target="id-97c4fb63-ea2d-5030-a126-2d663e303fdd" xsi:type="Relationship">
+          <bendpoint x="536" y="97"/>
+          <bendpoint x="511" y="92"/>
+        </connection>
+        <connection identifier="id-91a5ca4d-d211-5dec-a8f0-03c2dbadb438" relationshipRef="id-97586984-d29a-57b7-a751-717d489b20e2" source="id-97c4fb63-ea2d-5030-a126-2d663e303fdd" target="id-320984b1-d5de-5513-8584-0d79909ccf1c" xsi:type="Relationship">
+          <bendpoint x="488" y="119"/>
+          <bendpoint x="513" y="124"/>
+        </connection>
+        <connection identifier="id-b1dbb8ef-0f33-5d86-9a90-a651bd2ce0ea" relationshipRef="id-1caf7d71-cae0-5345-b8c1-b993eb741843" source="id-320984b1-d5de-5513-8584-0d79909ccf1c" target="id-fb8fa2bc-bcc1-5752-805e-ba65d2adebad" xsi:type="Relationship">
+          <bendpoint x="744" y="177"/>
+          <bendpoint x="774" y="188"/>
+        </connection>
+      </view>
+      <view identifier="id-9f4b8dff-fce9-5f52-8d9c-1e5dbe5aede9" xsi:type="Diagram">
+        <name>Mission 001 - Water processing and reserve</name>
+        <documentation>Conceptual treatment, storage and water-supply requirement. Continuous treatment versus energy-dependent batch treatment with a reserve remains an open design trade-off.</documentation>
+        <node identifier="id-354c175b-0139-58cb-badf-f690bbbffd9e" elementRef="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" x="42" y="152" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d00853de-b288-5398-b419-23d8065b0ad8" elementRef="id-1f69a230-6e60-5b5a-92db-7eb745485aaf" x="1050" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-cd3fef18-38a2-5fc2-af40-adf72e6a7e37" elementRef="id-8db7276a-9593-5421-87ac-b3b18df4ae13" x="798" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-631c38e5-d045-54d8-a78e-e226961451e8" elementRef="id-588a9be1-c465-571a-bb0d-1a155364dd2c" x="798" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-6b2c1872-ebaf-55a5-9d12-b5f48911d130" elementRef="id-9e78d17e-0961-5234-b035-d2cbe11b4368" x="1050" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-ee6de90c-bdd0-518d-bb6f-24d8783dd929" elementRef="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" x="42" y="256" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-49fc395f-4b76-5dc3-b8a2-7c769ee11ba4" elementRef="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" x="1302" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1143ea37-b27c-529c-bed2-fdda32fc9bd0" elementRef="id-325a2ed9-2014-55d5-af6f-96badc8f0297" x="1050" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e00463b4-a18b-57fe-be88-0e84e833ded1" elementRef="id-ce757d3f-a154-568f-8177-8549b72d7678" x="546" y="256" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9bcc2095-fdd0-57b1-9ed5-9a1c63301940" elementRef="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" x="294" y="160" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-579e1fcc-d9e5-5cbe-93e0-bb6783a3d93b" relationshipRef="id-cede5a29-d567-5c2a-bd13-4faafbbf10c6" source="id-ee6de90c-bdd0-518d-bb6f-24d8783dd929" target="id-9bcc2095-fdd0-57b1-9ed5-9a1c63301940" xsi:type="Relationship">
+          <bendpoint x="241" y="246"/>
+          <bendpoint x="269" y="236"/>
+        </connection>
+        <connection identifier="id-2dfd2231-e496-5ebe-8419-54721ae8d70f" relationshipRef="id-47d86468-6142-5d5d-b1d7-01fd84981dae" source="id-ee6de90c-bdd0-518d-bb6f-24d8783dd929" target="id-e00463b4-a18b-57fe-be88-0e84e833ded1" xsi:type="Relationship">
+          <bendpoint x="314" y="288"/>
+          <bendpoint x="445" y="288"/>
+        </connection>
+        <connection identifier="id-1f036f5b-7fd6-5061-a55c-6fc71da8feb9" relationshipRef="id-1caf7d71-cae0-5345-b8c1-b993eb741843" source="id-354c175b-0139-58cb-badf-f690bbbffd9e" target="id-9bcc2095-fdd0-57b1-9ed5-9a1c63301940" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="187"/>
+        </connection>
+        <connection identifier="id-622e1862-fb6f-5ede-aec4-ae9516d88805" relationshipRef="id-68a98152-1131-5fc9-adf4-12ca52dad3d1" source="id-9bcc2095-fdd0-57b1-9ed5-9a1c63301940" target="id-631c38e5-d045-54d8-a78e-e226961451e8" xsi:type="Relationship">
+          <bendpoint x="566" y="189"/>
+          <bendpoint x="697" y="188"/>
+        </connection>
+        <connection identifier="id-ef76f089-ae85-5275-ac0a-6ef64293ad33" relationshipRef="id-4749104f-5f93-5b51-9a53-05c551fe39ea" source="id-e00463b4-a18b-57fe-be88-0e84e833ded1" target="id-cd3fef18-38a2-5fc2-af40-adf72e6a7e37" xsi:type="Relationship">
+          <bendpoint x="749" y="289"/>
+          <bendpoint x="769" y="290"/>
+        </connection>
+        <connection identifier="id-146156d1-fe35-55b6-979e-a6e482def77e" relationshipRef="id-f5096b65-c30d-52c7-8af6-01283f8b58e3" source="id-631c38e5-d045-54d8-a78e-e226961451e8" target="id-d00853de-b288-5398-b419-23d8065b0ad8" xsi:type="Relationship">
+          <bendpoint x="994" y="143"/>
+          <bendpoint x="1027" y="129"/>
+        </connection>
+        <connection identifier="id-c0a47739-7721-540c-a710-9b2bde7b490a" relationshipRef="id-0aa81d19-798f-5805-9455-c3f2f758443c" source="id-631c38e5-d045-54d8-a78e-e226961451e8" target="id-6b2c1872-ebaf-55a5-9d12-b5f48911d130" xsi:type="Relationship">
+          <bendpoint x="994" y="230"/>
+          <bendpoint x="1027" y="244"/>
+        </connection>
+        <connection identifier="id-36c70370-35be-5a6e-8101-67034b95987d" relationshipRef="id-c33496fa-6d24-5c8e-9ffd-8d1bd6ad59a0" source="id-9bcc2095-fdd0-57b1-9ed5-9a1c63301940" target="id-e00463b4-a18b-57fe-be88-0e84e833ded1" xsi:type="Relationship">
+          <bendpoint x="493" y="232"/>
+          <bendpoint x="521" y="242"/>
+        </connection>
+        <connection identifier="id-5dec843b-94f4-5a57-b8f6-5bce6aa1b546" relationshipRef="id-f04e272e-7e1f-5c91-9cdd-3ea8b809939a" source="id-cd3fef18-38a2-5fc2-af40-adf72e6a7e37" target="id-6b2c1872-ebaf-55a5-9d12-b5f48911d130" xsi:type="Relationship">
+          <bendpoint x="1001" y="292"/>
+          <bendpoint x="1021" y="292"/>
+        </connection>
+        <connection identifier="id-0949b875-ebc5-54b3-9e77-3b07135d6fda" relationshipRef="id-b5e01cc3-dfdb-5a6d-9aea-3c81a6fc6ebe" source="id-cd3fef18-38a2-5fc2-af40-adf72e6a7e37" target="id-1143ea37-b27c-529c-bed2-fdda32fc9bd0" xsi:type="Relationship">
+          <bendpoint x="994" y="248"/>
+          <bendpoint x="1027" y="234"/>
+        </connection>
+        <connection identifier="id-81e5997d-da80-56de-81f2-bbdc228d490f" relationshipRef="id-5dd9398b-2bd5-59bd-a2a8-1526ceff4138" source="id-631c38e5-d045-54d8-a78e-e226961451e8" target="id-1143ea37-b27c-529c-bed2-fdda32fc9bd0" xsi:type="Relationship">
+          <bendpoint x="1001" y="186"/>
+          <bendpoint x="1021" y="186"/>
+        </connection>
+        <connection identifier="id-87672821-d611-5583-a7b8-b19e4cf2559a" relationshipRef="id-ba7fac3f-c143-5e06-b43a-cff6c382c77b" source="id-1143ea37-b27c-529c-bed2-fdda32fc9bd0" target="id-49fc395f-4b76-5dc3-b8a2-7c769ee11ba4" xsi:type="Relationship">
+          <bendpoint x="1253" y="186"/>
+          <bendpoint x="1273" y="186"/>
+        </connection>
+      </view>
+      <view identifier="id-95924efb-ad3b-51e9-b990-445b7f47b1ae" xsi:type="Diagram">
+        <name>Mission 001 - Water demand and reserve policy</name>
+        <documentation>Proposed fixed-floor versus demand-aware policy: assess essential demand and stored water, conditionally request treatment or prioritize release. Intervention depends on energy and a policy whose parameters remain open. No operating capacity is claimed.</documentation>
+        <node identifier="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" elementRef="id-1efa5291-76bd-5b08-b537-0958b63a2649" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e5c73ab3-90e0-5ccd-86e9-cce466a942e6" elementRef="id-4dc644f2-3218-54e8-a512-4279862e0798" x="1050" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-69eca030-fc8a-5a81-82d4-8a7133eb7228" elementRef="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" x="42" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-07659f2f-7287-5119-9b14-a64ab730d6cf" elementRef="id-73d78a4b-3d36-5a46-9faf-756451f12d78" x="798" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-24c7f8cb-a458-5dd1-9fc3-14c4c85f6a37" elementRef="id-5ce770b3-9f3a-564b-a216-b6a6ce80ed2f" x="546" y="116" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-91cae589-0709-50e3-88de-b480674a8dd2" elementRef="id-8db7276a-9593-5421-87ac-b3b18df4ae13" x="546" y="308" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a328dc1c-8bd4-5403-b0e7-02a251212ed7" elementRef="id-588a9be1-c465-571a-bb0d-1a155364dd2c" x="546" y="414" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a42af40a-6363-5df8-9e28-85709356cae5" elementRef="id-9e78d17e-0961-5234-b035-d2cbe11b4368" x="798" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-eb6a3910-9899-5ed3-853f-c289b50fb742" elementRef="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" x="798" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-edc3938d-ca2a-5586-8c74-63fa264455a9" elementRef="id-325a2ed9-2014-55d5-af6f-96badc8f0297" x="798" y="366" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-f2e12ca1-21b3-5f81-8c89-ea5ce3facd28" relationshipRef="id-485ef6e6-c959-5444-9891-0ae6b92c46c9" source="id-69eca030-fc8a-5a81-82d4-8a7133eb7228" target="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" xsi:type="Relationship">
+          <bendpoint x="245" y="292"/>
+          <bendpoint x="265" y="292"/>
+        </connection>
+        <connection identifier="id-db01d759-7cc0-58e9-af16-2a6acaae5f0d" relationshipRef="id-6b581fbc-31e8-533a-9300-deb1975d21bf" source="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" target="id-a42af40a-6363-5df8-9e28-85709356cae5" xsi:type="Relationship">
+          <bendpoint x="514" y="288"/>
+          <bendpoint x="546" y="288"/>
+          <bendpoint x="730" y="288"/>
+          <bendpoint x="756" y="288"/>
+        </connection>
+        <connection identifier="id-f1aaba76-8256-544e-944f-f2752aaf9ec7" relationshipRef="id-285651fe-bd55-555a-9e06-9a2196e9345a" source="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" target="id-24c7f8cb-a458-5dd1-9fc3-14c4c85f6a37" xsi:type="Relationship">
+          <bendpoint x="481" y="238"/>
+          <bendpoint x="533" y="207"/>
+        </connection>
+        <connection identifier="id-a59ed908-efa0-5224-acf5-c3655ff457e5" relationshipRef="id-3b9cad90-28a7-5568-a0c9-fe7d5061e7a6" source="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" target="id-a328dc1c-8bd4-5403-b0e7-02a251212ed7" xsi:type="Relationship">
+          <bendpoint x="484" y="353"/>
+          <bendpoint x="546" y="392"/>
+          <bendpoint x="558" y="399"/>
+        </connection>
+        <connection identifier="id-ee683584-f19d-59cc-943a-027b506afa8c" relationshipRef="id-0d6be88d-1578-56ff-805b-9f851c61a92f" source="id-5db4a61c-c45f-54ce-be4b-ba1fdb0e7322" target="id-91cae589-0709-50e3-88de-b480674a8dd2" xsi:type="Relationship">
+          <bendpoint x="497" y="313"/>
+          <bendpoint x="517" y="316"/>
+        </connection>
+        <connection identifier="id-808be066-787c-5ca8-87af-2fbacae8ca54" relationshipRef="id-404768c7-b171-53b8-8a3a-44c480c89085" source="id-eb6a3910-9899-5ed3-853f-c289b50fb742" target="id-e5c73ab3-90e0-5ccd-86e9-cce466a942e6" xsi:type="Relationship">
+          <bendpoint x="1001" y="186"/>
+          <bendpoint x="1021" y="186"/>
+        </connection>
+        <connection identifier="id-ea7b2dd3-17d2-5845-9101-0f4b63db28a8" relationshipRef="id-7a7bc181-e8fe-5fca-95ec-773596527b7d" source="id-07659f2f-7287-5119-9b14-a64ab730d6cf" target="id-e5c73ab3-90e0-5ccd-86e9-cce466a942e6" xsi:type="Relationship">
+          <bendpoint x="994" y="125"/>
+          <bendpoint x="1027" y="139"/>
+        </connection>
+        <connection identifier="id-c5901262-5d87-561b-b527-a80d8e1fbe01" relationshipRef="id-f0795e17-b430-5867-b3c7-dd0185038e5b" source="id-edc3938d-ca2a-5586-8c74-63fa264455a9" target="id-e5c73ab3-90e0-5ccd-86e9-cce466a942e6" xsi:type="Relationship">
+          <bendpoint x="965" y="354"/>
+          <bendpoint x="982" y="344"/>
+          <bendpoint x="1055" y="272"/>
+        </connection>
+        <connection identifier="id-d057c371-b97b-54c6-b2a9-9d0957aec2f2" relationshipRef="id-5dd9398b-2bd5-59bd-a2a8-1526ceff4138" source="id-a328dc1c-8bd4-5403-b0e7-02a251212ed7" target="id-edc3938d-ca2a-5586-8c74-63fa264455a9" xsi:type="Relationship">
+          <bendpoint x="749" y="423"/>
+          <bendpoint x="769" y="420"/>
+        </connection>
+        <connection identifier="id-b2f79738-fec6-5c55-a016-646d5cb7bdd8" relationshipRef="id-b5e01cc3-dfdb-5a6d-9aea-3c81a6fc6ebe" source="id-91cae589-0709-50e3-88de-b480674a8dd2" target="id-edc3938d-ca2a-5586-8c74-63fa264455a9" xsi:type="Relationship">
+          <bendpoint x="749" y="365"/>
+          <bendpoint x="769" y="369"/>
+        </connection>
+        <connection identifier="id-c9a92d74-bcf6-5069-ba89-c6e972a9826c" relationshipRef="id-f04e272e-7e1f-5c91-9cdd-3ea8b809939a" source="id-91cae589-0709-50e3-88de-b480674a8dd2" target="id-a42af40a-6363-5df8-9e28-85709356cae5" xsi:type="Relationship">
+          <bendpoint x="749" y="318"/>
+          <bendpoint x="769" y="315"/>
+        </connection>
+      </view>
+      <view identifier="id-c5e8f201-238b-50eb-a9c6-9685d09d9168" xsi:type="Diagram">
+        <name>Mission 001 - Protect reserve control power</name>
+        <documentation>Provisional comparison: shared upstream energy supply, proposed priority branch for water reserve control and flexible treatment path. No independent backup or sized protection is implied.</documentation>
+        <node identifier="id-c7e0c84b-c76c-5992-8fbf-c9224f5f20cd" elementRef="id-1efa5291-76bd-5b08-b537-0958b63a2649" x="1050" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-df168dda-559c-5790-8d80-853ba84bfc86" elementRef="id-523205d4-17b9-5842-bc10-560022dc7e5b" x="42" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a1dbf657-4835-500e-af8d-4d7b52c9b0b9" elementRef="id-13543634-005d-5341-87ab-d763c7c0c01c" x="546" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-4b2739ba-ab6a-5e70-847b-6d46f871d204" elementRef="id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6" x="294" y="104" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-86c6dc07-eb74-5d51-9121-b6188b13f2c0" elementRef="id-4dc644f2-3218-54e8-a512-4279862e0798" x="546" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-77dfb7e4-34aa-5b5a-9dd0-f8b3c168778b" elementRef="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9c0e675f-d399-5e25-bd1b-d4620c4b97be" elementRef="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" x="798" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d1c3bb64-49d8-56a4-ba52-fa062cb5d72d" elementRef="id-64ca8376-2073-5666-a40b-391fa0d2d26d" x="42" y="312" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d6e384d4-92ec-5bd3-8e1e-3ae9c3532cdb" elementRef="id-8db7276a-9593-5421-87ac-b3b18df4ae13" x="1302" y="102" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e0ac5c82-afa4-5005-93b7-72fefe0291d0" elementRef="id-588a9be1-c465-571a-bb0d-1a155364dd2c" x="1302" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-44590390-1f23-5369-bd3f-4c2a7e25f10f" elementRef="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" x="546" y="260" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-d25bdc0e-b727-5001-90bc-0e54493553c2" relationshipRef="id-386450aa-b2e3-5370-a265-d9b8c90b320b" source="id-d1c3bb64-49d8-56a4-ba52-fa062cb5d72d" target="id-77dfb7e4-34aa-5b5a-9dd0-f8b3c168778b" xsi:type="Relationship">
+          <bendpoint x="245" y="321"/>
+          <bendpoint x="265" y="316"/>
+        </connection>
+        <connection identifier="id-461340c4-945c-5a75-b471-668b39b01933" relationshipRef="id-97586984-d29a-57b7-a751-717d489b20e2" source="id-df168dda-559c-5790-8d80-853ba84bfc86" target="id-77dfb7e4-34aa-5b5a-9dd0-f8b3c168778b" xsi:type="Relationship">
+          <bendpoint x="245" y="262"/>
+          <bendpoint x="265" y="266"/>
+        </connection>
+        <connection identifier="id-8daa59c6-425c-5d0e-a84a-f52eeeffcc36" relationshipRef="id-1caf7d71-cae0-5345-b8c1-b993eb741843" source="id-77dfb7e4-34aa-5b5a-9dd0-f8b3c168778b" target="id-44590390-1f23-5369-bd3f-4c2a7e25f10f" xsi:type="Relationship">
+          <bendpoint x="497" y="292"/>
+          <bendpoint x="517" y="292"/>
+        </connection>
+        <connection identifier="id-be9d7eeb-faa9-57c1-8ca4-8b66cad12c58" relationshipRef="id-10f437b0-68f4-58e2-b224-89dd782ded8b" source="id-77dfb7e4-34aa-5b5a-9dd0-f8b3c168778b" target="id-a1dbf657-4835-500e-af8d-4d7b52c9b0b9" xsi:type="Relationship">
+          <bendpoint x="490" y="248"/>
+          <bendpoint x="523" y="234"/>
+        </connection>
+        <connection identifier="id-119a444a-40c9-5aba-9f5d-d1bd480c2592" relationshipRef="id-abc2a5f4-1a92-52c0-b77c-51a4ebe4f793" source="id-a1dbf657-4835-500e-af8d-4d7b52c9b0b9" target="id-9c0e675f-d399-5e25-bd1b-d4620c4b97be" xsi:type="Relationship">
+          <bendpoint x="749" y="186"/>
+          <bendpoint x="769" y="186"/>
+        </connection>
+        <connection identifier="id-4a852197-51f7-5d29-b7e0-da343916cc2b" relationshipRef="id-abe15580-8164-5d81-8c70-94e326e88525" source="id-4b2739ba-ab6a-5e70-847b-6d46f871d204" target="id-a1dbf657-4835-500e-af8d-4d7b52c9b0b9" xsi:type="Relationship">
+          <bendpoint x="497" y="157"/>
+          <bendpoint x="517" y="162"/>
+        </connection>
+        <connection identifier="id-59bfdbff-5197-58f6-9028-4f0921b2696e" relationshipRef="id-1fb4aa31-0e99-52db-817b-e34377280ed7" source="id-4b2739ba-ab6a-5e70-847b-6d46f871d204" target="id-86c6dc07-eb74-5d51-9121-b6188b13f2c0" xsi:type="Relationship">
+          <bendpoint x="497" y="111"/>
+          <bendpoint x="517" y="107"/>
+        </connection>
+        <connection identifier="id-948e1d04-349f-5c30-95e0-5fc56cf18c4c" relationshipRef="id-485ef6e6-c959-5444-9891-0ae6b92c46c9" source="id-9c0e675f-d399-5e25-bd1b-d4620c4b97be" target="id-c7e0c84b-c76c-5992-8fbf-c9224f5f20cd" xsi:type="Relationship">
+          <bendpoint x="1001" y="186"/>
+          <bendpoint x="1021" y="186"/>
+        </connection>
+        <connection identifier="id-d2e573ea-059c-58f0-b32c-e455033a8ba3" relationshipRef="id-0d6be88d-1578-56ff-805b-9f851c61a92f" source="id-c7e0c84b-c76c-5992-8fbf-c9224f5f20cd" target="id-d6e384d4-92ec-5bd3-8e1e-3ae9c3532cdb" xsi:type="Relationship">
+          <bendpoint x="1253" y="163"/>
+          <bendpoint x="1273" y="159"/>
+        </connection>
+        <connection identifier="id-26fb456c-3aef-5dda-bc9d-ce52e2b5e00f" relationshipRef="id-3b9cad90-28a7-5568-a0c9-fe7d5061e7a6" source="id-c7e0c84b-c76c-5992-8fbf-c9224f5f20cd" target="id-e0ac5c82-afa4-5005-93b7-72fefe0291d0" xsi:type="Relationship">
+          <bendpoint x="1253" y="209"/>
+          <bendpoint x="1273" y="214"/>
+        </connection>
+      </view>
+      <view identifier="id-05710ccb-7fa1-577d-b1ae-c244d47afc10" xsi:type="Diagram">
+        <name>Mission 001 - Candidate essential water delivery chain</name>
+        <documentation>Proposed shared-upstream priority candidate (B): distinguish power to sensing/control/release, information and water at the outlet. The model exposes dependencies but does not establish physical independence, sufficient capacity or downstream delivery.</documentation>
+        <node identifier="id-ff5a75b0-3e8a-5cb3-9abb-5f38480843c1" elementRef="id-1efa5291-76bd-5b08-b537-0958b63a2649" x="1302" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b373baed-d8df-5daa-a804-bda05beb4c69" elementRef="id-523205d4-17b9-5842-bc10-560022dc7e5b" x="42" y="154" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b0b31732-e275-59ec-b5fc-685e3b887eea" elementRef="id-13543634-005d-5341-87ab-d763c7c0c01c" x="546" y="154" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-cbd57ce3-d867-5410-a8f1-efdee81c32ad" elementRef="id-4dc644f2-3218-54e8-a512-4279862e0798" x="2058" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a3751a23-5826-5355-8e1f-719a5d7bbc93" elementRef="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" x="294" y="154" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-6dbb4533-6b88-5ce5-83c1-a2f4ed2fe430" elementRef="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" x="1302" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-677ce9e8-2ffe-5c18-8568-a400e24e9088" elementRef="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" x="1050" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d2fc4d92-ab5d-5f2b-8144-538f1b75e50d" elementRef="id-7c3b9686-8952-545c-a861-533aa5df7525" x="798" y="154" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b9dd4588-a417-5dbb-970f-592306766faa" elementRef="id-8db7276a-9593-5421-87ac-b3b18df4ae13" x="1554" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c15c96e2-8cdc-513f-be7a-d2051eb53a3a" elementRef="id-9e78d17e-0961-5234-b035-d2cbe11b4368" x="1806" y="102" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9f865fa0-615b-59ee-88fc-7c1e4bcc4e2e" elementRef="id-325a2ed9-2014-55d5-af6f-96badc8f0297" x="1806" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-7516bc2c-63e5-5986-9328-d6bb27c189c5" elementRef="id-ce757d3f-a154-568f-8177-8549b72d7678" x="1050" y="156" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-35f76f32-f126-5198-91e1-959418421b49" relationshipRef="id-97586984-d29a-57b7-a751-717d489b20e2" source="id-b373baed-d8df-5daa-a804-bda05beb4c69" target="id-a3751a23-5826-5355-8e1f-719a5d7bbc93" xsi:type="Relationship">
+          <bendpoint x="245" y="184"/>
+          <bendpoint x="265" y="184"/>
+        </connection>
+        <connection identifier="id-fa745df3-3c99-57e0-9e06-fc0552fce08d" relationshipRef="id-10f437b0-68f4-58e2-b224-89dd782ded8b" source="id-a3751a23-5826-5355-8e1f-719a5d7bbc93" target="id-b0b31732-e275-59ec-b5fc-685e3b887eea" xsi:type="Relationship">
+          <bendpoint x="497" y="184"/>
+          <bendpoint x="517" y="184"/>
+        </connection>
+        <connection identifier="id-488ab810-48e7-59a6-b2ac-87462f4909ea" relationshipRef="id-abc2a5f4-1a92-52c0-b77c-51a4ebe4f793" source="id-b0b31732-e275-59ec-b5fc-685e3b887eea" target="id-677ce9e8-2ffe-5c18-8568-a400e24e9088" xsi:type="Relationship">
+          <bendpoint x="766" y="142"/>
+          <bendpoint x="798" y="132"/>
+          <bendpoint x="939" y="111"/>
+        </connection>
+        <connection identifier="id-f8cbba88-48eb-503d-a146-df4bb073839b" relationshipRef="id-485ef6e6-c959-5444-9891-0ae6b92c46c9" source="id-677ce9e8-2ffe-5c18-8568-a400e24e9088" target="id-ff5a75b0-3e8a-5cb3-9abb-5f38480843c1" xsi:type="Relationship">
+          <bendpoint x="1253" y="82"/>
+          <bendpoint x="1273" y="82"/>
+        </connection>
+        <connection identifier="id-9551c34b-4e7e-5da7-852a-78086a352194" relationshipRef="id-0d6be88d-1578-56ff-805b-9f851c61a92f" source="id-ff5a75b0-3e8a-5cb3-9abb-5f38480843c1" target="id-b9dd4588-a417-5dbb-970f-592306766faa" xsi:type="Relationship">
+          <bendpoint x="1498" y="125"/>
+          <bendpoint x="1531" y="139"/>
+        </connection>
+        <connection identifier="id-c4e37178-02dc-53cb-b8eb-010f5d8a11dc" relationshipRef="id-4749104f-5f93-5b51-9a53-05c551fe39ea" source="id-7516bc2c-63e5-5986-9328-d6bb27c189c5" target="id-b9dd4588-a417-5dbb-970f-592306766faa" xsi:type="Relationship">
+          <bendpoint x="1270" y="229"/>
+          <bendpoint x="1302" y="240"/>
+          <bendpoint x="1486" y="240"/>
+          <bendpoint x="1513" y="231"/>
+        </connection>
+        <connection identifier="id-b71e6066-46a8-5a95-931a-d4766ce8a5d5" relationshipRef="id-f04e272e-7e1f-5c91-9cdd-3ea8b809939a" source="id-b9dd4588-a417-5dbb-970f-592306766faa" target="id-c15c96e2-8cdc-513f-be7a-d2051eb53a3a" xsi:type="Relationship">
+          <bendpoint x="1757" y="163"/>
+          <bendpoint x="1777" y="159"/>
+        </connection>
+        <connection identifier="id-202b9ff3-684f-5480-93a5-0f7552c6b889" relationshipRef="id-b5e01cc3-dfdb-5a6d-9aea-3c81a6fc6ebe" source="id-b9dd4588-a417-5dbb-970f-592306766faa" target="id-9f865fa0-615b-59ee-88fc-7c1e4bcc4e2e" xsi:type="Relationship">
+          <bendpoint x="1757" y="209"/>
+          <bendpoint x="1777" y="214"/>
+        </connection>
+        <connection identifier="id-6e6813cf-9d79-5479-abc3-0b0f1065cca6" relationshipRef="id-f0795e17-b430-5867-b3c7-dd0185038e5b" source="id-9f865fa0-615b-59ee-88fc-7c1e4bcc4e2e" target="id-cbd57ce3-d867-5410-a8f1-efdee81c32ad" xsi:type="Relationship">
+          <bendpoint x="2009" y="238"/>
+          <bendpoint x="2029" y="238"/>
+        </connection>
+        <connection identifier="id-42531526-5562-5eb8-a82a-88262c0642fe" relationshipRef="id-870f6de8-2fae-5bfa-8084-b20a50762bb2" source="id-d2fc4d92-ab5d-5f2b-8144-538f1b75e50d" target="id-7516bc2c-63e5-5986-9328-d6bb27c189c5" xsi:type="Relationship">
+          <bendpoint x="1001" y="185"/>
+          <bendpoint x="1021" y="186"/>
+        </connection>
+        <connection identifier="id-2ccb5905-4627-5391-ab69-54fc1ac07576" relationshipRef="id-da35b004-10dc-52d2-ac9a-7f8c803162bd" source="id-b0b31732-e275-59ec-b5fc-685e3b887eea" target="id-d2fc4d92-ab5d-5f2b-8144-538f1b75e50d" xsi:type="Relationship">
+          <bendpoint x="749" y="184"/>
+          <bendpoint x="769" y="184"/>
+        </connection>
+        <connection identifier="id-97c7c0e8-c810-5b88-b7f9-03476f89c84c" relationshipRef="id-e952a190-c385-5aec-99ff-7ffa407ad346" source="id-d2fc4d92-ab5d-5f2b-8144-538f1b75e50d" target="id-677ce9e8-2ffe-5c18-8568-a400e24e9088" xsi:type="Relationship">
+          <bendpoint x="995" y="142"/>
+          <bendpoint x="1027" y="129"/>
+        </connection>
+        <connection identifier="id-900a8a87-8a39-510b-8d45-fdd5f5b3949a" relationshipRef="id-0cc528cb-faab-5541-9c39-9abb516f9789" source="id-b0b31732-e275-59ec-b5fc-685e3b887eea" target="id-6dbb4533-6b88-5ce5-83c1-a2f4ed2fe430" xsi:type="Relationship">
+          <bendpoint x="766" y="227"/>
+          <bendpoint x="798" y="238"/>
+          <bendpoint x="1050" y="240"/>
+          <bendpoint x="1234" y="240"/>
+          <bendpoint x="1261" y="231"/>
+        </connection>
+        <connection identifier="id-e079d2ab-04c7-5cf5-a16a-8703214c3073" relationshipRef="id-48c903cf-dc4f-543c-a628-dc5425122448" source="id-677ce9e8-2ffe-5c18-8568-a400e24e9088" target="id-6dbb4533-6b88-5ce5-83c1-a2f4ed2fe430" xsi:type="Relationship">
+          <bendpoint x="1246" y="125"/>
+          <bendpoint x="1279" y="139"/>
+        </connection>
+        <connection identifier="id-d037d783-9d92-51b6-8e97-fca08e5b5e84" relationshipRef="id-1f0b9f1d-afc1-58d1-b898-761547eaaa56" source="id-7516bc2c-63e5-5986-9328-d6bb27c189c5" target="id-6dbb4533-6b88-5ce5-83c1-a2f4ed2fe430" xsi:type="Relationship">
+          <bendpoint x="1253" y="186"/>
+          <bendpoint x="1273" y="186"/>
+        </connection>
+        <connection identifier="id-7664700a-f710-5dbc-8fa7-783c1c746134" relationshipRef="id-feb5aafd-5f93-5ee5-8dd0-7db5e75a5b49" source="id-6dbb4533-6b88-5ce5-83c1-a2f4ed2fe430" target="id-b9dd4588-a417-5dbb-970f-592306766faa" xsi:type="Relationship">
+          <bendpoint x="1505" y="186"/>
+          <bendpoint x="1525" y="186"/>
+        </connection>
+      </view>
+      <view identifier="id-3df3f720-a9de-5140-b069-bd75824a0a15" xsi:type="Diagram">
+        <name>One proposal, multiple reviews</name>
+        <documentation>Responsibility and possible handoffs. Detailed conditions belong to the process and decision tables.</documentation>
+        <node identifier="id-811b8378-bf0f-57ad-9410-1be0a33dee71" elementRef="id-9656f4dd-ca7f-5ede-960d-826a2c066125" x="42" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-76f8c388-e442-5530-804a-e4c116847370" elementRef="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" x="294" y="212" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-02253f05-6fe4-5930-9d3c-bde526818ce5" elementRef="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" x="798" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-fe19321d-4c7f-5896-8ca8-92c208ddf96c" elementRef="id-00555522-9cb0-5704-a26f-62943b1de17d" x="798" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-fb4b3bc1-b5b8-5384-a781-4c567bdf2e37" elementRef="id-00eb10e7-c9f1-5261-85db-103c936f99c7" x="1302" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-811ab621-852f-5d32-8c7a-6ff18b553eec" elementRef="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" x="1050" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-27ab82b6-6d8f-521b-bb69-c9c4119dbff4" elementRef="id-39759278-737c-5d14-a598-e178811a28f0" x="1050" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" elementRef="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" x="546" y="212" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3948ec3d-c708-5d1a-9f5a-5ad2efd91af2" elementRef="id-4e284fe2-e5aa-538a-8ed4-0f745e0b7cff" x="294" y="108" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-12030990-2e48-5a5d-8463-3292f228b4c1" elementRef="id-2578ed75-08d3-5300-9a46-974b8396b0d4" x="798" y="260" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-3adeea80-e2fc-594e-b780-8daa92b7321b" relationshipRef="id-f7d19605-26d2-5600-96fc-a76d2a02a642" source="id-811b8378-bf0f-57ad-9410-1be0a33dee71" target="id-76f8c388-e442-5530-804a-e4c116847370" xsi:type="Relationship">
+          <bendpoint x="245" y="270"/>
+          <bendpoint x="265" y="267"/>
+        </connection>
+        <connection identifier="id-2ed5957e-f771-521f-b301-7adeb989ca1a" relationshipRef="id-f594f641-9259-5501-b326-2e53591180af" source="id-811b8378-bf0f-57ad-9410-1be0a33dee71" target="id-12030990-2e48-5a5d-8463-3292f228b4c1" xsi:type="Relationship">
+          <bendpoint x="262" y="295"/>
+          <bendpoint x="294" y="296"/>
+          <bendpoint x="730" y="296"/>
+          <bendpoint x="756" y="295"/>
+        </connection>
+        <connection identifier="id-d3f8d86c-ce96-5c73-b4c4-467cd2dbcb89" relationshipRef="id-39f65d73-e431-51d7-ac56-31887e665891" source="id-3948ec3d-c708-5d1a-9f5a-5ad2efd91af2" target="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" xsi:type="Relationship">
+          <bendpoint x="490" y="182"/>
+          <bendpoint x="523" y="196"/>
+        </connection>
+        <connection identifier="id-14245b5c-f882-5dc4-9979-aa6d91151956" relationshipRef="id-07413061-7d62-533b-8470-92f21d7211de" source="id-fe19321d-4c7f-5896-8ca8-92c208ddf96c" target="id-27ab82b6-6d8f-521b-bb69-c9c4119dbff4" xsi:type="Relationship">
+          <bendpoint x="994" y="125"/>
+          <bendpoint x="1027" y="139"/>
+        </connection>
+        <connection identifier="id-5f31ec29-4f91-5ee1-a2f8-04340c74e66d" relationshipRef="id-7713efb2-e4f4-5dac-bb8b-adb80e89c673" source="id-fe19321d-4c7f-5896-8ca8-92c208ddf96c" target="id-811ab621-852f-5d32-8c7a-6ff18b553eec" xsi:type="Relationship">
+          <bendpoint x="1001" y="82"/>
+          <bendpoint x="1021" y="82"/>
+        </connection>
+        <connection identifier="id-889c66f5-d04d-5fbf-827e-28748b900c3b" relationshipRef="id-75c16404-8413-5069-8c2d-60c056ae1ef4" source="id-76f8c388-e442-5530-804a-e4c116847370" target="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" xsi:type="Relationship">
+          <bendpoint x="497" y="244"/>
+          <bendpoint x="517" y="244"/>
+        </connection>
+        <connection identifier="id-2b909a43-8f6a-5191-a386-41dcfaac984f" relationshipRef="id-90552198-d522-5108-8aa2-cd7488223b25" source="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" target="id-12030990-2e48-5a5d-8463-3292f228b4c1" xsi:type="Relationship">
+          <bendpoint x="745" y="280"/>
+          <bendpoint x="767" y="284"/>
+        </connection>
+        <connection identifier="id-96ca767c-c0b2-583e-8cf0-98f74cf494cf" relationshipRef="id-dc08d2e7-cc71-594b-82e5-355e5a6c5899" source="id-12030990-2e48-5a5d-8463-3292f228b4c1" target="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" xsi:type="Relationship">
+          <bendpoint x="783" y="255"/>
+          <bendpoint x="761" y="251"/>
+        </connection>
+        <connection identifier="id-f7a06d57-f56c-5c15-9903-f47ae94e80c7" relationshipRef="id-40f09a71-cdb0-5f9c-a4f5-0f8d0acb13d2" source="id-b970c8b8-2a23-5fe0-9a28-8922f523267c" target="id-02253f05-6fe4-5930-9d3c-bde526818ce5" xsi:type="Relationship">
+          <bendpoint x="749" y="218"/>
+          <bendpoint x="769" y="214"/>
+        </connection>
+        <connection identifier="id-a378915e-3b87-513b-b18f-495b87385ac5" relationshipRef="id-52d97ce8-b837-5bfe-9c04-0151d1c3950d" source="id-02253f05-6fe4-5930-9d3c-bde526818ce5" target="id-27ab82b6-6d8f-521b-bb69-c9c4119dbff4" xsi:type="Relationship">
+          <bendpoint x="1001" y="186"/>
+          <bendpoint x="1021" y="186"/>
+        </connection>
+        <connection identifier="id-c211286d-e0b4-5efd-96b0-295893e00e87" relationshipRef="id-e257ce33-5bb5-58a1-a84f-db377ddc940c" source="id-02253f05-6fe4-5930-9d3c-bde526818ce5" target="id-811ab621-852f-5d32-8c7a-6ff18b553eec" xsi:type="Relationship">
+          <bendpoint x="994" y="143"/>
+          <bendpoint x="1027" y="129"/>
+        </connection>
+        <connection identifier="id-84f2eefe-0039-5b7d-8a2a-37b800c9da03" relationshipRef="id-7d071382-2279-5699-bea8-a3df1b4a6db6" source="id-811ab621-852f-5d32-8c7a-6ff18b553eec" target="id-fb4b3bc1-b5b8-5384-a781-4c567bdf2e37" xsi:type="Relationship">
+          <bendpoint x="1253" y="82"/>
+          <bendpoint x="1273" y="82"/>
+        </connection>
+      </view>
+      <view identifier="id-48fa86c5-a9c4-55dd-a41e-5c3b77a461ca" xsi:type="Diagram">
+        <name>Evidence for a release</name>
+        <documentation>What gets written and what must be checked before release.</documentation>
+        <node identifier="id-d9885e90-2a98-5f14-804c-bc904a9a8eed" elementRef="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" elementRef="id-c5af196d-ec65-5217-88cf-3350eb306910" x="42" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9450a7a9-51ff-5d3b-a6cf-71d4dbf19e04" elementRef="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-82df9ece-67d2-55dd-adbc-82799dad2b86" elementRef="id-9a779d54-a195-5400-b891-3776480739ed" x="546" y="314" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c9b008f1-40ec-586d-ac71-5aadc8fe25c2" elementRef="id-516b394e-4269-5ebd-b221-1b698bdd723c" x="546" y="78" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-916525c6-55b0-5376-8e3b-0caf47a2c4a2" elementRef="id-00eb10e7-c9f1-5261-85db-103c936f99c7" x="294" y="470" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-43f21715-57f1-5e62-9c14-76ce032ebb46" elementRef="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" x="294" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f551b451-c17d-5ff6-870c-53870915f6bb" elementRef="id-f1074d93-df01-5e44-adca-7d2ce875b619" x="546" y="208" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9b3a7f94-163e-5860-9e52-d519ae43758c" elementRef="id-39759278-737c-5d14-a598-e178811a28f0" x="294" y="576" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-28c1339f-6ee6-5196-8393-5a2874d7cfb3" elementRef="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e5ccc402-22ba-5249-8841-3ed417d73d3d" elementRef="id-2578ed75-08d3-5300-9a46-974b8396b0d4" x="294" y="680" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-cdbfbf38-c434-5003-bc85-8e66bf5cd449" relationshipRef="id-d59c9952-23a6-5d13-a23b-5f9e9a7c47b7" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-d9885e90-2a98-5f14-804c-bc904a9a8eed" xsi:type="Relationship">
+          <bendpoint x="196" y="295"/>
+          <bendpoint x="294" y="134"/>
+          <bendpoint x="306" y="127"/>
+        </connection>
+        <connection identifier="id-af408054-e39c-5ee8-af52-d5e0b13985ca" relationshipRef="id-6e19d9c0-add4-5b2b-931b-6b9c62e264fe" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-28c1339f-6ee6-5196-8393-5a2874d7cfb3" xsi:type="Relationship">
+          <bendpoint x="213" y="319"/>
+          <bendpoint x="294" y="238"/>
+          <bendpoint x="306" y="232"/>
+        </connection>
+        <connection identifier="id-78480287-3751-51a8-ad8e-da491a0fe4df" relationshipRef="id-69ba9097-452a-558c-a96a-593def69f3e2" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-e5ccc402-22ba-5249-8841-3ed417d73d3d" xsi:type="Relationship">
+          <bendpoint x="196" y="498"/>
+          <bendpoint x="294" y="660"/>
+          <bendpoint x="306" y="666"/>
+        </connection>
+        <connection identifier="id-c79c1af0-4031-5a1f-b10c-31fce74563bf" relationshipRef="id-0366ba58-ea59-5e91-9da9-9f10d9726c95" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-9450a7a9-51ff-5d3b-a6cf-71d4dbf19e04" xsi:type="Relationship">
+          <bendpoint x="238" y="353"/>
+          <bendpoint x="271" y="339"/>
+        </connection>
+        <connection identifier="id-3934600e-4984-5c77-abfb-19cfa8759f18" relationshipRef="id-3b92bce3-dbf1-576c-a36a-2e12fae145ef" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-9b3a7f94-163e-5860-9e52-d519ae43758c" xsi:type="Relationship">
+          <bendpoint x="213" y="474"/>
+          <bendpoint x="294" y="554"/>
+          <bendpoint x="306" y="561"/>
+        </connection>
+        <connection identifier="id-52a831f0-7249-5042-97fd-7c247367b741" relationshipRef="id-7cbd3845-597b-5148-b3b0-d7dcf2efe9cd" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-43f21715-57f1-5e62-9c14-76ce032ebb46" xsi:type="Relationship">
+          <bendpoint x="245" y="396"/>
+          <bendpoint x="265" y="396"/>
+        </connection>
+        <connection identifier="id-8b584a79-b93d-5933-9bc5-066f318cca81" relationshipRef="id-bb3e8b82-5431-5040-87ad-f59fff074415" source="id-9996ace7-13fe-53a0-a6ab-7362a813c7dc" target="id-916525c6-55b0-5376-8e3b-0caf47a2c4a2" xsi:type="Relationship">
+          <bendpoint x="238" y="440"/>
+          <bendpoint x="271" y="454"/>
+        </connection>
+        <connection identifier="id-b310af33-6f4c-5d5b-9779-6a1ee6ea864b" relationshipRef="id-0232fb48-c808-544f-8e37-63c0f5e7fee1" source="id-d9885e90-2a98-5f14-804c-bc904a9a8eed" target="id-c9b008f1-40ec-586d-ac71-5aadc8fe25c2" xsi:type="Relationship">
+          <bendpoint x="497" y="93"/>
+          <bendpoint x="517" y="96"/>
+        </connection>
+        <connection identifier="id-c3b6f997-8f63-5108-90b3-b54252755960" relationshipRef="id-fc67173e-6a9d-5b31-b38e-873defc5f234" source="id-28c1339f-6ee6-5196-8393-5a2874d7cfb3" target="id-c9b008f1-40ec-586d-ac71-5aadc8fe25c2" xsi:type="Relationship">
+          <bendpoint x="497" y="152"/>
+          <bendpoint x="517" y="146"/>
+        </connection>
+        <connection identifier="id-316e07be-2630-5650-a1d7-efddb649e6d6" relationshipRef="id-74116c53-fc4c-59b8-9111-f930f7b38191" source="id-28c1339f-6ee6-5196-8393-5a2874d7cfb3" target="id-f551b451-c17d-5ff6-870c-53870915f6bb" xsi:type="Relationship">
+          <bendpoint x="497" y="210"/>
+          <bendpoint x="517" y="214"/>
+        </connection>
+        <connection identifier="id-de3b7270-5fe7-5592-8caf-29c58777eddc" relationshipRef="id-06ff941b-eeb4-5ba2-8e59-4f1a264beb8c" source="id-9450a7a9-51ff-5d3b-a6cf-71d4dbf19e04" target="id-f551b451-c17d-5ff6-870c-53870915f6bb" xsi:type="Relationship">
+          <bendpoint x="497" y="269"/>
+          <bendpoint x="517" y="264"/>
+        </connection>
+        <connection identifier="id-5a10225c-c683-59a5-9135-d0be960b12c2" relationshipRef="id-e31fbce4-a988-55f1-b0d1-d45cb87b3884" source="id-9450a7a9-51ff-5d3b-a6cf-71d4dbf19e04" target="id-82df9ece-67d2-55dd-adbc-82799dad2b86" xsi:type="Relationship">
+          <bendpoint x="497" y="315"/>
+          <bendpoint x="517" y="319"/>
+        </connection>
+        <connection identifier="id-ad3ff3f6-cc48-5425-899b-805972c3d2cb" relationshipRef="id-41272295-1033-5cff-a01e-755babaf88a8" source="id-43f21715-57f1-5e62-9c14-76ce032ebb46" target="id-82df9ece-67d2-55dd-adbc-82799dad2b86" xsi:type="Relationship">
+          <bendpoint x="497" y="374"/>
+          <bendpoint x="517" y="369"/>
+        </connection>
+      </view>
+      <view identifier="id-73d035df-7015-59fb-a22f-42c4d1b2cc7c" xsi:type="Diagram">
+        <name>Applications behind the roles</name>
+        <documentation>Services support business responsibilities. A service does not inherit authority.</documentation>
+        <node identifier="id-4610e6fd-738b-55a6-bd6f-c1c0cb66dcc2" elementRef="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" x="294" y="470" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-7afbf32e-d0db-59ff-9a29-fef7942541c6" elementRef="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" x="42" y="470" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-eef222d4-61b5-54c9-b824-32c04cbda31b" elementRef="id-b1357c3a-4428-5595-8de0-d7096e0d2a44" x="42" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1e226701-f2ee-5a51-968c-125db9c35fd4" elementRef="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" x="546" y="470" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a43979a8-24b2-5b19-9aa0-87532e94e845" elementRef="id-9a4ed64b-fb04-52a0-8b29-d4833e1feb14" x="546" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f2ec42e9-f71f-527b-b8b1-72c714060c2b" elementRef="id-74698fb3-a4e3-52b5-aed9-055598cd9ed8" x="42" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-87e5f75c-9900-5729-be13-c26ea1c868e2" elementRef="id-3ec76007-f616-5f00-8994-3c26f1e660a1" x="294" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e4f70780-5a2a-5e3f-8611-f84b3e1b0f75" elementRef="id-00eb10e7-c9f1-5261-85db-103c936f99c7" x="546" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e4dad034-8768-5fb1-8168-43d20456eead" elementRef="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" x="798" y="366" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3a939a93-590c-5b31-a51a-b5dc42233b7f" elementRef="id-2578ed75-08d3-5300-9a46-974b8396b0d4" x="798" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c1c24285-09f9-5ceb-8570-9c63aeebba1f" elementRef="id-125b9bd4-702d-559f-bb89-e5c84e2b621a" x="546" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-db02033c-b0e3-5c2b-b7ef-5b4ae3cc68eb" elementRef="id-1d64d98d-512a-58e1-8a73-cd4111b11b5c" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3bd2b8b8-85ca-5e3b-b369-ad1949d1282e" elementRef="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9071cf54-ff97-5c50-a23f-fd7d226ac85a" elementRef="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b821a7aa-2359-57e8-91ad-c5fec199dd05" elementRef="id-779928ee-406b-5fec-bec9-c401c6f2090f" x="42" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-73ec2f81-e025-598a-90be-15d030f50f57" elementRef="id-a40d113f-1931-576d-99db-6cfa9d010f5e" x="42" y="156" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-0af88250-1670-507b-8e7b-5af481374671" relationshipRef="id-32d533e7-66f0-55f9-8f14-f9e0c4cea4bb" source="id-7afbf32e-d0db-59ff-9a29-fef7942541c6" target="id-4610e6fd-738b-55a6-bd6f-c1c0cb66dcc2" xsi:type="Relationship">
+          <bendpoint x="245" y="502"/>
+          <bendpoint x="265" y="502"/>
+        </connection>
+        <connection identifier="id-07b5c355-0995-5534-84c6-55d9badb356e" relationshipRef="id-b38d9220-8d53-5dc5-9d9c-e71270f377be" source="id-b821a7aa-2359-57e8-91ad-c5fec199dd05" target="id-3bd2b8b8-85ca-5e3b-b369-ad1949d1282e" xsi:type="Relationship">
+          <bendpoint x="245" y="82"/>
+          <bendpoint x="265" y="82"/>
+        </connection>
+        <connection identifier="id-03bcc896-f6a4-5a98-9436-068df727c7e3" relationshipRef="id-5d225b21-20c3-53ed-b16c-cc5912c3775b" source="id-73ec2f81-e025-598a-90be-15d030f50f57" target="id-9071cf54-ff97-5c50-a23f-fd7d226ac85a" xsi:type="Relationship">
+          <bendpoint x="245" y="186"/>
+          <bendpoint x="265" y="186"/>
+        </connection>
+        <connection identifier="id-ab01e155-8e08-5ae7-8172-c631b0085126" relationshipRef="id-c2286d11-10ad-5d30-aac4-fdd324876943" source="id-4610e6fd-738b-55a6-bd6f-c1c0cb66dcc2" target="id-1e226701-f2ee-5a51-968c-125db9c35fd4" xsi:type="Relationship">
+          <bendpoint x="497" y="502"/>
+          <bendpoint x="517" y="502"/>
+        </connection>
+        <connection identifier="id-48d75fa0-3a7d-5746-926c-8e6efb11e645" relationshipRef="id-4392e8d2-addd-539e-bbab-8a0b4ff4cc54" source="id-eef222d4-61b5-54c9-b824-32c04cbda31b" target="id-87e5f75c-9900-5729-be13-c26ea1c868e2" xsi:type="Relationship">
+          <bendpoint x="245" y="396"/>
+          <bendpoint x="265" y="396"/>
+        </connection>
+        <connection identifier="id-7cfcf803-ff3a-5468-948c-d3ed2abfc770" relationshipRef="id-a3f1de07-aaae-5999-a3ef-e1b71cb9bc74" source="id-87e5f75c-9900-5729-be13-c26ea1c868e2" target="id-a43979a8-24b2-5b19-9aa0-87532e94e845" xsi:type="Relationship">
+          <bendpoint x="497" y="396"/>
+          <bendpoint x="517" y="396"/>
+        </connection>
+        <connection identifier="id-c2bdd1e7-8a33-55a9-85c6-0ff3ce7e7046" relationshipRef="id-88f60cbe-36b3-5ab3-882d-c22f4a4f0a61" source="id-a43979a8-24b2-5b19-9aa0-87532e94e845" target="id-e4dad034-8768-5fb1-8168-43d20456eead" xsi:type="Relationship">
+          <bendpoint x="749" y="396"/>
+          <bendpoint x="769" y="396"/>
+        </connection>
+        <connection identifier="id-e2813542-5a34-599f-ad8c-45596994f2c1" relationshipRef="id-a739a09a-7ea0-511f-9fc4-5ad05dc39052" source="id-f2ec42e9-f71f-527b-b8b1-72c714060c2b" target="id-db02033c-b0e3-5c2b-b7ef-5b4ae3cc68eb" xsi:type="Relationship">
+          <bendpoint x="245" y="292"/>
+          <bendpoint x="265" y="292"/>
+        </connection>
+        <connection identifier="id-06c613d5-0fef-5779-84fd-4309a734da56" relationshipRef="id-d7c458c7-529d-50db-81ea-529341b54c0e" source="id-db02033c-b0e3-5c2b-b7ef-5b4ae3cc68eb" target="id-c1c24285-09f9-5ceb-8570-9c63aeebba1f" xsi:type="Relationship">
+          <bendpoint x="497" y="292"/>
+          <bendpoint x="517" y="292"/>
+        </connection>
+        <connection identifier="id-0b0b83dc-496e-5b63-a294-e8745400e1fe" relationshipRef="id-1bb861b7-42ff-5a04-bb6a-aee719b4694c" source="id-c1c24285-09f9-5ceb-8570-9c63aeebba1f" target="id-3a939a93-590c-5b31-a51a-b5dc42233b7f" xsi:type="Relationship">
+          <bendpoint x="749" y="292"/>
+          <bendpoint x="769" y="292"/>
+        </connection>
+        <connection identifier="id-1365454f-a60e-5c4a-a122-4b599e33521a" relationshipRef="id-ef06b2ff-5e53-5406-94da-49eb63f2fb4d" source="id-3bd2b8b8-85ca-5e3b-b369-ad1949d1282e" target="id-e4f70780-5a2a-5e3f-8611-f84b3e1b0f75" xsi:type="Relationship">
+          <bendpoint x="490" y="125"/>
+          <bendpoint x="523" y="139"/>
+        </connection>
+        <connection identifier="id-0b148822-6523-5419-8f76-79f1a8b9d8d4" relationshipRef="id-b950d977-2cd5-5b46-a8e5-5f921e781d0d" source="id-9071cf54-ff97-5c50-a23f-fd7d226ac85a" target="id-e4f70780-5a2a-5e3f-8611-f84b3e1b0f75" xsi:type="Relationship">
+          <bendpoint x="497" y="186"/>
+          <bendpoint x="517" y="186"/>
+        </connection>
+      </view>
+      <view identifier="id-adeb5712-de16-5d50-a99d-2e6b6fa6ab63" xsi:type="Diagram">
+        <name>Release safeguards</name>
+        <documentation>Each control has a business process responsible for satisfying it.</documentation>
+        <node identifier="id-68163e88-e262-59fe-8036-cf612abbf993" elementRef="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" x="42" y="496" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c1964263-e482-5c2c-9633-7e541bb7e50a" elementRef="id-284c0583-44b1-5487-b5f1-c8865167a995" x="294" y="392" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0ff52e92-0ad4-522c-ae5c-d7ed04b1d05a" elementRef="id-9fc72d17-ebc3-5a94-803d-a0d0ad1de643" x="294" y="496" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1ab64246-1917-59cb-9fb4-929ea937579b" elementRef="id-dda4fa7b-3ba6-5b30-873f-f6826376f3cc" x="294" y="156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-ee2917ab-7d9a-565f-9752-0c95c65d49c7" elementRef="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" x="42" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-45d1c1b7-5655-56f7-8807-4601883405c8" elementRef="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" x="42" y="392" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-26bdcc93-b46b-5723-b5db-857ffc4bd1ee" elementRef="id-2578ed75-08d3-5300-9a46-974b8396b0d4" x="42" y="234" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9fbe6ed5-bb4d-5707-b46c-32271e8c8d15" elementRef="id-e98148d3-9523-58d2-a749-4c5f10d8b32c" x="294" y="50" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0a5aee44-48d6-532b-bc0d-0c2017aa73e5" elementRef="id-5d3f1d61-60b1-5275-82ca-957f1a89ef8a" x="294" y="260" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-c6a90a97-4ef6-587f-aa57-bd589b7e94e9" relationshipRef="id-744c43d7-fd89-564a-bf73-bad519f28647" source="id-26bdcc93-b46b-5723-b5db-857ffc4bd1ee" target="id-0a5aee44-48d6-532b-bc0d-0c2017aa73e5" xsi:type="Relationship">
+          <bendpoint x="245" y="277"/>
+          <bendpoint x="265" y="279"/>
+        </connection>
+        <connection identifier="id-c7558e36-4c4e-5cd3-a957-8185e51796dd" relationshipRef="id-05e3cb48-997b-52a2-ab67-c034dc9448ff" source="id-45d1c1b7-5655-56f7-8807-4601883405c8" target="id-c1964263-e482-5c2c-9633-7e541bb7e50a" xsi:type="Relationship">
+          <bendpoint x="245" y="422"/>
+          <bendpoint x="265" y="422"/>
+        </connection>
+        <connection identifier="id-e62e0924-6762-54fe-9ebf-536f49d31fd0" relationshipRef="id-bc284c45-535a-5f17-9d69-0cbac4a4526d" source="id-26bdcc93-b46b-5723-b5db-857ffc4bd1ee" target="id-1ab64246-1917-59cb-9fb4-929ea937579b" xsi:type="Relationship">
+          <bendpoint x="245" y="231"/>
+          <bendpoint x="265" y="224"/>
+        </connection>
+        <connection identifier="id-87233615-cc47-557f-bd7a-40f8a0e5edac" relationshipRef="id-66c15edc-fc16-53cc-80b1-9eb94b183aaa" source="id-68163e88-e262-59fe-8036-cf612abbf993" target="id-0ff52e92-0ad4-522c-ae5c-d7ed04b1d05a" xsi:type="Relationship">
+          <bendpoint x="245" y="528"/>
+          <bendpoint x="265" y="528"/>
+        </connection>
+        <connection identifier="id-1821ada9-a9ad-5ae1-9de8-5cbb8130427a" relationshipRef="id-918b0eb1-b791-5d03-9525-d9e2a264bcb6" source="id-ee2917ab-7d9a-565f-9752-0c95c65d49c7" target="id-9fbe6ed5-bb4d-5707-b46c-32271e8c8d15" xsi:type="Relationship">
+          <bendpoint x="245" y="82"/>
+          <bendpoint x="265" y="82"/>
+        </connection>
+      </view>
+      <view identifier="id-e0787365-fd5f-5c80-a4a2-a7fe850f1b9d" xsi:type="Diagram">
+        <name>GAIA Architecture - Model Overview</name>
+        <documentation>All elements and relationships.</documentation>
+        <node identifier="id-6be7046f-3d73-597d-82cc-733496b94ab9" elementRef="id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e" x="294" y="2465" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-76ec2d13-f771-5f14-9b2e-5d1555f6b1fa" elementRef="id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d" x="294" y="1835" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-07b3ee4c-0608-5007-ae90-705f341f0c35" elementRef="id-2d8cb3d0-4693-50b2-889a-f746d26c8317" x="546" y="2244" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0a7815e4-8f81-593e-9a40-949b9292f944" elementRef="id-88f2556c-d1ab-5b46-b42d-0ef7913c564d" x="42" y="2045" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0fae9553-7769-5869-98ef-b34710cf7b1c" elementRef="id-2d9fd9e8-c376-543c-a1cd-1658922da3dc" x="294" y="2360" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-09bd5edd-ffcf-530e-895f-1afd27877605" elementRef="id-82a3157f-9d97-5751-95eb-36d88ee7fa66" x="546" y="2126" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-b3b1495f-b7fa-541a-ba1c-edb356c3870c" elementRef="id-9656f4dd-ca7f-5ede-960d-826a2c066125" x="294" y="1481" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-31f563a4-c4f0-588e-a4c3-8af2bbc81845" elementRef="id-b1357c3a-4428-5595-8de0-d7096e0d2a44" x="42" y="1246" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" elementRef="id-3fd4b6ce-07c9-55eb-bd7e-187e8275dccf" x="546" y="1438" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" elementRef="id-c5af196d-ec65-5217-88cf-3350eb306910" x="294" y="959" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" elementRef="id-1162b7d5-34ea-5a31-9f73-cfa9c028db2d" x="1050" y="873" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-a189d780-c8b4-50b0-ae37-6b2a8695e0ee" elementRef="id-9a779d54-a195-5400-b891-3776480739ed" x="1554" y="820" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1785356d-d6d6-50aa-9a7a-fc595fd2a419" elementRef="id-9a4ed64b-fb04-52a0-8b29-d4833e1feb14" x="546" y="1246" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-69c2b94a-3bf1-550f-b274-9c75938ded93" elementRef="id-284c0583-44b1-5487-b5f1-c8865167a995" x="1050" y="1151" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-cba51db5-7e63-5f70-9665-cc399739458b" elementRef="id-74698fb3-a4e3-52b5-aed9-055598cd9ed8" x="294" y="1625" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c18be31a-0dae-5bef-99bf-ed702261345e" elementRef="id-9fc72d17-ebc3-5a94-803d-a0d0ad1de643" x="1302" y="916" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-196d7d38-2a38-58e0-8cfb-d14a731e85e8" elementRef="id-3ec76007-f616-5f00-8994-3c26f1e660a1" x="294" y="1246" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-57d2c26b-99c6-5d1c-8281-5c01adae8b7b" elementRef="id-dda4fa7b-3ba6-5b30-873f-f6826376f3cc" x="1302" y="1308" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9bff60ab-7cd1-5094-9518-7f2f76cb2ac2" elementRef="id-00555522-9cb0-5704-a26f-62943b1de17d" x="1050" y="681" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-494f8ea6-32c0-518b-a608-976c603fb0a4" elementRef="id-516b394e-4269-5ebd-b221-1b698bdd723c" x="1050" y="1256" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-6728412d-2d4e-5499-853a-e63cbf790a64" elementRef="id-00eb10e7-c9f1-5261-85db-103c936f99c7" x="1554" y="1404" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" elementRef="id-b8178987-dd0f-5cb7-9de2-2771ef032c91" x="1302" y="724" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e42a3bd7-00a5-528b-b139-5d10b15de3fd" elementRef="id-f1074d93-df01-5e44-adca-7d2ce875b619" x="1302" y="1021" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d9ae7995-bf3a-5bf0-bbd6-20f22f70f8f3" elementRef="id-39759278-737c-5d14-a598-e178811a28f0" x="1302" y="619" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" elementRef="id-acb9d12d-dde6-5a77-bfb5-cfed8155bff4" x="798" y="1156" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3cb12465-3559-53a3-92df-d918aeb60e28" elementRef="id-4e284fe2-e5aa-538a-8ed4-0f745e0b7cff" x="546" y="1141" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" elementRef="id-2578ed75-08d3-5300-9a46-974b8396b0d4" x="1050" y="1361" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-31b69029-9970-5d12-9211-b8daaba14c31" elementRef="id-e98148d3-9523-58d2-a749-4c5f10d8b32c" x="1554" y="715" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-09dabd43-8593-5627-8342-74f2b6657a49" elementRef="id-5d3f1d61-60b1-5275-82ca-957f1a89ef8a" x="1302" y="1413" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-2bcbfa06-4a33-57b2-aa1a-2921f3830276" elementRef="id-125b9bd4-702d-559f-bb89-e5c84e2b621a" x="798" y="1630" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-51f564e9-c461-5ee8-9a8c-6c7bcb7961c4" elementRef="id-1d64d98d-512a-58e1-8a73-cd4111b11b5c" x="546" y="1630" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-07cdc41f-fab4-546a-b492-d6efe2891766" elementRef="id-2a43acad-25b6-51dd-b66d-159987d4d089" x="294" y="2150" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c9b57b1e-526f-5482-9bef-91ca3fdef253" elementRef="id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c" x="42" y="2413" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1c78ef21-f55c-5b01-8b3b-f74b4c4d2833" elementRef="id-db195ab2-3706-5ba5-b163-9f91b2a181d4" x="546" y="1822" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-5a35329b-e21c-5494-9cf7-affd22164d15" elementRef="id-1efa5291-76bd-5b08-b537-0958b63a2649" x="1554" y="201" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-55585521-79d8-5f45-b7f0-5f51b05f8533" elementRef="id-523205d4-17b9-5842-bc10-560022dc7e5b" x="294" y="192" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-671db572-d27d-5ad8-a7d7-bffb15907251" elementRef="id-13543634-005d-5341-87ab-d763c7c0c01c" x="798" y="196" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-10315ac3-4e68-5e25-9f01-f6db19f119ea" elementRef="id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6" x="546" y="57" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-32c7354e-34a9-530d-a61e-54bf23aaf298" elementRef="id-4dc644f2-3218-54e8-a512-4279862e0798" x="2562" y="268" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-adb94eaa-c27d-5991-9b00-07273d34aff0" elementRef="id-1459ad1c-ed80-584b-9665-ddfcf51db20f" x="546" y="196" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-868e220d-a574-5ac5-b39a-eb6ef4cb58fb" elementRef="id-1f69a230-6e60-5b5a-92db-7eb745485aaf" x="2058" y="421" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0003fa54-bd5b-593e-b219-5ebd6999c5d5" elementRef="id-ba56daa2-690d-5934-bb9f-c0e5c33a676c" x="1554" y="306" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-9fa9e8d7-1c55-5d37-baf6-fc0221d5925a" elementRef="id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b" x="1302" y="201" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f194628d-9f5d-5952-9cff-cc2bec03f597" elementRef="id-73d78a4b-3d36-5a46-9faf-756451f12d78" x="2310" y="412" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-ee8ebff6-28d6-5038-84b1-200c8f1397fe" elementRef="id-5ce770b3-9f3a-564b-a216-b6a6ce80ed2f" x="1806" y="115" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-314137e1-dbf6-5247-bde3-5bd96ed3576d" elementRef="id-7c3b9686-8952-545c-a861-533aa5df7525" x="1050" y="201" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e12cb817-66e3-5d0b-ad5d-5ee9c1a64072" elementRef="id-64ca8376-2073-5666-a40b-391fa0d2d26d" x="294" y="297" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-0c646d14-d765-5eb6-971d-038e1a67bd31" elementRef="id-8db7276a-9593-5421-87ac-b3b18df4ae13" x="1806" y="307" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" elementRef="id-588a9be1-c465-571a-bb0d-1a155364dd2c" x="1806" y="412" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-3d7c3a7c-3cdb-5399-a2d2-8f416a7a8634" elementRef="id-9e78d17e-0961-5234-b035-d2cbe11b4368" x="2058" y="211" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-d4e4fdb5-f4af-556a-afab-cff4eee0b55f" elementRef="id-53400d88-a3d3-516a-b3ac-a6f034ae2829" x="42" y="345" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-6547e9b1-d492-54c7-b781-fdb3d1fca032" elementRef="id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e" x="2310" y="220" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-da2c6c1d-1747-5044-ba4d-c148979fff8d" elementRef="id-325a2ed9-2014-55d5-af6f-96badc8f0297" x="2058" y="316" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" elementRef="id-ce757d3f-a154-568f-8177-8549b72d7678" x="1302" y="393" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-c99b8158-c473-5507-85e7-d30be5ac3ef6" elementRef="id-1b2523d3-e2b3-59e3-81dc-f21305ceea04" x="1050" y="489" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-141c4f01-6cd6-5db1-b6e5-37d7c96ff131" elementRef="id-f89a7778-43db-5e35-b90f-99abe848d6ee" x="294" y="2045" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-146c5b81-28ab-5412-8266-93949e8c32c3" elementRef="id-0794acf3-9785-52da-aff4-31214b8e7223" x="546" y="2360" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-e8da9646-5d4c-5710-bd61-945cccc13db5" elementRef="id-8003d5ac-0c19-57b3-890f-662e17bd4f54" x="294" y="1940" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-39841eac-efac-556d-b10d-2659cc20f081" elementRef="id-907a4b80-668c-5254-a258-8930ff54c8ce" x="546" y="1927" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-1d189069-5869-5661-ab34-6a9945da2bfc" elementRef="id-27431cba-72ca-57c7-ab1d-f499fcfabaa2" x="294" y="1730" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-f4305f81-fa4e-5485-af67-b0e19bb27e05" elementRef="id-779928ee-406b-5fec-bec9-c401c6f2090f" x="42" y="2202" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-ffb5eff4-4ac6-567b-872e-441aae0d3eff" elementRef="id-06744252-ab2a-51fc-ba4d-6adf9ae772d6" x="294" y="2255" w="184" h="62" xsi:type="Element"/>
+        <node identifier="id-2f235913-2a2b-53ef-ad7c-d29e1ad021a5" elementRef="id-a40d113f-1931-576d-99db-6cfa9d010f5e" x="42" y="1730" w="184" h="62" xsi:type="Element"/>
+        <connection identifier="id-e22e7187-b154-5a08-9bc2-ffc90103ba19" relationshipRef="id-32d533e7-66f0-55f9-8f14-f9e0c4cea4bb" source="id-0a7815e4-8f81-593e-9a40-949b9292f944" target="id-76ec2d13-f771-5f14-9b2e-5d1555f6b1fa" xsi:type="Relationship">
+          <bendpoint x="214" y="1998"/>
+          <bendpoint x="294" y="1919"/>
+          <bendpoint x="306" y="1912"/>
+        </connection>
+        <connection identifier="id-9e0793fc-c52d-50b2-a8a5-484ea755981b" relationshipRef="id-d431eb9b-75da-5dc6-8c6d-539f5b7af3e8" source="id-76ec2d13-f771-5f14-9b2e-5d1555f6b1fa" target="id-39841eac-efac-556d-b10d-2659cc20f081" xsi:type="Relationship">
+          <bendpoint x="495" y="1906"/>
+          <bendpoint x="519" y="1914"/>
+        </connection>
+        <connection identifier="id-0af144f8-45c0-594b-aa5b-49ad74f11292" relationshipRef="id-b38d9220-8d53-5dc5-9d9c-e71270f377be" source="id-f4305f81-fa4e-5485-af67-b0e19bb27e05" target="id-e8da9646-5d4c-5710-bd61-945cccc13db5" xsi:type="Relationship">
+          <bendpoint x="190" y="2171"/>
+          <bendpoint x="226" y="2129"/>
+          <bendpoint x="294" y="2024"/>
+          <bendpoint x="306" y="2017"/>
+        </connection>
+        <connection identifier="id-43af0bb1-7f44-5970-a33e-87cd3be8f3d4" relationshipRef="id-3f9aea65-7b77-59db-bf3b-be43e5d3a405" source="id-e8da9646-5d4c-5710-bd61-945cccc13db5" target="id-39841eac-efac-556d-b10d-2659cc20f081" xsi:type="Relationship">
+          <bendpoint x="497" y="1965"/>
+          <bendpoint x="517" y="1964"/>
+        </connection>
+        <connection identifier="id-b015a1a7-b1a8-5ea3-9c9d-8c73325ac4ff" relationshipRef="id-2c76d15f-c3d4-544a-ad73-5755af15ac9c" source="id-e8da9646-5d4c-5710-bd61-945cccc13db5" target="id-1c78ef21-f55c-5b01-8b3b-f74b4c4d2833" xsi:type="Relationship">
+          <bendpoint x="487" y="1924"/>
+          <bendpoint x="527" y="1905"/>
+        </connection>
+        <connection identifier="id-7d8e0151-0d84-57b4-a958-3ab7c9259dc5" relationshipRef="id-5d225b21-20c3-53ed-b16c-cc5912c3775b" source="id-2f235913-2a2b-53ef-ad7c-d29e1ad021a5" target="id-1d189069-5869-5661-ab34-6a9945da2bfc" xsi:type="Relationship">
+          <bendpoint x="245" y="1761"/>
+          <bendpoint x="265" y="1761"/>
+        </connection>
+        <connection identifier="id-ef3b6552-345c-5bba-bf22-1296c8c33061" relationshipRef="id-5c0c0011-360e-54c7-8ab4-e635aede5036" source="id-1d189069-5869-5661-ab34-6a9945da2bfc" target="id-1c78ef21-f55c-5b01-8b3b-f74b4c4d2833" xsi:type="Relationship">
+          <bendpoint x="495" y="1801"/>
+          <bendpoint x="519" y="1810"/>
+        </connection>
+        <connection identifier="id-62aabf91-c04a-5c69-acb2-a5e1008317c4" relationshipRef="id-02b53275-7a9b-5323-823d-9b1e1d84f512" source="id-c9b57b1e-526f-5482-9bef-91ca3fdef253" target="id-6be7046f-3d73-597d-82cc-733496b94ab9" xsi:type="Relationship">
+          <bendpoint x="245" y="2467"/>
+          <bendpoint x="265" y="2471"/>
+        </connection>
+        <connection identifier="id-b2ac012c-c1aa-5e81-b5db-d7f9a74ef001" relationshipRef="id-320ca5ab-e0e5-5b47-9d2b-6f8547880095" source="id-6be7046f-3d73-597d-82cc-733496b94ab9" target="id-146c5b81-28ab-5412-8266-93949e8c32c3" xsi:type="Relationship">
+          <bendpoint x="490" y="2453"/>
+          <bendpoint x="523" y="2439"/>
+        </connection>
+        <connection identifier="id-23527f28-1ef5-5d19-8533-4ac426d8541b" relationshipRef="id-63dfed7f-2d68-5878-af8b-abcaaaf8cd2f" source="id-0a7815e4-8f81-593e-9a40-949b9292f944" target="id-07cdc41f-fab4-546a-b492-d6efe2891766" xsi:type="Relationship">
+          <bendpoint x="238" y="2119"/>
+          <bendpoint x="271" y="2133"/>
+        </connection>
+        <connection identifier="id-43e6d90b-6ead-5a90-b1ea-acea58ed4b1c" relationshipRef="id-79925938-38dc-5fc0-a701-0f253bcd5314" source="id-07cdc41f-fab4-546a-b492-d6efe2891766" target="id-07b3ee4c-0608-5007-ae90-705f341f0c35" xsi:type="Relationship">
+          <bendpoint x="494" y="2221"/>
+          <bendpoint x="520" y="2231"/>
+        </connection>
+        <connection identifier="id-48af3682-9d0a-55d7-8ff7-2ea4e5235ea4" relationshipRef="id-f434fe97-e862-5887-86b0-d037d05c3505" source="id-0a7815e4-8f81-593e-9a40-949b9292f944" target="id-141c4f01-6cd6-5db1-b6e5-37d7c96ff131" xsi:type="Relationship">
+          <bendpoint x="245" y="2076"/>
+          <bendpoint x="265" y="2076"/>
+        </connection>
+        <connection identifier="id-1f602384-2261-5077-84b1-204c40dab0de" relationshipRef="id-70672863-09b3-5b7f-8319-685fb6b5a9c6" source="id-141c4f01-6cd6-5db1-b6e5-37d7c96ff131" target="id-09bd5edd-ffcf-530e-895f-1afd27877605" xsi:type="Relationship">
+          <bendpoint x="497" y="2112"/>
+          <bendpoint x="517" y="2118"/>
+        </connection>
+        <connection identifier="id-2a23f2d7-e398-5579-906a-0eadb38a9bf2" relationshipRef="id-6f61efb5-f42c-5d35-b063-4c8cc9209c01" source="id-f4305f81-fa4e-5485-af67-b0e19bb27e05" target="id-ffb5eff4-4ac6-567b-872e-441aae0d3eff" xsi:type="Relationship">
+          <bendpoint x="245" y="2256"/>
+          <bendpoint x="265" y="2261"/>
+        </connection>
+        <connection identifier="id-a838fa3d-bfd1-544f-8358-6ff1dc3f8cb2" relationshipRef="id-937d8169-f6d0-55a6-9c95-741ee4ec5925" source="id-ffb5eff4-4ac6-567b-872e-441aae0d3eff" target="id-09bd5edd-ffcf-530e-895f-1afd27877605" xsi:type="Relationship">
+          <bendpoint x="484" y="2236"/>
+          <bendpoint x="529" y="2213"/>
+        </connection>
+        <connection identifier="id-899adc4b-0e52-5512-8b35-6c037f4adb47" relationshipRef="id-0fa81e0d-96fc-5645-8eb1-f11ffbe3e0ce" source="id-ffb5eff4-4ac6-567b-872e-441aae0d3eff" target="id-146c5b81-28ab-5412-8266-93949e8c32c3" xsi:type="Relationship">
+          <bendpoint x="490" y="2329"/>
+          <bendpoint x="523" y="2343"/>
+        </connection>
+        <connection identifier="id-b3feb55d-a363-5332-a967-9e3951e87a90" relationshipRef="id-1af6613d-d169-567c-8f36-52cca68677b9" source="id-c9b57b1e-526f-5482-9bef-91ca3fdef253" target="id-0fae9553-7769-5869-98ef-b34710cf7b1c" xsi:type="Relationship">
+          <bendpoint x="245" y="2421"/>
+          <bendpoint x="265" y="2416"/>
+        </connection>
+        <connection identifier="id-c403d930-bb10-5aa9-ac0e-b3a5be4c46aa" relationshipRef="id-c54e0210-b40d-57e2-9bb1-a9b2c5fb93cd" source="id-0fae9553-7769-5869-98ef-b34710cf7b1c" target="id-146c5b81-28ab-5412-8266-93949e8c32c3" xsi:type="Relationship">
+          <bendpoint x="497" y="2391"/>
+          <bendpoint x="517" y="2391"/>
+        </connection>
+        <connection identifier="id-270c6413-a868-5612-bb28-6fa88c4c643e" relationshipRef="id-b0bdc661-8dba-58c7-855e-7b94cb6f4547" source="id-0fae9553-7769-5869-98ef-b34710cf7b1c" target="id-07b3ee4c-0608-5007-ae90-705f341f0c35" xsi:type="Relationship">
+          <bendpoint x="487" y="2344"/>
+          <bendpoint x="526" y="2326"/>
+        </connection>
+        <connection identifier="id-8a509b0f-0adc-542b-a2a4-ddc0ecab24f2" relationshipRef="id-a57f8a6c-af41-5391-9ac6-f2d3c34158fe" source="id-d4e4fdb5-f4af-556a-afab-cff4eee0b55f" target="id-e12cb817-66e3-5d0b-ad5d-5ee9c1a64072" xsi:type="Relationship">
+          <bendpoint x="245" y="355"/>
+          <bendpoint x="265" y="351"/>
+        </connection>
+        <connection identifier="id-34563581-eee7-5258-ab1c-e7ac0c31fb21" relationshipRef="id-40f412ad-5a01-591f-9ded-2fb879fe0552" source="id-d4e4fdb5-f4af-556a-afab-cff4eee0b55f" target="id-55585521-79d8-5f45-b7f0-5f51b05f8533" xsi:type="Relationship">
+          <bendpoint x="232" y="315"/>
+          <bendpoint x="294" y="276"/>
+          <bendpoint x="306" y="269"/>
+        </connection>
+        <connection identifier="id-79a8b938-f8a0-5c42-93ac-d2df8a8bdf48" relationshipRef="id-cede5a29-d567-5c2a-bd13-4faafbbf10c6" source="id-d4e4fdb5-f4af-556a-afab-cff4eee0b55f" target="id-c99b8158-c473-5507-85e7-d30be5ac3ef6" xsi:type="Relationship">
+          <bendpoint x="242" y="430"/>
+          <bendpoint x="294" y="456"/>
+          <bendpoint x="815" y="495"/>
+        </connection>
+        <connection identifier="id-3dd5eca3-25e6-5b05-93a6-6e2ed5c70fc6" relationshipRef="id-47d86468-6142-5d5d-b1d7-01fd84981dae" source="id-d4e4fdb5-f4af-556a-afab-cff4eee0b55f" target="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" xsi:type="Relationship">
+          <bendpoint x="371" y="399"/>
+          <bendpoint x="637" y="424"/>
+          <bendpoint x="891" y="424"/>
+          <bendpoint x="1145" y="424"/>
+        </connection>
+        <connection identifier="id-ae317a3e-7715-5416-9abb-568befbbd460" relationshipRef="id-386450aa-b2e3-5370-a265-d9b8c90b320b" source="id-e12cb817-66e3-5d0b-ad5d-5ee9c1a64072" target="id-adb94eaa-c27d-5991-9b00-07273d34aff0" xsi:type="Relationship">
+          <bendpoint x="492" y="286"/>
+          <bendpoint x="522" y="274"/>
+        </connection>
+        <connection identifier="id-14d9a7fa-2d83-534e-875f-4801fca3a005" relationshipRef="id-632f5845-7a57-556e-bb0a-859f4d8ff5b3" source="id-adb94eaa-c27d-5991-9b00-07273d34aff0" target="id-55585521-79d8-5f45-b7f0-5f51b05f8533" xsi:type="Relationship">
+          <bendpoint x="527" y="209"/>
+          <bendpoint x="507" y="209"/>
+        </connection>
+        <connection identifier="id-bd35b3a7-c1b7-5bb2-bb58-ad52c19790ce" relationshipRef="id-97586984-d29a-57b7-a751-717d489b20e2" source="id-55585521-79d8-5f45-b7f0-5f51b05f8533" target="id-adb94eaa-c27d-5991-9b00-07273d34aff0" xsi:type="Relationship">
+          <bendpoint x="497" y="241"/>
+          <bendpoint x="517" y="241"/>
+        </connection>
+        <connection identifier="id-4cdc3b57-b358-5abe-81d6-dea25b40208e" relationshipRef="id-1caf7d71-cae0-5345-b8c1-b993eb741843" source="id-adb94eaa-c27d-5991-9b00-07273d34aff0" target="id-c99b8158-c473-5507-85e7-d30be5ac3ef6" xsi:type="Relationship">
+          <bendpoint x="787" y="313"/>
+          <bendpoint x="979" y="425"/>
+        </connection>
+        <connection identifier="id-4938f925-7983-59ab-a2cf-4ecafa0ec88f" relationshipRef="id-68a98152-1131-5fc9-adf4-12ca52dad3d1" source="id-c99b8158-c473-5507-85e7-d30be5ac3ef6" target="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" xsi:type="Relationship">
+          <bendpoint x="1376" y="496"/>
+          <bendpoint x="1648" y="468"/>
+        </connection>
+        <connection identifier="id-564c5baa-8c81-55b7-bd42-ff58474e4746" relationshipRef="id-4749104f-5f93-5b51-9a53-05c551fe39ea" source="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" target="id-0c646d14-d765-5eb6-971d-038e1a67bd31" xsi:type="Relationship">
+          <bendpoint x="1588" y="405"/>
+          <bendpoint x="1738" y="390"/>
+          <bendpoint x="1765" y="381"/>
+        </connection>
+        <connection identifier="id-4c7bffe0-244b-5731-ad07-a010ef0dc2b3" relationshipRef="id-f5096b65-c30d-52c7-8af6-01283f8b58e3" source="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" target="id-868e220d-a574-5ac5-b39a-eb6ef4cb58fb" xsi:type="Relationship">
+          <bendpoint x="2009" y="447"/>
+          <bendpoint x="2029" y="448"/>
+        </connection>
+        <connection identifier="id-b4f16e88-949a-59c1-ad91-9a9e031a7149" relationshipRef="id-0aa81d19-798f-5805-9455-c3f2f758443c" source="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" target="id-3d7c3a7c-3cdb-5399-a2d2-8f416a7a8634" xsi:type="Relationship">
+          <bendpoint x="1973" y="401"/>
+          <bendpoint x="1990" y="391"/>
+          <bendpoint x="2058" y="295"/>
+          <bendpoint x="2070" y="288"/>
+        </connection>
+        <connection identifier="id-d7fd5680-0d11-5a1f-9ad3-1bec8b407417" relationshipRef="id-c33496fa-6d24-5c8e-9ffd-8d1bd6ad59a0" source="id-c99b8158-c473-5507-85e7-d30be5ac3ef6" target="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" xsi:type="Relationship">
+          <bendpoint x="1250" y="479"/>
+          <bendpoint x="1276" y="469"/>
+        </connection>
+        <connection identifier="id-51aa7353-d4e2-5307-a84d-3c716d9c8335" relationshipRef="id-f04e272e-7e1f-5c91-9cdd-3ea8b809939a" source="id-0c646d14-d765-5eb6-971d-038e1a67bd31" target="id-3d7c3a7c-3cdb-5399-a2d2-8f416a7a8634" xsi:type="Relationship">
+          <bendpoint x="2006" y="297"/>
+          <bendpoint x="2032" y="287"/>
+        </connection>
+        <connection identifier="id-53bff389-3d9e-5d66-8c20-536fbe07114a" relationshipRef="id-b5e01cc3-dfdb-5a6d-9aea-3c81a6fc6ebe" source="id-0c646d14-d765-5eb6-971d-038e1a67bd31" target="id-da2c6c1d-1747-5044-ba4d-c148979fff8d" xsi:type="Relationship">
+          <bendpoint x="2009" y="342"/>
+          <bendpoint x="2029" y="343"/>
+        </connection>
+        <connection identifier="id-da05e561-f4dc-5eb9-baf6-124c836b04d1" relationshipRef="id-5dd9398b-2bd5-59bd-a2a8-1526ceff4138" source="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" target="id-da2c6c1d-1747-5044-ba4d-c148979fff8d" xsi:type="Relationship">
+          <bendpoint x="2006" y="402"/>
+          <bendpoint x="2032" y="392"/>
+        </connection>
+        <connection identifier="id-c1cd18cf-f3ce-54a9-976d-6b61afa42173" relationshipRef="id-ba7fac3f-c143-5e06-b43a-cff6c382c77b" source="id-da2c6c1d-1747-5044-ba4d-c148979fff8d" target="id-6547e9b1-d492-54c7-b781-fdb3d1fca032" xsi:type="Relationship">
+          <bendpoint x="2258" y="306"/>
+          <bendpoint x="2284" y="296"/>
+        </connection>
+        <connection identifier="id-3ce75e68-ae1d-56aa-b47e-a792f238dfa3" relationshipRef="id-485ef6e6-c959-5444-9891-0ae6b92c46c9" source="id-9fa9e8d7-1c55-5d37-baf6-fc0221d5925a" target="id-5a35329b-e21c-5494-9cf7-affd22164d15" xsi:type="Relationship">
+          <bendpoint x="1505" y="232"/>
+          <bendpoint x="1525" y="232"/>
+        </connection>
+        <connection identifier="id-2777b4dc-dc46-5aa6-ab6a-998162fa3471" relationshipRef="id-6b581fbc-31e8-533a-9300-deb1975d21bf" source="id-5a35329b-e21c-5494-9cf7-affd22164d15" target="id-3d7c3a7c-3cdb-5399-a2d2-8f416a7a8634" xsi:type="Relationship">
+          <bendpoint x="1826" y="236"/>
+          <bendpoint x="1957" y="238"/>
+        </connection>
+        <connection identifier="id-86c6c3f4-feb4-59a3-a3b4-2041556a41af" relationshipRef="id-285651fe-bd55-555a-9e06-9a2196e9345a" source="id-5a35329b-e21c-5494-9cf7-affd22164d15" target="id-ee8ebff6-28d6-5038-84b1-200c8f1397fe" xsi:type="Relationship">
+          <bendpoint x="1757" y="194"/>
+          <bendpoint x="1777" y="187"/>
+        </connection>
+        <connection identifier="id-19393bb2-0ff5-5079-bd6e-1a540172d88e" relationshipRef="id-3b9cad90-28a7-5568-a0c9-fe7d5061e7a6" source="id-5a35329b-e21c-5494-9cf7-affd22164d15" target="id-028f0caa-c69d-5074-9ee2-67c5d8dd7525" xsi:type="Relationship">
+          <bendpoint x="1721" y="275"/>
+          <bendpoint x="1738" y="285"/>
+          <bendpoint x="1806" y="391"/>
+          <bendpoint x="1818" y="398"/>
+        </connection>
+        <connection identifier="id-655c084f-1b95-5047-bdf8-51586e48727a" relationshipRef="id-0d6be88d-1578-56ff-805b-9f851c61a92f" source="id-5a35329b-e21c-5494-9cf7-affd22164d15" target="id-0c646d14-d765-5eb6-971d-038e1a67bd31" xsi:type="Relationship">
+          <bendpoint x="1750" y="276"/>
+          <bendpoint x="1783" y="290"/>
+        </connection>
+        <connection identifier="id-81c0b04d-3330-59f9-be75-f40ea33232e4" relationshipRef="id-404768c7-b171-53b8-8a3a-44c480c89085" source="id-6547e9b1-d492-54c7-b781-fdb3d1fca032" target="id-32c7354e-34a9-530d-a61e-54bf23aaf298" xsi:type="Relationship">
+          <bendpoint x="2513" y="272"/>
+          <bendpoint x="2533" y="276"/>
+        </connection>
+        <connection identifier="id-0c6ae48a-289f-5386-8568-fcd5e35b187f" relationshipRef="id-7a7bc181-e8fe-5fca-95ec-773596527b7d" source="id-f194628d-9f5d-5952-9cff-cc2bec03f597" target="id-32c7354e-34a9-530d-a61e-54bf23aaf298" xsi:type="Relationship">
+          <bendpoint x="2497" y="389"/>
+          <bendpoint x="2549" y="359"/>
+        </connection>
+        <connection identifier="id-743a1df0-192c-5344-bb84-274ba3db7cf5" relationshipRef="id-f0795e17-b430-5867-b3c7-dd0185038e5b" source="id-da2c6c1d-1747-5044-ba4d-c148979fff8d" target="id-32c7354e-34a9-530d-a61e-54bf23aaf298" xsi:type="Relationship">
+          <bendpoint x="2330" y="330"/>
+          <bendpoint x="2461" y="317"/>
+        </connection>
+        <connection identifier="id-fed7282f-ab01-50d7-a0c4-1bc402a6d9b5" relationshipRef="id-10f437b0-68f4-58e2-b224-89dd782ded8b" source="id-adb94eaa-c27d-5991-9b00-07273d34aff0" target="id-671db572-d27d-5ad8-a7d7-bffb15907251" xsi:type="Relationship">
+          <bendpoint x="749" y="227"/>
+          <bendpoint x="769" y="227"/>
+        </connection>
+        <connection identifier="id-9cf4ffb6-4b36-5320-ba90-0399646df727" relationshipRef="id-abc2a5f4-1a92-52c0-b77c-51a4ebe4f793" source="id-671db572-d27d-5ad8-a7d7-bffb15907251" target="id-9fa9e8d7-1c55-5d37-baf6-fc0221d5925a" xsi:type="Relationship">
+          <bendpoint x="1018" y="190"/>
+          <bendpoint x="1050" y="180"/>
+          <bendpoint x="1234" y="180"/>
+          <bendpoint x="1261" y="189"/>
+        </connection>
+        <connection identifier="id-85761483-d3ff-5f6b-8384-d98d255ff100" relationshipRef="id-abe15580-8164-5d81-8c70-94e326e88525" source="id-10315ac3-4e68-5e25-9f01-f6db19f119ea" target="id-671db572-d27d-5ad8-a7d7-bffb15907251" xsi:type="Relationship">
+          <bendpoint x="734" y="141"/>
+          <bendpoint x="784" y="168"/>
+        </connection>
+        <connection identifier="id-5457869c-af9e-57ef-969e-e6f38c117182" relationshipRef="id-1fb4aa31-0e99-52db-817b-e34377280ed7" source="id-10315ac3-4e68-5e25-9f01-f6db19f119ea" target="id-32c7354e-34a9-530d-a61e-54bf23aaf298" xsi:type="Relationship">
+          <bendpoint x="875" y="70"/>
+          <bendpoint x="1141" y="50"/>
+          <bendpoint x="2151" y="50"/>
+          <bendpoint x="2494" y="199"/>
+          <bendpoint x="2549" y="233"/>
+        </connection>
+        <connection identifier="id-d551c867-4fe1-57ac-b29d-4f313cbb3c95" relationshipRef="id-870f6de8-2fae-5bfa-8084-b20a50762bb2" source="id-314137e1-dbf6-5247-bde3-5bd96ed3576d" target="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" xsi:type="Relationship">
+          <bendpoint x="1228" y="297"/>
+          <bendpoint x="1297" y="350"/>
+        </connection>
+        <connection identifier="id-add75863-e660-5766-a67e-a5618bcc051a" relationshipRef="id-da35b004-10dc-52d2-ac9a-7f8c803162bd" source="id-671db572-d27d-5ad8-a7d7-bffb15907251" target="id-314137e1-dbf6-5247-bde3-5bd96ed3576d" xsi:type="Relationship">
+          <bendpoint x="1001" y="229"/>
+          <bendpoint x="1021" y="230"/>
+        </connection>
+        <connection identifier="id-ed541333-8ddc-5b23-a790-2d075e62be10" relationshipRef="id-e952a190-c385-5aec-99ff-7ffa407ad346" source="id-314137e1-dbf6-5247-bde3-5bd96ed3576d" target="id-9fa9e8d7-1c55-5d37-baf6-fc0221d5925a" xsi:type="Relationship">
+          <bendpoint x="1253" y="232"/>
+          <bendpoint x="1273" y="232"/>
+        </connection>
+        <connection identifier="id-93931cfb-068e-54d7-9d6f-1fcbab6f4c28" relationshipRef="id-0cc528cb-faab-5541-9c39-9abb516f9789" source="id-671db572-d27d-5ad8-a7d7-bffb15907251" target="id-0003fa54-bd5b-593e-b219-5ebd6999c5d5" xsi:type="Relationship">
+          <bendpoint x="1015" y="272"/>
+          <bendpoint x="1050" y="285"/>
+          <bendpoint x="1374" y="313"/>
+        </connection>
+        <connection identifier="id-710d8bb0-eae6-5226-a7a1-2deda59ea424" relationshipRef="id-48c903cf-dc4f-543c-a628-dc5425122448" source="id-9fa9e8d7-1c55-5d37-baf6-fc0221d5925a" target="id-0003fa54-bd5b-593e-b219-5ebd6999c5d5" xsi:type="Relationship">
+          <bendpoint x="1498" y="275"/>
+          <bendpoint x="1531" y="289"/>
+        </connection>
+        <connection identifier="id-bb099b08-939b-587d-aa64-07ceca9d0e0b" relationshipRef="id-1f0b9f1d-afc1-58d1-b898-761547eaaa56" source="id-455251b9-34e0-57ac-8dfb-d4766ee82c18" target="id-0003fa54-bd5b-593e-b219-5ebd6999c5d5" xsi:type="Relationship">
+          <bendpoint x="1505" y="386"/>
+          <bendpoint x="1525" y="379"/>
+        </connection>
+        <connection identifier="id-d85ddecc-35ec-526a-97fd-cdfefe1c8f84" relationshipRef="id-feb5aafd-5f93-5ee5-8dd0-7db5e75a5b49" source="id-0003fa54-bd5b-593e-b219-5ebd6999c5d5" target="id-0c646d14-d765-5eb6-971d-038e1a67bd31" xsi:type="Relationship">
+          <bendpoint x="1757" y="337"/>
+          <bendpoint x="1777" y="338"/>
+        </connection>
+        <connection identifier="id-4ec85e6a-d43a-5b41-8e6d-be3119b0cb5e" relationshipRef="id-f7d19605-26d2-5600-96fc-a76d2a02a642" source="id-b3b1495f-b7fa-541a-ba1c-edb356c3870c" target="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" xsi:type="Relationship">
+          <bendpoint x="497" y="1493"/>
+          <bendpoint x="517" y="1490"/>
+        </connection>
+        <connection identifier="id-8e668f8e-c3f8-5e69-ad61-0febab2e4e0d" relationshipRef="id-f594f641-9259-5501-b326-2e53591180af" source="id-b3b1495f-b7fa-541a-ba1c-edb356c3870c" target="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" xsi:type="Relationship">
+          <bendpoint x="514" y="1520"/>
+          <bendpoint x="546" y="1522"/>
+          <bendpoint x="730" y="1522"/>
+          <bendpoint x="918" y="1462"/>
+        </connection>
+        <connection identifier="id-c25321df-3b0e-5f71-8e10-325c27ba7e59" relationshipRef="id-39f65d73-e431-51d7-ac56-31887e665891" source="id-3cb12465-3559-53a3-92df-d918aeb60e28" target="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" xsi:type="Relationship">
+          <bendpoint x="749" y="1179"/>
+          <bendpoint x="769" y="1180"/>
+        </connection>
+        <connection identifier="id-b819144d-512a-5112-b78f-1e744d1f82c0" relationshipRef="id-07413061-7d62-533b-8470-92f21d7211de" source="id-9bff60ab-7cd1-5094-9518-7f2f76cb2ac2" target="id-d9ae7995-bf3a-5bf0-bbd6-20f22f70f8f3" xsi:type="Relationship">
+          <bendpoint x="1253" y="685"/>
+          <bendpoint x="1273" y="680"/>
+        </connection>
+        <connection identifier="id-9aa97b19-f4e1-5318-847b-7a35451148c1" relationshipRef="id-7713efb2-e4f4-5dac-bb8b-adb80e89c673" source="id-9bff60ab-7cd1-5094-9518-7f2f76cb2ac2" target="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" xsi:type="Relationship">
+          <bendpoint x="1253" y="731"/>
+          <bendpoint x="1273" y="734"/>
+        </connection>
+        <connection identifier="id-7a13ec23-596c-530e-bb1f-199c7390c285" relationshipRef="id-75c16404-8413-5069-8c2d-60c056ae1ef4" source="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" target="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" xsi:type="Relationship">
+          <bendpoint x="707" y="1378"/>
+          <bendpoint x="798" y="1255"/>
+          <bendpoint x="818" y="1240"/>
+        </connection>
+        <connection identifier="id-32861c8d-2dd9-5532-aa64-04f7ead01b2c" relationshipRef="id-90552198-d522-5108-8aa2-cd7488223b25" source="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" target="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" xsi:type="Relationship">
+          <bendpoint x="948" y="1261"/>
+          <bendpoint x="1019" y="1331"/>
+        </connection>
+        <connection identifier="id-969f2818-fa0c-51ff-abea-59738ad38aa5" relationshipRef="id-dc08d2e7-cc71-594b-82e5-355e5a6c5899" source="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" target="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" xsi:type="Relationship">
+          <bendpoint x="1086" y="1340"/>
+          <bendpoint x="1050" y="1319"/>
+          <bendpoint x="994" y="1265"/>
+        </connection>
+        <connection identifier="id-6964800d-b73c-5a85-a35e-52f19d5b6e31" relationshipRef="id-40f09a71-cdb0-5f9c-a4f5-0f8d0acb13d2" source="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" target="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" xsi:type="Relationship">
+          <bendpoint x="965" y="1103"/>
+          <bendpoint x="1056" y="1000"/>
+        </connection>
+        <connection identifier="id-beb83e59-a7d4-56f7-8ba7-2398c0f0f1a9" relationshipRef="id-52d97ce8-b837-5bfe-9c04-0151d1c3950d" source="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" target="id-d9ae7995-bf3a-5bf0-bbd6-20f22f70f8f3" xsi:type="Relationship">
+          <bendpoint x="1213" y="815"/>
+          <bendpoint x="1302" y="703"/>
+          <bendpoint x="1314" y="696"/>
+        </connection>
+        <connection identifier="id-4896a3d9-7f0a-59db-bb55-7cc762063d75" relationshipRef="id-e257ce33-5bb5-58a1-a84f-db377ddc940c" source="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" target="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" xsi:type="Relationship">
+          <bendpoint x="1236" y="849"/>
+          <bendpoint x="1290" y="816"/>
+        </connection>
+        <connection identifier="id-e4df22c2-0ea9-5b7b-86cf-40abeec7c3ef" relationshipRef="id-7d071382-2279-5699-bea8-a3df1b4a6db6" source="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" target="id-6728412d-2d4e-5499-853a-e63cbf790a64" xsi:type="Relationship">
+          <bendpoint x="1442" y="828"/>
+          <bendpoint x="1486" y="895"/>
+          <bendpoint x="1596" y="1267"/>
+        </connection>
+        <connection identifier="id-336631ab-a1d9-5dfa-9df2-5d8e832596f7" relationshipRef="id-d59c9952-23a6-5d13-a23b-5f9e9a7c47b7" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" xsi:type="Relationship">
+          <bendpoint x="424" y="1086"/>
+          <bendpoint x="478" y="1225"/>
+          <bendpoint x="546" y="1405"/>
+          <bendpoint x="564" y="1418"/>
+        </connection>
+        <connection identifier="id-68646cea-6dd9-596f-b776-ee68e7794ab1" relationshipRef="id-6e19d9c0-add4-5b2b-931b-6b9c62e264fe" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" xsi:type="Relationship">
+          <bendpoint x="572" y="1060"/>
+          <bendpoint x="730" y="1120"/>
+          <bendpoint x="766" y="1135"/>
+        </connection>
+        <connection identifier="id-752a387a-7e30-59a9-8d12-fef9c0d8e231" relationshipRef="id-69ba9097-452a-558c-a96a-593def69f3e2" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" xsi:type="Relationship">
+          <bendpoint x="441" y="1106"/>
+          <bendpoint x="546" y="1330"/>
+          <bendpoint x="870" y="1364"/>
+        </connection>
+        <connection identifier="id-cfed31c8-b020-5f6f-a18d-d989d25b4c38" relationshipRef="id-0366ba58-ea59-5e91-9da9-9f10d9726c95" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" xsi:type="Relationship">
+          <bendpoint x="514" y="965"/>
+          <bendpoint x="546" y="958"/>
+          <bendpoint x="870" y="929"/>
+        </connection>
+        <connection identifier="id-99e2c44b-50da-57b5-a14a-9fae3897d19d" relationshipRef="id-3b92bce3-dbf1-576c-a36a-2e12fae145ef" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-d9ae7995-bf3a-5bf0-bbd6-20f22f70f8f3" xsi:type="Relationship">
+          <bendpoint x="475" y="922"/>
+          <bendpoint x="546" y="868"/>
+          <bendpoint x="1050" y="660"/>
+          <bendpoint x="1191" y="656"/>
+        </connection>
+        <connection identifier="id-e6244795-fa30-5953-ba2f-816b5b48ddf3" relationshipRef="id-7cbd3845-597b-5148-b3b0-d7dcf2efe9cd" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" xsi:type="Relationship">
+          <bendpoint x="499" y="939"/>
+          <bendpoint x="546" y="918"/>
+          <bendpoint x="1067" y="818"/>
+        </connection>
+        <connection identifier="id-c1de8b3f-3d9b-58c7-88a6-a88f158b1bbe" relationshipRef="id-bb3e8b82-5431-5040-87ad-f59fff074415" source="id-ada2c2a7-7cff-5d49-9a67-85078f1390de" target="id-6728412d-2d4e-5499-853a-e63cbf790a64" xsi:type="Relationship">
+          <bendpoint x="697" y="1041"/>
+          <bendpoint x="1234" y="1130"/>
+          <bendpoint x="1486" y="1287"/>
+          <bendpoint x="1556" y="1353"/>
+        </connection>
+        <connection identifier="id-e6fb317b-13fd-516c-9d5e-84babaa29e3c" relationshipRef="id-0232fb48-c808-544f-8e37-63c0f5e7fee1" source="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" target="id-494f8ea6-32c0-518b-a608-976c603fb0a4" xsi:type="Relationship">
+          <bendpoint x="815" y="1405"/>
+          <bendpoint x="952" y="1355"/>
+        </connection>
+        <connection identifier="id-4cc4754f-16c5-56b7-a5b2-b53ed36420ce" relationshipRef="id-fc67173e-6a9d-5b31-b38e-873defc5f234" source="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" target="id-494f8ea6-32c0-518b-a608-976c603fb0a4" xsi:type="Relationship">
+          <bendpoint x="996" y="1229"/>
+          <bendpoint x="1026" y="1241"/>
+        </connection>
+        <connection identifier="id-f21cf6c5-10e5-502a-bce7-de01b06bf6d7" relationshipRef="id-74116c53-fc4c-59b8-9111-f930f7b38191" source="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" target="id-e42a3bd7-00a5-528b-b139-5d10b15de3fd" xsi:type="Relationship">
+          <bendpoint x="1016" y="1142"/>
+          <bendpoint x="1050" y="1130"/>
+          <bendpoint x="1191" y="1098"/>
+        </connection>
+        <connection identifier="id-74f62b3a-8570-59a9-9dc6-4ed15687b436" relationshipRef="id-06ff941b-eeb4-5ba2-8e59-4f1a264beb8c" source="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" target="id-e42a3bd7-00a5-528b-b139-5d10b15de3fd" xsi:type="Relationship">
+          <bendpoint x="1242" y="964"/>
+          <bendpoint x="1302" y="1000"/>
+          <bendpoint x="1314" y="1007"/>
+        </connection>
+        <connection identifier="id-c778e4c5-9b6d-5b0a-af47-31af6eaa70e4" relationshipRef="id-e31fbce4-a988-55f1-b0d1-d45cb87b3884" source="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" target="id-a189d780-c8b4-50b0-ae37-6b2a8695e0ee" xsi:type="Relationship">
+          <bendpoint x="1322" y="885"/>
+          <bendpoint x="1453" y="871"/>
+        </connection>
+        <connection identifier="id-05753158-c128-57a9-a256-cb7e569210de" relationshipRef="id-41272295-1033-5cff-a01e-755babaf88a8" source="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" target="id-a189d780-c8b4-50b0-ae37-6b2a8695e0ee" xsi:type="Relationship">
+          <bendpoint x="1502" y="796"/>
+          <bendpoint x="1528" y="806"/>
+        </connection>
+        <connection identifier="id-e985b29b-b17f-5cc7-ad07-761862e3c82c" relationshipRef="id-c2286d11-10ad-5d30-aac4-fdd324876943" source="id-76ec2d13-f771-5f14-9b2e-5d1555f6b1fa" target="id-4526af3b-b273-5a8b-ae4b-0de668ce8ac8" xsi:type="Relationship">
+          <bendpoint x="461" y="1824"/>
+          <bendpoint x="478" y="1814"/>
+          <bendpoint x="546" y="1609"/>
+          <bendpoint x="584" y="1551"/>
+        </connection>
+        <connection identifier="id-3931578d-2f79-5fbc-a7c4-0eacc0d1c483" relationshipRef="id-4392e8d2-addd-539e-bbab-8a0b4ff4cc54" source="id-31f563a4-c4f0-588e-a4c3-8af2bbc81845" target="id-196d7d38-2a38-58e0-8cfb-d14a731e85e8" xsi:type="Relationship">
+          <bendpoint x="245" y="1277"/>
+          <bendpoint x="265" y="1277"/>
+        </connection>
+        <connection identifier="id-f5438b3c-c49d-5f2b-bd37-525242446d56" relationshipRef="id-a3f1de07-aaae-5999-a3ef-e1b71cb9bc74" source="id-196d7d38-2a38-58e0-8cfb-d14a731e85e8" target="id-1785356d-d6d6-50aa-9a7a-fc595fd2a419" xsi:type="Relationship">
+          <bendpoint x="497" y="1277"/>
+          <bendpoint x="517" y="1277"/>
+        </connection>
+        <connection identifier="id-dcb95d88-efb1-5f6c-87d3-fa0b8c44bbfc" relationshipRef="id-88f60cbe-36b3-5ab3-882d-c22f4a4f0a61" source="id-1785356d-d6d6-50aa-9a7a-fc595fd2a419" target="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" xsi:type="Relationship">
+          <bendpoint x="748" y="1238"/>
+          <bendpoint x="770" y="1230"/>
+        </connection>
+        <connection identifier="id-0a559d43-d07b-5784-afe3-db0819104b00" relationshipRef="id-a739a09a-7ea0-511f-9fc4-5ad05dc39052" source="id-cba51db5-7e63-5f70-9665-cc399739458b" target="id-51f564e9-c461-5ee8-9a8c-6c7bcb7961c4" xsi:type="Relationship">
+          <bendpoint x="497" y="1658"/>
+          <bendpoint x="517" y="1659"/>
+        </connection>
+        <connection identifier="id-87a0cbd5-a642-5b5d-b5b6-9050811dbf86" relationshipRef="id-d7c458c7-529d-50db-81ea-529341b54c0e" source="id-51f564e9-c461-5ee8-9a8c-6c7bcb7961c4" target="id-2bcbfa06-4a33-57b2-aa1a-2921f3830276" xsi:type="Relationship">
+          <bendpoint x="749" y="1661"/>
+          <bendpoint x="769" y="1661"/>
+        </connection>
+        <connection identifier="id-76262ab1-3d7c-5c81-9a10-047d0543a1a3" relationshipRef="id-1bb861b7-42ff-5a04-bb6a-aee719b4694c" source="id-2bcbfa06-4a33-57b2-aa1a-2921f3830276" target="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" xsi:type="Relationship">
+          <bendpoint x="959" y="1613"/>
+          <bendpoint x="982" y="1597"/>
+          <bendpoint x="1064" y="1491"/>
+        </connection>
+        <connection identifier="id-08dc649f-5d24-511d-801f-182431388c7c" relationshipRef="id-ef06b2ff-5e53-5406-94da-49eb63f2fb4d" source="id-e8da9646-5d4c-5710-bd61-945cccc13db5" target="id-6728412d-2d4e-5499-853a-e63cbf790a64" xsi:type="Relationship">
+          <bendpoint x="514" y="2003"/>
+          <bendpoint x="546" y="2011"/>
+          <bendpoint x="889" y="2054"/>
+          <bendpoint x="1143" y="2054"/>
+          <bendpoint x="1486" y="1662"/>
+          <bendpoint x="1571" y="1540"/>
+        </connection>
+        <connection identifier="id-6a0857db-a715-568e-9e80-4e5424708a9e" relationshipRef="id-b950d977-2cd5-5b46-a8e5-5f921e781d0d" source="id-1d189069-5869-5661-ab34-6a9945da2bfc" target="id-6728412d-2d4e-5499-853a-e63cbf790a64" xsi:type="Relationship">
+          <bendpoint x="623" y="1759"/>
+          <bendpoint x="889" y="1757"/>
+          <bendpoint x="1143" y="1757"/>
+          <bendpoint x="1455" y="1557"/>
+        </connection>
+        <connection identifier="id-4ef1c018-c113-51c0-8e29-83ca4ef2f65b" relationshipRef="id-744c43d7-fd89-564a-bf73-bad519f28647" source="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" target="id-09dabd43-8593-5627-8342-74f2b6657a49" xsi:type="Relationship">
+          <bendpoint x="1253" y="1415"/>
+          <bendpoint x="1273" y="1419"/>
+        </connection>
+        <connection identifier="id-af2f879d-6c12-5215-a931-6d17485215e8" relationshipRef="id-05e3cb48-997b-52a2-ab67-c034dc9448ff" source="id-1076e6f6-93d0-5b89-8efd-da837b6eff0f" target="id-69c2b94a-3bf1-550f-b274-9c75938ded93" xsi:type="Relationship">
+          <bendpoint x="1001" y="1185"/>
+          <bendpoint x="1021" y="1184"/>
+        </connection>
+        <connection identifier="id-ca05ba91-f217-524f-8639-4c35ce2cf3ab" relationshipRef="id-bc284c45-535a-5f17-9d69-0cbac4a4526d" source="id-1eaf9ed8-f167-50b2-b109-d90fb7528169" target="id-57d2c26b-99c6-5d1c-8281-5c01adae8b7b" xsi:type="Relationship">
+          <bendpoint x="1253" y="1369"/>
+          <bendpoint x="1273" y="1364"/>
+        </connection>
+        <connection identifier="id-5949777f-61cb-5aa4-9267-4d02884759ea" relationshipRef="id-66c15edc-fc16-53cc-80b1-9eb94b183aaa" source="id-f5aedef1-ced6-5c6e-9edf-dd1e726c3ede" target="id-c18be31a-0dae-5bef-99bf-ed702261345e" xsi:type="Relationship">
+          <bendpoint x="1253" y="923"/>
+          <bendpoint x="1273" y="926"/>
+        </connection>
+        <connection identifier="id-76f39e02-fdcc-55f3-b4e5-4812da5b00ff" relationshipRef="id-918b0eb1-b791-5d03-9525-d9e2a264bcb6" source="id-3b9f7f59-6d00-5c7f-a5ea-af220f240239" target="id-31b69029-9970-5d12-9211-b8daaba14c31" xsi:type="Relationship">
+          <bendpoint x="1505" y="751"/>
+          <bendpoint x="1525" y="750"/>
+        </connection>
+      </view>
+    </diagrams>
+  </views>
+</model>

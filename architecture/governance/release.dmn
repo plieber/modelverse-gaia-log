@@ -1,0 +1,493 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" id="releaseRules" name="Proposal decisions" namespace="https://modelverse.space/governance">
+  <inputData name="Supported" id="Supported">
+    <description>A trusted review profile covers every affected file and the proposed action.</description>
+    <variable name="Supported" id="varSupported" typeRef="boolean"/>
+  </inputData>
+  <inputData name="Current" id="Current">
+    <description>An independent, authenticated review covers the current base and head. New commits invalidate this.</description>
+    <variable name="Current" id="varCurrent" typeRef="boolean"/>
+  </inputData>
+  <inputData name="Verdict" id="Verdict">
+    <description>One of pass, change, preference or hold. Only a documented soft disagreement can be preference.</description>
+    <variable name="Verdict" id="varVerdict" typeRef="string"/>
+  </inputData>
+  <inputData name="CanCorrect" id="CanCorrect">
+    <description>A concrete current request authorizes one unused correction on this same proposal with an allowed path set. No human conflict.</description>
+    <variable name="CanCorrect" id="varCanCorrect" typeRef="boolean"/>
+  </inputData>
+  <inputData name="Rounds" id="Rounds">
+    <description>Number of autonomous corrections already consumed on this proposal. Human intervention never resets it.</description>
+    <variable name="Rounds" id="varRounds" typeRef="number"/>
+  </inputData>
+  <inputData name="Mandatory" id="Mandatory">
+    <description>All mandatory checks passed. False for uncertain, technical, security, privacy, rights, legal or evidence blockers.</description>
+    <variable name="Mandatory" id="varMandatory" typeRef="boolean"/>
+  </inputData>
+  <inputData name="Reserved" id="Reserved">
+    <description>A personal merge reservation or unresolved human intervention takes precedence.</description>
+    <variable name="Reserved" id="varReserved" typeRef="boolean"/>
+  </inputData>
+  <inputData name="Delegated" id="Delegated">
+    <description>Eligible content only, explicit activation, Vienna date in 8 through 29 January 2027, all conditions jointly true.</description>
+    <variable name="Delegated" id="varDelegated" typeRef="boolean"/>
+  </inputData>
+  <inputData name="ProvenPair" id="ProvenPair">
+    <description>Two distinct verified direct revisions and evidence that both alternatives satisfy every mandatory condition.</description>
+    <variable name="ProvenPair" id="varProvenPair" typeRef="boolean"/>
+  </inputData>
+  <decision id="ReviewAction" name="ReviewAction">
+    <variable name="ReviewAction" id="varReviewAction" typeRef="string"/>
+    <informationRequirement id="depends-Supported">
+      <requiredInput href="#Supported"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Current">
+      <requiredInput href="#Current"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Verdict">
+      <requiredInput href="#Verdict"/>
+    </informationRequirement>
+    <informationRequirement id="depends-CanCorrect">
+      <requiredInput href="#CanCorrect"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Rounds">
+      <requiredInput href="#Rounds"/>
+    </informationRequirement>
+    <decisionTable id="tableReviewAction" hitPolicy="FIRST">
+      <input label="Supported">
+        <inputExpression typeRef="boolean">
+          <text>Supported</text>
+        </inputExpression>
+      </input>
+      <input label="Current">
+        <inputExpression typeRef="boolean">
+          <text>Current</text>
+        </inputExpression>
+      </input>
+      <input label="Verdict">
+        <inputExpression typeRef="string">
+          <text>Verdict</text>
+        </inputExpression>
+      </input>
+      <input label="CanCorrect">
+        <inputExpression typeRef="boolean">
+          <text>CanCorrect</text>
+        </inputExpression>
+      </input>
+      <input label="Rounds">
+        <inputExpression typeRef="number">
+          <text>Rounds</text>
+        </inputExpression>
+      </input>
+      <output label="ReviewAction" typeRef="string"/>
+      <rule id="ReviewAction1">
+        <inputEntry>
+          <text>false</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"human"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReviewAction2">
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>false</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"review"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReviewAction3">
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>"pass"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"candidate"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReviewAction4">
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>"change", "preference"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>[0..1]</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"revise"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReviewAction5">
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>"preference"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>2</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"dispute"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReviewAction6">
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"human"</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <decision id="ReleaseAuthority" name="ReleaseAuthority">
+    <variable name="ReleaseAuthority" id="varReleaseAuthority" typeRef="string"/>
+    <informationRequirement id="depends-ReviewAction">
+      <requiredDecision href="#ReviewAction"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Mandatory">
+      <requiredInput href="#Mandatory"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Reserved">
+      <requiredInput href="#Reserved"/>
+    </informationRequirement>
+    <informationRequirement id="depends-Delegated">
+      <requiredInput href="#Delegated"/>
+    </informationRequirement>
+    <informationRequirement id="depends-ProvenPair">
+      <requiredInput href="#ProvenPair"/>
+    </informationRequirement>
+    <decisionTable id="tableReleaseAuthority" hitPolicy="FIRST">
+      <input label="ReviewAction">
+        <inputExpression typeRef="string">
+          <text>ReviewAction</text>
+        </inputExpression>
+      </input>
+      <input label="Mandatory">
+        <inputExpression typeRef="boolean">
+          <text>Mandatory</text>
+        </inputExpression>
+      </input>
+      <input label="Reserved">
+        <inputExpression typeRef="boolean">
+          <text>Reserved</text>
+        </inputExpression>
+      </input>
+      <input label="Delegated">
+        <inputExpression typeRef="boolean">
+          <text>Delegated</text>
+        </inputExpression>
+      </input>
+      <input label="ProvenPair">
+        <inputExpression typeRef="boolean">
+          <text>ProvenPair</text>
+        </inputExpression>
+      </input>
+      <output label="ReleaseAuthority" typeRef="string"/>
+      <rule id="ReleaseAuthority1">
+        <inputEntry>
+          <text>"review", "revise"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"pending"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority2">
+        <inputEntry>
+          <text>"human"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"escalate"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority3">
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>false</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"blocked"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority4">
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"human"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority5">
+        <inputEntry>
+          <text>"candidate"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>false</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"delegated"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority6">
+        <inputEntry>
+          <text>"dispute"</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>false</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <inputEntry>
+          <text>true</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"recordPreference"</text>
+        </outputEntry>
+      </rule>
+      <rule id="ReleaseAuthority7">
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <inputEntry>
+          <text>-</text>
+        </inputEntry>
+        <outputEntry>
+          <text>"human"</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="rules-di">
+      <dmndi:DMNShape id="ds-Supported" dmnElementRef="Supported">
+        <dc:Bounds x="42" y="50" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Current" dmnElementRef="Current">
+        <dc:Bounds x="42" y="156" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Verdict" dmnElementRef="Verdict">
+        <dc:Bounds x="42" y="260" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-CanCorrect" dmnElementRef="CanCorrect">
+        <dc:Bounds x="42" y="366" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Rounds" dmnElementRef="Rounds">
+        <dc:Bounds x="42" y="470" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Mandatory" dmnElementRef="Mandatory">
+        <dc:Bounds x="294" y="366" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Reserved" dmnElementRef="Reserved">
+        <dc:Bounds x="294" y="470" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-Delegated" dmnElementRef="Delegated">
+        <dc:Bounds x="294" y="576" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-ProvenPair" dmnElementRef="ProvenPair">
+        <dc:Bounds x="294" y="680" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-ReviewAction" dmnElementRef="ReviewAction">
+        <dc:Bounds x="294" y="260" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="ds-ReleaseAuthority" dmnElementRef="ReleaseAuthority">
+        <dc:Bounds x="546" y="470" width="184" height="62"/>
+      </dmndi:DMNShape>
+      <dmndi:DMNEdge id="de-depends-Supported" dmnElementRef="depends-Supported">
+        <di:waypoint x="190" y="113"/>
+        <di:waypoint x="209" y="124"/>
+        <di:waypoint x="226" y="134"/>
+        <di:waypoint x="299" y="206"/>
+        <di:waypoint x="353" y="260"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Current" dmnElementRef="depends-Current">
+        <di:waypoint x="210" y="218"/>
+        <di:waypoint x="238" y="230"/>
+        <di:waypoint x="271" y="244"/>
+        <di:waypoint x="310" y="260"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Verdict" dmnElementRef="depends-Verdict">
+        <di:waypoint x="226" y="292"/>
+        <di:waypoint x="245" y="292"/>
+        <di:waypoint x="265" y="292"/>
+        <di:waypoint x="294" y="292"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-CanCorrect" dmnElementRef="depends-CanCorrect">
+        <di:waypoint x="210" y="365"/>
+        <di:waypoint x="238" y="353"/>
+        <di:waypoint x="271" y="339"/>
+        <di:waypoint x="310" y="323"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Rounds" dmnElementRef="depends-Rounds">
+        <di:waypoint x="189" y="470"/>
+        <di:waypoint x="209" y="459"/>
+        <di:waypoint x="226" y="448"/>
+        <di:waypoint x="294" y="344"/>
+        <di:waypoint x="306" y="337"/>
+        <di:waypoint x="330" y="323"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Mandatory" dmnElementRef="depends-Mandatory">
+        <di:waypoint x="462" y="428"/>
+        <di:waypoint x="490" y="440"/>
+        <di:waypoint x="523" y="454"/>
+        <di:waypoint x="562" y="470"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Reserved" dmnElementRef="depends-Reserved">
+        <di:waypoint x="478" y="502"/>
+        <di:waypoint x="497" y="502"/>
+        <di:waypoint x="517" y="502"/>
+        <di:waypoint x="546" y="502"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-Delegated" dmnElementRef="depends-Delegated">
+        <di:waypoint x="462" y="575"/>
+        <di:waypoint x="490" y="563"/>
+        <di:waypoint x="523" y="549"/>
+        <di:waypoint x="562" y="533"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-ProvenPair" dmnElementRef="depends-ProvenPair">
+        <di:waypoint x="442" y="680"/>
+        <di:waypoint x="461" y="669"/>
+        <di:waypoint x="478" y="660"/>
+        <di:waypoint x="551" y="587"/>
+        <di:waypoint x="605" y="533"/>
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="de-depends-ReviewAction" dmnElementRef="depends-ReviewAction">
+        <di:waypoint x="442" y="323"/>
+        <di:waypoint x="461" y="334"/>
+        <di:waypoint x="478" y="344"/>
+        <di:waypoint x="551" y="416"/>
+        <di:waypoint x="605" y="470"/>
+      </dmndi:DMNEdge>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

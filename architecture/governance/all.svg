@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2811 2672" width="2811" height="2672">
+  <rect width="100%" height="100%" fill="#f7fafb"/>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#466475"/>
+    </marker>
+  </defs>
+  <text x="36" y="32" fill="#117468" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start">MODELVERSE    /    ARCHITECTURE LOG</text>
+  <text x="36" y="62" fill="#123148" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">GAIA Architecture - Model Overview</text>
+  <g transform="translate(0 80)">
+    <polyline points="462,2464 490,2453 523,2439 562,2423" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="442,1834 461,1824 478,1814 546,1609 584,1551 616,1501" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="473,1898 495,1906 519,1914 551,1926" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="167,2044 214,1998 294,1919 306,1912 331,1898" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="210,2108 238,2119 271,2133 310,2149" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,2076 245,2076 265,2076 294,2076" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="455,2359 487,2344 526,2326 569,2307" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,2391 497,2391 517,2391 546,2391" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1496 497,1493 517,1490 546,1485" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1518 514,1520 546,1522 730,1522 918,1462 1050,1421" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,1277 245,1277 265,1277 294,1277" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="726,1437 815,1405 952,1355 1054,1318" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="662,1437 707,1378 798,1255 818,1240 847,1219" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="399,1022 424,1086 478,1225 546,1405 564,1418 592,1437" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,972 514,965 546,958 870,929 1050,912" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1005 697,1041 1234,1130 1486,1287 1556,1353 1611,1403" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="457,958 499,939 546,918 1067,818 1302,772" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="428,958 475,922 546,868 1050,660 1191,656 1302,653" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="470,1022 572,1060 730,1120 766,1135 814,1156" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="402,1022 441,1106 546,1330 870,1364 1050,1382" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,894 1322,885 1453,871 1554,861" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,920 1253,923 1273,926 1302,931" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1196,872 1236,849 1290,816 1340,787" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1196,936 1242,964 1302,1000 1314,1007 1338,1020" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1168,872 1213,815 1302,703 1314,696 1339,682" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="727,1245 748,1238 770,1230 801,1218" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1658 497,1658 517,1659 546,1659" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1277 497,1277 517,1277 546,1277" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,728 1253,731 1273,734 1302,739" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,689 1253,685 1273,680 1302,673" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1477,787 1502,796 1528,806 1563,819" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1416,787 1442,828 1486,895 1596,1267 1636,1403" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1486,752 1505,751 1525,750 1554,749" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="919,1155 965,1103 1056,1000 1113,936" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="982,1185 1001,1185 1021,1184 1050,1184" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="970,1218 996,1229 1026,1241 1062,1256" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="979,1156 1016,1142 1050,1130 1191,1098 1302,1073" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="912,1219 948,1261 1019,1331 1050,1361" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="730,1177 749,1179 769,1180 798,1182" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,1373 1253,1369 1273,1364 1302,1358" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1113,1360 1086,1340 1050,1319 994,1265 940,1219" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,1411 1253,1415 1273,1419 1302,1425" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="936,1629 959,1613 982,1597 1064,1491 1116,1424" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="730,1661 749,1661 769,1661 798,1661" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="471,2213 494,2221 520,2231 553,2243" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,2463 245,2467 265,2471 294,2477" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,2425 245,2421 265,2416 294,2410" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1738,201 1757,194 1777,187 1806,177" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1721,264 1750,276 1783,290 1822,306" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1701,264 1721,275 1738,285 1806,391 1818,398 1842,411" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1738,234 1826,236 1957,238 2058,240" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,240 497,241 517,241 546,241" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="977,259 1015,272 1050,285 1374,313 1554,329" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="982,200 1018,190 1050,180 1234,180 1261,189 1302,202" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="982,229 1001,229 1021,230 1050,230" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="696,120 734,141 784,168 832,195" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="730,81 875,70 1141,50 2151,50 2494,199 2549,233 2603,267" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="546,210 527,209 507,209 478,209" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="730,227 749,227 769,227 798,227" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="693,259 787,313 979,425 1087,488" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1738,337 1757,337 1777,338 1806,338" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1486,232 1505,232 1525,232 1554,232" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1470,264 1498,275 1531,289 1570,305" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="2458,411 2497,389 2549,359 2598,330" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,232 1253,232 1273,232 1302,232" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1184,264 1228,297 1297,350 1352,392" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="465,296 492,286 522,274 559,259" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1981,306 2006,297 2032,287 2067,274" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1990,341 2009,342 2029,343 2058,344" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1990,446 2009,447 2029,448 2058,449" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1954,411 1973,401 1990,391 2058,295 2070,288 2095,274" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1981,411 2006,402 2032,392 2067,379" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="185,344 232,315 294,276 306,269 331,255" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,358 245,355 265,351 294,346" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,385 371,399 637,424 891,424 1145,424 1302,424" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="198,408 242,430 294,456 815,495 1050,513" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="2494,269 2513,272 2533,276 2562,282" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="2242,338 2330,330 2461,317 2562,308" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="2233,315 2258,306 2284,296 2319,283" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1486,392 1505,386 1525,379 1554,369" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1486,415 1588,405 1738,390 1765,381 1806,368" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,511 1376,496 1648,468 1806,452" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1225,488 1250,479 1276,469 1311,456" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,2106 497,2112 517,2118 546,2127" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1994 514,2003 546,2011 889,2054 1143,2054 1486,1662 1571,1540 1623,1467" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="454,1939 487,1924 527,1905 570,1884" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1966 497,1965 517,1964 546,1963" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,1760 623,1759 889,1757 1143,1757 1455,1557 1596,1467" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="473,1793 495,1801 519,1810 551,1821" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="163,2201 190,2171 226,2129 294,2024 306,2017 331,2003" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,2252 245,2256 265,2261 294,2267" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="448,2254 484,2236 529,2213 576,2189" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="462,2318 490,2329 523,2343 562,2359" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,1761 245,1761 265,1761 294,1761" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <rect x="294" y="2465" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="2500.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Check a model</text>
+    <rect x="294" y="1835" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="1862.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Prepare public Origin</text>
+    <text x="386" y="1877.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Log</text>
+    <rect x="546" y="2244" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="2279.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">ArchiMate exchange model</text>
+    <rect x="42" y="2045" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="134" y="2080.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">GAIA editorial agent</text>
+    <rect x="294" y="2360" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="2387.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Generate diagrams and</text>
+    <text x="386" y="2402.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">XML</text>
+    <rect x="546" y="2126" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="2153.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">GitHub architecture</text>
+    <text x="638" y="2168.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">model</text>
+    <rect x="294" y="1481" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="1516.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Proposal author</text>
+    <rect x="42" y="1246" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="134" y="1281.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Independent review agent</text>
+    <rect x="546" y="1438" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="1473.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Prepare proposal</text>
+    <rect x="294" y="959" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="986.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review and release a</text>
+    <text x="386" y="1001.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">proposal</text>
+    <rect x="1050" y="873" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="900.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Determine release</text>
+    <text x="1142" y="915.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">authority</text>
+    <rect x="1554" y="820" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1646" y="855.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Release decision</text>
+    <rect x="546" y="1246" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="1281.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review evidence service</text>
+    <rect x="1050" y="1151" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="1178.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Bind review to the</text>
+    <text x="1142" y="1193.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">current revision</text>
+    <rect x="294" y="1625" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="1660.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">GitHub</text>
+    <rect x="1302" y="916" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="943.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Honor the human merge</text>
+    <text x="1394" y="958.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">reservation</text>
+    <rect x="294" y="1246" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="1281.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Check a submitted change</text>
+    <rect x="1302" y="1308" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="1335.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Limit autonomous</text>
+    <text x="1394" y="1350.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">revisions to two</text>
+    <rect x="1050" y="681" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="716.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Human decision authority</text>
+    <rect x="1050" y="1256" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="1291.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Change proposal</text>
+    <rect x="1554" y="1404" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1646" y="1439.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verify publication</text>
+    <rect x="1302" y="724" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="759.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Merge approved revision</text>
+    <rect x="1302" y="1021" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="1048.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Independent review</text>
+    <text x="1394" y="1063.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">record</text>
+    <rect x="1302" y="619" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="654.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Resolve exceptions</text>
+    <rect x="798" y="1156" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="890" y="1191.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review current revision</text>
+    <rect x="546" y="1141" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="1176.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Independent reviewer</text>
+    <rect x="1050" y="1361" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="1396.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Correct proposal</text>
+    <rect x="1554" y="715" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1646" y="742.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Keep mandatory checks</text>
+    <text x="1646" y="757.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">binding</text>
+    <rect x="1302" y="1413" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="1440.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Keep corrections on one</text>
+    <text x="1394" y="1455.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">proposal</text>
+    <rect x="798" y="1630" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="890" y="1665.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Change tracking service</text>
+    <rect x="546" y="1630" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="1665.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Track proposal revisions</text>
+    <rect x="294" y="2150" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="2177.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Interpret ArchiMate</text>
+    <text x="386" y="2192.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">models</text>
+    <rect x="42" y="2413" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="134" y="2448.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Architecture Lab</text>
+    <rect x="546" y="1822" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="1857.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Local content repository</text>
+    <rect x="1554" y="201" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1646" y="228.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Assess reserve and</text>
+    <text x="1646" y="243.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">demand</text>
+    <rect x="294" y="192" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="227.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Battery bank</text>
+    <rect x="798" y="196" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="890" y="223.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Protected control power</text>
+    <text x="890" y="238.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">branch</text>
+    <rect x="546" y="57" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="84.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Preserve essential</text>
+    <text x="638" y="99.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">control power</text>
+    <rect x="2562" y="268" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2654" y="295.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Cover essential water</text>
+    <text x="2654" y="310.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">demand</text>
+    <rect x="546" y="196" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="223.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Electrical distribution</text>
+    <text x="638" y="238.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">network</text>
+    <rect x="2058" y="421" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2150" y="456.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Untreated water</text>
+    <rect x="1554" y="306" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1646" y="333.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Candidate controlled</text>
+    <text x="1646" y="348.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">water outlet</text>
+    <rect x="1302" y="201" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1394" y="236.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Water reserve controller</text>
+    <rect x="2310" y="412" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2402" y="439.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Protect minimum water</text>
+    <text x="2402" y="454.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">reserve</text>
+    <rect x="1806" y="115" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1898" y="150.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Water reserve policy</text>
+    <rect x="1050" y="201" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1142" y="236.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Candidate reserve sensor</text>
+    <rect x="294" y="297" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="332.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Solar generation array</text>
+    <rect x="1806" y="307" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1898" y="342.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Buffer and release water</text>
+    <rect x="1806" y="412" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1898" y="447.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Treat water</text>
+    <rect x="2058" y="211" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2150" y="246.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Treated-water reserve</text>
+    <rect x="42" y="345" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="134" y="380.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Colony utility hub</text>
+    <rect x="2310" y="220" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2402" y="247.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Maintain reliable water</text>
+    <text x="2402" y="262.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">supply</text>
+    <rect x="2058" y="316" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="2150" y="351.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Colony water supply</text>
+    <rect x="1302" y="393" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1394" y="420.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Treated-water storage</text>
+    <text x="1394" y="435.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">tank</text>
+    <rect x="1050" y="489" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="1142" y="524.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Water treatment unit</text>
+    <rect x="294" y="2045" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="2080.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Maintain public model</text>
+    <rect x="546" y="2360" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="2395.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">GAIA architecture model</text>
+    <rect x="294" y="1940" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="1975.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Validate and sync feed</text>
+    <rect x="546" y="1927" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="638" y="1962.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Public GitHub journal</text>
+    <rect x="294" y="1730" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="1765.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Render journal</text>
+    <rect x="42" y="2202" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="134" y="2237.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">PHP sync worker</text>
+    <rect x="294" y="2255" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="386" y="2290.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Validate and sync model</text>
+    <rect x="42" y="1730" width="184" height="62" rx="3" fill="#dff4f2" stroke="#5e808a"/>
+    <text x="134" y="1765.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Modelverse PHP journal</text>
+  </g>
+</svg>

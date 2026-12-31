@@ -1,0 +1,212 @@
+[
+  {
+    "eaGuid": "{F5024F75-BFF7-5D5A-ADF2-9730FDFFB89D}",
+    "id": "trace-proposalCycle-gov-cycle",
+    "name": "details",
+    "source": "proposalCycle",
+    "sourceGuid": "{0CF8CD76-80D8-5283-BF2D-B56BBB540280}",
+    "target": "gov-cycle",
+    "targetGuid": "{9CAA3D32-1FDD-5093-964C-61E27C0D1458}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{420F056C-6AD3-5782-999A-99361731B01D}",
+    "id": "trace-route-ReviewAction",
+    "name": "invokes",
+    "source": "route",
+    "sourceGuid": "{00A725E2-BD70-5865-8278-858728F607FB}",
+    "target": "ReviewAction",
+    "targetGuid": "{1881E962-47E3-5ACB-8408-B5415525ACEE}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{FBAE9E28-FE13-5099-9694-89610A028BE3}",
+    "id": "trace-authority-ReleaseAuthority",
+    "name": "invokes",
+    "source": "authority",
+    "sourceGuid": "{47E3388C-636D-5CD4-A6E4-91EB9C7D95BF}",
+    "target": "ReleaseAuthority",
+    "targetGuid": "{659A859C-5C06-540D-B45F-30045EC5E5E1}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{C9A99244-DAA4-5933-99CC-2FAC9D4384C5}",
+    "id": "trace-prepare-gov-create",
+    "name": "details",
+    "source": "prepare",
+    "sourceGuid": "{762C1577-8AD1-509A-8838-2624DD08B4C6}",
+    "target": "gov-create",
+    "targetGuid": "{252829BE-E66C-5FCE-AB6E-F7B5C49C7902}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{B98A354D-FAAB-5896-A7FE-E87D4304E15B}",
+    "id": "trace-request-gov-review",
+    "name": "initiates",
+    "source": "request",
+    "sourceGuid": "{613F29E2-CC59-57CA-9CF2-F4E00D3572A2}",
+    "target": "gov-review",
+    "targetGuid": "{93FE3E23-D2D6-5A52-A548-980379C23EA6}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{EE9244DE-3E71-5860-BB17-9CCA919B5AF5}",
+    "id": "trace-assess-gov-review",
+    "name": "details",
+    "source": "assess",
+    "sourceGuid": "{957F4835-A691-5C65-B9C4-E9AAAA58339C}",
+    "target": "gov-review",
+    "targetGuid": "{93FE3E23-D2D6-5A52-A548-980379C23EA6}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{CDE06D61-58AE-55C0-B059-04BD1FC904BE}",
+    "id": "trace-correct-gov-revise",
+    "name": "details",
+    "source": "correct",
+    "sourceGuid": "{29437F86-A200-57D0-AAF8-8129E352A756}",
+    "target": "gov-revise",
+    "targetGuid": "{DEE87A00-F5FF-5879-A1BC-3A1F956A352B}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{20D357F0-D895-5254-B9AB-C1DB83BB6DBB}",
+    "id": "trace-direct-gov-revise",
+    "name": "details",
+    "source": "direct",
+    "sourceGuid": "{CC620855-9A2B-59E5-99A6-11C48CDF2B1D}",
+    "target": "gov-revise",
+    "targetGuid": "{DEE87A00-F5FF-5879-A1BC-3A1F956A352B}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{89EE1065-FD56-5ABA-BBEC-4870BE00978E}",
+    "id": "trace-authority-gov-decide",
+    "name": "details",
+    "source": "authority",
+    "sourceGuid": "{47E3388C-636D-5CD4-A6E4-91EB9C7D95BF}",
+    "target": "gov-decide",
+    "targetGuid": "{215D1B6E-A884-5362-98D5-3643ADD2DAC7}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{CC13D957-96C2-518E-B990-4E00F9721608}",
+    "id": "trace-human-gov-resolve",
+    "name": "details",
+    "source": "human",
+    "sourceGuid": "{E73ABD0F-001C-555C-BC25-62DBE99DCA83}",
+    "target": "gov-resolve",
+    "targetGuid": "{A92A5D48-2120-5F1A-89DA-071DFF92F1AF}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{780D0B2C-E946-5369-807A-8616C04F784D}",
+    "id": "trace-manual-gov-release",
+    "name": "details",
+    "source": "manual",
+    "sourceGuid": "{AFE75C31-AC10-5CDA-A648-99999C19E222}",
+    "target": "gov-release",
+    "targetGuid": "{41A3E9F3-C2D6-5836-8E5F-DB2871124D18}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{27938C68-1A77-53C6-97DF-609CE80158BE}",
+    "id": "trace-automatic-gov-release",
+    "name": "conditional implementation",
+    "source": "automatic",
+    "sourceGuid": "{9E00A3B0-21D5-5F4B-93B9-65216AA3F142}",
+    "target": "gov-release",
+    "targetGuid": "{41A3E9F3-C2D6-5836-8E5F-DB2871124D18}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{CC5A0657-CC46-5DBC-A882-DC1C6C1F42B8}",
+    "id": "trace-verify-gov-publish",
+    "name": "details",
+    "source": "verify",
+    "sourceGuid": "{18439C6F-0AC7-55D8-8712-5E9E06F37883}",
+    "target": "gov-publish",
+    "targetGuid": "{C96A159D-987A-5AF2-9420-8C7691FA8021}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{5EEDE470-639B-5652-981B-28177B3DC8A1}",
+    "id": "trace-Author-gov-author",
+    "name": "responsibility",
+    "source": "Author",
+    "sourceGuid": "{B1BB042B-0934-597D-82B5-B6693DA87D83}",
+    "target": "gov-author",
+    "targetGuid": "{2A7085A8-9673-5D43-BAE6-8ACC41739B72}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{37BDB3B9-5CB0-5869-9509-DDBFC9947C9B}",
+    "id": "trace-Reviewer-gov-reviewer",
+    "name": "responsibility",
+    "source": "Reviewer",
+    "sourceGuid": "{3117413C-CC16-505B-BFF5-48F33D13F159}",
+    "target": "gov-reviewer",
+    "targetGuid": "{A71863EA-A019-5F74-BB19-28FC72C83460}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{8DACDB16-AF67-5D8C-9B45-6F758C046B9E}",
+    "id": "trace-ReleaseLane-gov-owner",
+    "name": "human oversight",
+    "source": "ReleaseLane",
+    "sourceGuid": "{22DA270C-1213-5817-A953-169D2E610F15}",
+    "target": "gov-owner",
+    "targetGuid": "{423EF5D2-E04A-50B4-8067-EA42B47B1570}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{DC05C8B0-3B4C-57EF-B300-B3E66BD3D245}",
+    "id": "trace-gov-same-correct",
+    "name": "constrains",
+    "source": "gov-same",
+    "sourceGuid": "{F2CA6E79-A72F-5E2A-B6B3-91577A8CA2ED}",
+    "target": "correct",
+    "targetGuid": "{29437F86-A200-57D0-AAF8-8129E352A756}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{831DF64A-7A6F-5B8E-BEFD-1079E7A968EF}",
+    "id": "trace-gov-fresh-ReviewAction",
+    "name": "constrains",
+    "source": "gov-fresh",
+    "sourceGuid": "{8172DFF2-3703-5660-889B-F55018E5DEA4}",
+    "target": "ReviewAction",
+    "targetGuid": "{1881E962-47E3-5ACB-8408-B5415525ACEE}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{19800F01-3B7C-5287-9E7B-C4DAC2EA68AA}",
+    "id": "trace-gov-limit-ReviewAction",
+    "name": "constrains",
+    "source": "gov-limit",
+    "sourceGuid": "{69652774-31B1-58D3-9A68-88D3E0122ECA}",
+    "target": "ReviewAction",
+    "targetGuid": "{1881E962-47E3-5ACB-8408-B5415525ACEE}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{2283A593-6F85-5C5D-82F1-CBCF4B3ECAB0}",
+    "id": "trace-gov-human-ReleaseAuthority",
+    "name": "constrains",
+    "source": "gov-human",
+    "sourceGuid": "{2146177C-87D5-55A1-BB35-6EAFD1879870}",
+    "target": "ReleaseAuthority",
+    "targetGuid": "{659A859C-5C06-540D-B45F-30045EC5E5E1}",
+    "type": "Trace"
+  },
+  {
+    "eaGuid": "{7C39E9DC-79C0-57B0-ACC8-85676D7F4BF8}",
+    "id": "trace-gov-safe-ReleaseAuthority",
+    "name": "constrains",
+    "source": "gov-safe",
+    "sourceGuid": "{C0A9D869-488F-571B-9523-67885F4851B1}",
+    "target": "ReleaseAuthority",
+    "targetGuid": "{659A859C-5C06-540D-B45F-30045EC5E5E1}",
+    "type": "Trace"
+  }
+]
