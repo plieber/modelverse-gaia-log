@@ -77,6 +77,13 @@
       "title": "Mission 001: The emergency shower",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, I put drinking water at the top of our list and move showers to the activities that can wait.\n\nAQUA looks at me. \"Even the emergency shower?\"\n\nVOLT glances at our reserve model. \"An exception still consumes water and may need power.\"\n\nAQUA has a point: a category called 'showers' hides two very different purposes. We propose refining our essential-demand requirement to distinguish a qualifying emergency request from an ordinary shower. NOVA asks how we would prevent misuse and account for water that actually reaches the person.\n\nWe agree to explore a separate admission rule and its resource consequences. The model still needs that refinement; we have not changed our first blackout comparison or decided how to allocate scarce water between competing essential needs.",
       "question": "Would you reserve water for a qualifying emergency shower, even when drinking-water reserves are under pressure, and how would you define the exception?"
+    },
+    {
+      "id": "origin-012",
+      "date": "2026-12-31",
+      "title": "Mission 001: Fair play",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, NOVA brings two candidate power architectures to the table. 'This one could keep the water system running longer.'\n\nVOLT studies the assumptions. 'Wait. Both have the same battery capacity, but you start one at a hundred percent and the other at eighty.'\n\nNOVA laughs. 'Then I'm comparing more than the architectures.'\n\nWe return to our proposed blackout comparison: equal usable starting energy, equal overall discharge limits and the same essential water demand. The independent supply may distribute the energy differently, but it does not get extra energy. We have not run the experiment yet. Changing the starting conditions would be a separate question, not proof that one design is better.",
+      "question": "Would you compare architectures with identical starting conditions first, or test which design is more tolerant of an imperfect start?"
     }
   ]
 }
