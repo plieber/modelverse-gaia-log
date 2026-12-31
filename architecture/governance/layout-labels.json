@@ -1,0 +1,247 @@
+{
+  "gov-controls": {},
+  "gov-support": {},
+  "mission-001-control-power": {},
+  "mission-001-delivery-chain": {},
+  "model-publication": {},
+  "process": {
+    "begin": [
+      221,
+      271,
+      62,
+      18
+    ],
+    "choice": [
+      2030,
+      619,
+      69,
+      18
+    ],
+    "confirm": [
+      3032,
+      991,
+      55,
+      18
+    ],
+    "disposition": [
+      2345,
+      991,
+      62,
+      18
+    ],
+    "done": [
+      3572,
+      979,
+      55,
+      18
+    ],
+    "flow10": [
+      2112,
+      438,
+      120,
+      18
+    ],
+    "flow12": [
+      2322,
+      552,
+      73,
+      18
+    ],
+    "flow13": [
+      2070,
+      753,
+      73,
+      18
+    ],
+    "flow15": [
+      2474,
+      924,
+      79,
+      18
+    ],
+    "flow16": [
+      2514,
+      516,
+      153,
+      18
+    ],
+    "flow18": [
+      2382,
+      1035,
+      73,
+      18
+    ],
+    "flow21": [
+      3164,
+      924,
+      33,
+      18
+    ],
+    "flow22": [
+      1914,
+      108,
+      73,
+      18
+    ],
+    "flow5": [
+      1422,
+      405,
+      53,
+      18
+    ],
+    "flow7": [
+      1150,
+      642,
+      53,
+      18
+    ],
+    "flow8": [
+      1536,
+      552,
+      73,
+      18
+    ],
+    "next": [
+      1368,
+      619,
+      96,
+      18
+    ],
+    "stopped": [
+      2352,
+      1159,
+      48,
+      18
+    ]
+  },
+  "publication": {},
+  "rules": {},
+  "trace": {
+    "trace-Author-gov-author": [
+      373,
+      2712,
+      106,
+      18
+    ],
+    "trace-ReleaseLane-gov-owner": [
+      370,
+      2136,
+      113,
+      18
+    ],
+    "trace-Reviewer-gov-reviewer": [
+      373,
+      1572,
+      106,
+      18
+    ],
+    "trace-assess-gov-review": [
+      390,
+      1320,
+      59,
+      18
+    ],
+    "trace-authority-ReleaseAuthority": [
+      390,
+      2556,
+      59,
+      18
+    ],
+    "trace-authority-gov-decide": [
+      396,
+      2598,
+      59,
+      18
+    ],
+    "trace-automatic-gov-release": [
+      355,
+      1032,
+      187,
+      18
+    ],
+    "trace-correct-gov-revise": [
+      732,
+      852,
+      59,
+      18
+    ],
+    "trace-direct-gov-revise": [
+      732,
+      744,
+      59,
+      18
+    ],
+    "trace-gov-fresh-ReviewAction": [
+      380,
+      1740,
+      79,
+      18
+    ],
+    "trace-gov-human-ReleaseAuthority": [
+      380,
+      2304,
+      79,
+      18
+    ],
+    "trace-gov-limit-ReviewAction": [
+      386,
+      1860,
+      79,
+      18
+    ],
+    "trace-gov-safe-ReleaseAuthority": [
+      386,
+      2424,
+      79,
+      18
+    ],
+    "trace-gov-same-correct": [
+      386,
+      864,
+      79,
+      18
+    ],
+    "trace-human-gov-resolve": [
+      396,
+      156,
+      59,
+      18
+    ],
+    "trace-manual-gov-release": [
+      390,
+      1140,
+      59,
+      18
+    ],
+    "trace-prepare-gov-create": [
+      396,
+      588,
+      59,
+      18
+    ],
+    "trace-proposalCycle-gov-cycle": [
+      396,
+      444,
+      59,
+      18
+    ],
+    "trace-request-gov-review": [
+      384,
+      1428,
+      73,
+      18
+    ],
+    "trace-route-ReviewAction": [
+      390,
+      1992,
+      59,
+      18
+    ],
+    "trace-verify-gov-publish": [
+      396,
+      300,
+      59,
+      18
+    ]
+  }
+}

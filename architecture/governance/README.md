@@ -4,7 +4,11 @@
 
 AI-generated design study, 31 December 2026. Human merge only. No operational configuration is included.
 
-## What changed
+## Layout-only refinement after PR #29
+
+See [layout profile](layout-profile.md), [measured comparison](layout-metrics.json), [layout-only geometry delta](layout-changes.json) and [approval task](../../gaia-tasks/architecture-governance-layout.md). The earlier semantic comparison against the 25 December base below (including changes.json and all-before.svg) is historical evidence of PR #29; it is not regenerated or reinterpreted as a new semantic change. The new snapshot contains the currently proposed diagram geometry. No canonical model, mission, rule, relationship, GUID or cross-language trace was changed.
+
+## What changed (PR #29 historical semantic comparison)
 
 Base [eec6fa1](https://github.com/plieber/modelverse-gaia-log/tree/eec6fa14219705f270e869216ea56e7d1f345468) uses the accepted 25 December architecture. Its model blob is identical to the [frozen Mission 001 reference](../../missions/mission-001-execution-baseline.json). That reference remains fixed. No change to a mission, journal feed, live workflow or publication target is part of this proposal.
 

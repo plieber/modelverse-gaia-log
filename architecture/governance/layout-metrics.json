@@ -1,0 +1,386 @@
+{
+  "all": {
+    "after": {
+      "bends": 207,
+      "crossings": 25,
+      "node_hits": 0,
+      "non_orthogonal_segments": 280,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 207,
+      "crossings": 25,
+      "node_hits": 0,
+      "non_orthogonal_segments": 280,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 186,
+      "crossings": 40,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "conformance": {
+    "after": {
+      "bends": 0,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 0,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 0,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "gov-controls": {
+    "after": {
+      "bends": 2,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0
+    },
+    "before": {
+      "bends": 4,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 6,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 2,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0
+    },
+    "decision": "accepted"
+  },
+  "gov-lifecycle": {
+    "after": {
+      "bends": 18,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 25,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 18,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 25,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 18,
+      "crossings": 2,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "gov-records": {
+    "after": {
+      "bends": 25,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 40,
+      "shared_px": 0
+    },
+    "before": {
+      "bends": 25,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 40,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 21,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "gov-support": {
+    "after": {
+      "bends": 2,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 2,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 3,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 2,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "mission-001-control-power": {
+    "after": {
+      "bends": 14,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 14,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 21,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 14,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "mission-001-delivery-chain": {
+    "after": {
+      "bends": 20,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 24,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 29,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 20,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "mission-001-energy": {
+    "after": {
+      "bends": 14,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 19,
+      "shared_px": 0
+    },
+    "before": {
+      "bends": 14,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 19,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 12,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "mission-001-reserve-policy": {
+    "after": {
+      "bends": 19,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 28,
+      "shared_px": 0
+    },
+    "before": {
+      "bends": 19,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 28,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 16,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "mission-001-water": {
+    "after": {
+      "bends": 16,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 22,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 16,
+      "crossings": 1,
+      "node_hits": 0,
+      "non_orthogonal_segments": 22,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 12,
+      "crossings": 2,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "retained - candidate does not improve without regression"
+  },
+  "model-publication": {
+    "after": {
+      "bends": 4,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 4,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 6,
+      "shared_px": 0.0
+    },
+    "candidate": {
+      "bends": 4,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "process": {
+    "after": {
+      "bends": 15,
+      "crossings": 4,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 16,
+      "crossings": 5,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 286.0
+    },
+    "candidate": {
+      "bends": 15,
+      "crossings": 4,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "publication": {
+    "after": {
+      "bends": 8,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 8,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 12,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 8,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "rules": {
+    "after": {
+      "bends": 22,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 19,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 29,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 22,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  },
+  "trace": {
+    "after": {
+      "bends": 20,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "before": {
+      "bends": 20,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 30,
+      "shared_px": 0
+    },
+    "candidate": {
+      "bends": 20,
+      "crossings": 0,
+      "node_hits": 0,
+      "non_orthogonal_segments": 0,
+      "shared_px": 0.0
+    },
+    "decision": "accepted"
+  }
+}
