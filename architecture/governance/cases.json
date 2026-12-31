@@ -1,0 +1,379 @@
+{
+  "cases": [
+    {
+      "expected": [
+        "candidate",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "human"
+      ],
+      "scenario": "No correction"
+    },
+    {
+      "expected": [
+        "candidate",
+        "delegated"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 1,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "delegated"
+      ],
+      "scenario": "One correction accepted"
+    },
+    {
+      "expected": [
+        "candidate",
+        "delegated"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": true,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "delegated"
+      ],
+      "scenario": "Two corrections accepted"
+    },
+    {
+      "expected": [
+        "human",
+        "escalate"
+      ],
+      "inputs": {
+        "CanCorrect": true,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": true,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "change"
+      },
+      "observed": [
+        "human",
+        "escalate"
+      ],
+      "scenario": "Unresolved after two"
+    },
+    {
+      "expected": [
+        "dispute",
+        "recordPreference"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": true,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "preference"
+      },
+      "observed": [
+        "dispute",
+        "recordPreference"
+      ],
+      "scenario": "Pure preference in active window"
+    },
+    {
+      "expected": [
+        "dispute",
+        "blocked"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": false,
+        "ProvenPair": true,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "preference"
+      },
+      "observed": [
+        "dispute",
+        "blocked"
+      ],
+      "scenario": "Technical veto in active window"
+    },
+    {
+      "expected": [
+        "candidate",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": true,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "human"
+      ],
+      "scenario": "Reserved merge"
+    },
+    {
+      "expected": [
+        "candidate",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "human"
+      ],
+      "scenario": "Delegation expired"
+    },
+    {
+      "expected": [
+        "review",
+        "pending"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": false,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 1,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "review",
+        "pending"
+      ],
+      "scenario": "Head changed after approval"
+    },
+    {
+      "expected": [
+        "candidate",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 1,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "human"
+      ],
+      "scenario": "Activation missing"
+    },
+    {
+      "expected": [
+        "revise",
+        "pending"
+      ],
+      "inputs": {
+        "CanCorrect": true,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": false,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "change"
+      },
+      "observed": [
+        "revise",
+        "pending"
+      ],
+      "scenario": "First revision"
+    },
+    {
+      "expected": [
+        "revise",
+        "pending"
+      ],
+      "inputs": {
+        "CanCorrect": true,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 1,
+        "Supported": true,
+        "Verdict": "preference"
+      },
+      "observed": [
+        "revise",
+        "pending"
+      ],
+      "scenario": "Second revision"
+    },
+    {
+      "expected": [
+        "human",
+        "escalate"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": false,
+        "Delegated": false,
+        "Mandatory": false,
+        "ProvenPair": false,
+        "Reserved": true,
+        "Rounds": 0,
+        "Supported": false,
+        "Verdict": "hold"
+      },
+      "observed": [
+        "human",
+        "escalate"
+      ],
+      "scenario": "Unsupported model review today"
+    },
+    {
+      "expected": [
+        "dispute",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": true,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "preference"
+      },
+      "observed": [
+        "dispute",
+        "human"
+      ],
+      "scenario": "Unverified revisions"
+    },
+    {
+      "expected": [
+        "dispute",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": true,
+        "Reserved": false,
+        "Rounds": 2,
+        "Supported": true,
+        "Verdict": "preference"
+      },
+      "observed": [
+        "dispute",
+        "human"
+      ],
+      "scenario": "Preference outside delegation"
+    },
+    {
+      "expected": [
+        "human",
+        "escalate"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": false,
+        "ProvenPair": false,
+        "Reserved": false,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "hold"
+      },
+      "observed": [
+        "human",
+        "escalate"
+      ],
+      "scenario": "Hold is not correction authority"
+    },
+    {
+      "expected": [
+        "candidate",
+        "human"
+      ],
+      "inputs": {
+        "CanCorrect": false,
+        "Current": true,
+        "Delegated": false,
+        "Mandatory": true,
+        "ProvenPair": false,
+        "Reserved": true,
+        "Rounds": 0,
+        "Supported": true,
+        "Verdict": "pass"
+      },
+      "observed": [
+        "candidate",
+        "human"
+      ],
+      "scenario": "Model with proposed review profile"
+    }
+  ],
+  "testedCombinations": 1536
+}

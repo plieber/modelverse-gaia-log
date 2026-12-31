@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1551 467" width="1551" height="467">
+  <rect width="100%" height="100%" fill="#f7fafb"/>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#466475"/>
+    </marker>
+  </defs>
+  <text x="36" y="32" fill="#117468" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start">MODELVERSE    /    ARCHITECTURE LOG</text>
+  <text x="36" y="62" fill="#123148" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">One proposal, multiple reviews</text>
+  <g transform="translate(0 80)">
+    <polyline points="226,274 245,270 265,267 294,261" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,294 262,295 294,296 730,296 756,295 798,294" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,244 497,244 517,244 546,244" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="966,155 994,143 1027,129 1066,113" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="982,186 1001,186 1021,186 1050,186" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="982,82 1001,82 1021,82 1050,82" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="966,113 994,125 1027,139 1066,155" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="1234,82 1253,82 1273,82 1302,82" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="730,223 749,218 769,214 798,207" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="725,275 745,280 767,284 798,289" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="462,170 490,182 523,196 562,212" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="803,260 783,255 761,251 730,246" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <rect x="42" y="260" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="134" y="295.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Proposal author</text>
+    <rect x="294" y="212" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="247.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Prepare proposal</text>
+    <rect x="798" y="156" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="890" y="183.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Determine release</text>
+    <text x="890" y="198.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">authority</text>
+    <rect x="798" y="50" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="890" y="85.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Human decision authority</text>
+    <rect x="1302" y="50" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1394" y="85.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verify publication</text>
+    <rect x="1050" y="50" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="85.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Merge approved revision</text>
+    <rect x="1050" y="156" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="1142" y="191.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Resolve exceptions</text>
+    <rect x="546" y="212" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="247.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review current revision</text>
+    <rect x="294" y="108" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="143.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Independent reviewer</text>
+    <rect x="798" y="260" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="890" y="295.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Correct proposal</text>
+  </g>
+</svg>

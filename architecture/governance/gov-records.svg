@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 795 887" width="795" height="887">
+  <rect width="100%" height="100%" fill="#f7fafb"/>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#466475"/>
+    </marker>
+  </defs>
+  <text x="36" y="32" fill="#117468" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start">MODELVERSE    /    ARCHITECTURE LOG</text>
+  <text x="36" y="62" fill="#123148" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" text-anchor="start">Evidence for a release</text>
+  <g transform="translate(0 80)">
+    <polyline points="478,91 497,93 517,96 546,99" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="154,365 196,295 294,134 306,127 330,113" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="210,365 238,353 271,339 310,323" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="210,428 238,440 271,454 310,470" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="226,396 245,396 265,396 294,396" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="167,428 213,474 294,554 306,561 330,575" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="167,365 213,319 294,238 306,232 330,218" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="154,428 196,498 294,660 306,666 330,680" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,311 497,315 517,319 546,325" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,273 497,269 517,264 546,258" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,378 497,374 517,369 546,363" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,158 497,152 517,146 546,137" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <polyline points="478,206 497,210 517,214 546,220" fill="none" stroke="#466475" stroke-width="1.8" marker-end="url(#tip)"/>
+    <rect x="294" y="50" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="85.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Prepare proposal</text>
+    <rect x="42" y="366" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="134" y="393.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review and release a</text>
+    <text x="134" y="408.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">proposal</text>
+    <rect x="294" y="260" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="287.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Determine release</text>
+    <text x="386" y="302.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">authority</text>
+    <rect x="546" y="314" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="349.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Release decision</text>
+    <rect x="546" y="78" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="113.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Change proposal</text>
+    <rect x="294" y="470" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="505.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verify publication</text>
+    <rect x="294" y="366" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="401.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Merge approved revision</text>
+    <rect x="546" y="208" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="638" y="235.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Independent review</text>
+    <text x="638" y="250.5" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">record</text>
+    <rect x="294" y="576" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="611.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Resolve exceptions</text>
+    <rect x="294" y="156" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="191.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Review current revision</text>
+    <rect x="294" y="680" width="184" height="62" rx="3" fill="#fff2c4" stroke="#5e808a"/>
+    <text x="386" y="715.0" fill="#102f41" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Correct proposal</text>
+  </g>
+</svg>

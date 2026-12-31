@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="releaseFlow" targetNamespace="https://modelverse.space/review">
+  <process id="proposalCycle" name="Review and release one proposal" isExecutable="false">
+    <documentation>Each token represents one proposal. A change to either revision invalidates the verdict. The independent model profile is a target. Unsupported cases go to a human. No model change is eligible for delegated merge.</documentation>
+    <laneSet id="responsibilities">
+      <lane id="Author" name="Proposal author">
+        <flowNodeRef>begin</flowNodeRef>
+        <flowNodeRef>prepare</flowNodeRef>
+        <flowNodeRef>request</flowNodeRef>
+        <flowNodeRef>correct</flowNodeRef>
+        <flowNodeRef>direct</flowNodeRef>
+      </lane>
+      <lane id="Reviewer" name="Independent review">
+        <flowNodeRef>assess</flowNodeRef>
+        <flowNodeRef>route</flowNodeRef>
+        <flowNodeRef>next</flowNodeRef>
+        <flowNodeRef>authority</flowNodeRef>
+        <flowNodeRef>choice</flowNodeRef>
+        <flowNodeRef>preference</flowNodeRef>
+        <flowNodeRef>automatic</flowNodeRef>
+      </lane>
+      <lane id="ReleaseLane" name="Human decision and release verification">
+        <flowNodeRef>human</flowNodeRef>
+        <flowNodeRef>disposition</flowNodeRef>
+        <flowNodeRef>manual</flowNodeRef>
+        <flowNodeRef>stopped</flowNodeRef>
+        <flowNodeRef>confirm</flowNodeRef>
+        <flowNodeRef>verify</flowNodeRef>
+        <flowNodeRef>done</flowNodeRef>
+      </lane>
+    </laneSet>
+    <startEvent id="begin" name="Proposal">
+      <outgoing>flow0</outgoing>
+    </startEvent>
+    <task id="prepare" name="Prepare one proposal">
+      <incoming>flow0</incoming>
+      <outgoing>flow1</outgoing>
+    </task>
+    <task id="request" name="Request review of current revision">
+      <incoming>flow1</incoming>
+      <incoming>flow6</incoming>
+      <incoming>flow7</incoming>
+      <incoming>flow17</incoming>
+      <incoming>flow22</incoming>
+      <outgoing>flow2</outgoing>
+    </task>
+    <task id="assess" name="Check scope and collect independent verdict if supported">
+      <documentation>Unsupported scope returns Supported=false. A review request alone cannot produce a verdict.</documentation>
+      <incoming>flow2</incoming>
+      <outgoing>flow3</outgoing>
+    </task>
+    <businessRuleTask id="route" name="Determine review action">
+      <documentation>Decision reference: release.dmn#ReviewAction</documentation>
+      <incoming>flow3</incoming>
+      <outgoing>flow4</outgoing>
+    </businessRuleTask>
+    <exclusiveGateway id="next" name="Review action" default="flow8">
+      <incoming>flow4</incoming>
+      <outgoing>flow5</outgoing>
+      <outgoing>flow7</outgoing>
+      <outgoing>flow8</outgoing>
+    </exclusiveGateway>
+    <task id="correct" name="Correct same proposal and count round">
+      <incoming>flow5</incoming>
+      <outgoing>flow6</outgoing>
+    </task>
+    <businessRuleTask id="authority" name="Determine release authority">
+      <documentation>Decision reference: release.dmn#ReleaseAuthority</documentation>
+      <incoming>flow8</incoming>
+      <outgoing>flow9</outgoing>
+    </businessRuleTask>
+    <exclusiveGateway id="choice" name="Authority" default="flow13">
+      <incoming>flow9</incoming>
+      <outgoing>flow10</outgoing>
+      <outgoing>flow12</outgoing>
+      <outgoing>flow13</outgoing>
+    </exclusiveGateway>
+    <task id="preference" name="Record preference exception">
+      <incoming>flow10</incoming>
+      <outgoing>flow11</outgoing>
+    </task>
+    <serviceTask id="automatic" name="Recheck delegation and attempt eligible merge">
+      <incoming>flow11</incoming>
+      <incoming>flow12</incoming>
+      <outgoing>flow20</outgoing>
+    </serviceTask>
+    <userTask id="human" name="Resolve findings or decide reserved change">
+      <documentation>Authorize only with fresh evidence and all mandatory checks satisfied. A human request for changes preserves the round count. Hold if unresolved.</documentation>
+      <incoming>flow13</incoming>
+      <outgoing>flow14</outgoing>
+    </userTask>
+    <exclusiveGateway id="disposition" name="Decision" default="flow18">
+      <incoming>flow14</incoming>
+      <outgoing>flow15</outgoing>
+      <outgoing>flow16</outgoing>
+      <outgoing>flow18</outgoing>
+    </exclusiveGateway>
+    <userTask id="manual" name="Recheck evidence and merge exact version">
+      <incoming>flow15</incoming>
+      <outgoing>flow19</outgoing>
+    </userTask>
+    <endEvent id="stopped" name="Held">
+      <incoming>flow18</incoming>
+    </endEvent>
+    <exclusiveGateway id="confirm" name="Merged?" default="flow22">
+      <incoming>flow19</incoming>
+      <incoming>flow20</incoming>
+      <outgoing>flow21</outgoing>
+      <outgoing>flow22</outgoing>
+    </exclusiveGateway>
+    <task id="verify" name="Check publication separately">
+      <incoming>flow21</incoming>
+      <outgoing>flow23</outgoing>
+    </task>
+    <endEvent id="done" name="Checked">
+      <incoming>flow23</incoming>
+    </endEvent>
+    <task id="direct" name="Apply human instructions to same proposal">
+      <incoming>flow16</incoming>
+      <outgoing>flow17</outgoing>
+    </task>
+    <sequenceFlow id="flow0" sourceRef="begin" targetRef="prepare"/>
+    <sequenceFlow id="flow1" sourceRef="prepare" targetRef="request"/>
+    <sequenceFlow id="flow2" sourceRef="request" targetRef="assess"/>
+    <sequenceFlow id="flow3" sourceRef="assess" targetRef="route"/>
+    <sequenceFlow id="flow4" sourceRef="route" targetRef="next"/>
+    <sequenceFlow id="flow5" sourceRef="next" targetRef="correct" name="revise">
+      <conditionExpression xsi:type="tFormalExpression">ReviewAction = "revise"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow6" sourceRef="correct" targetRef="request"/>
+    <sequenceFlow id="flow7" sourceRef="next" targetRef="request" name="review">
+      <conditionExpression xsi:type="tFormalExpression">ReviewAction = "review"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow8" sourceRef="next" targetRef="authority" name="otherwise"/>
+    <sequenceFlow id="flow9" sourceRef="authority" targetRef="choice"/>
+    <sequenceFlow id="flow10" sourceRef="choice" targetRef="preference" name="recordPreference">
+      <conditionExpression xsi:type="tFormalExpression">ReleaseAuthority = "recordPreference"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow11" sourceRef="preference" targetRef="automatic"/>
+    <sequenceFlow id="flow12" sourceRef="choice" targetRef="automatic" name="delegated">
+      <conditionExpression xsi:type="tFormalExpression">ReleaseAuthority = "delegated"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow13" sourceRef="choice" targetRef="human" name="otherwise"/>
+    <sequenceFlow id="flow14" sourceRef="human" targetRef="disposition"/>
+    <sequenceFlow id="flow15" sourceRef="disposition" targetRef="manual" name="authorized">
+      <conditionExpression xsi:type="tFormalExpression">HumanDecision = "authorized"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow16" sourceRef="disposition" targetRef="direct" name="revise by instruction">
+      <conditionExpression xsi:type="tFormalExpression">HumanDecision = "revise by instruction"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow17" sourceRef="direct" targetRef="request"/>
+    <sequenceFlow id="flow18" sourceRef="disposition" targetRef="stopped" name="otherwise"/>
+    <sequenceFlow id="flow19" sourceRef="manual" targetRef="confirm"/>
+    <sequenceFlow id="flow20" sourceRef="automatic" targetRef="confirm"/>
+    <sequenceFlow id="flow21" sourceRef="confirm" targetRef="verify" name="yes">
+      <conditionExpression xsi:type="tFormalExpression">MergeOutcome = "yes"</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow22" sourceRef="confirm" targetRef="request" name="otherwise"/>
+    <sequenceFlow id="flow23" sourceRef="verify" targetRef="done"/>
+  </process>
+  <bpmndi:BPMNDiagram id="process-di">
+    <bpmndi:BPMNPlane id="process-plane" bpmnElement="proposalCycle">
+      <bpmndi:BPMNShape id="shapeAuthor" bpmnElement="Author" isHorizontal="true">
+        <dc:Bounds x="30" y="30" width="2700" height="175"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeReviewer" bpmnElement="Reviewer" isHorizontal="true">
+        <dc:Bounds x="30" y="205" width="2700" height="310"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeReleaseLane" bpmnElement="ReleaseLane" isHorizontal="true">
+        <dc:Bounds x="30" y="515" width="2700" height="330"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapebegin" bpmnElement="begin">
+        <dc:Bounds x="115" y="105" width="40" height="40"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeprepare" bpmnElement="prepare">
+        <dc:Bounds x="205" y="83" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shaperequest" bpmnElement="request">
+        <dc:Bounds x="450" y="83" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeassess" bpmnElement="assess">
+        <dc:Bounds x="450" y="328" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shaperoute" bpmnElement="route">
+        <dc:Bounds x="700" y="328" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapenext" bpmnElement="next">
+        <dc:Bounds x="970" y="342" width="56" height="56"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapecorrect" bpmnElement="correct">
+        <dc:Bounds x="908" y="83" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeauthority" bpmnElement="authority">
+        <dc:Bounds x="1170" y="328" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapechoice" bpmnElement="choice">
+        <dc:Bounds x="1452" y="342" width="56" height="56"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapepreference" bpmnElement="preference">
+        <dc:Bounds x="1610" y="243" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeautomatic" bpmnElement="automatic">
+        <dc:Bounds x="1860" y="328" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapehuman" bpmnElement="human">
+        <dc:Bounds x="1390" y="608" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapedisposition" bpmnElement="disposition">
+        <dc:Bounds x="1682" y="622" width="56" height="56"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapemanual" bpmnElement="manual">
+        <dc:Bounds x="1860" y="608" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapestopped" bpmnElement="stopped">
+        <dc:Bounds x="1690" y="760" width="40" height="40"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeconfirm" bpmnElement="confirm">
+        <dc:Bounds x="2182" y="622" width="56" height="56"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapeverify" bpmnElement="verify">
+        <dc:Bounds x="2340" y="608" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapedone" bpmnElement="done">
+        <dc:Bounds x="2590" y="630" width="40" height="40"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shapedirect" bpmnElement="direct">
+        <dc:Bounds x="1620" y="83" width="180" height="84"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="edgeflow0" bpmnElement="flow0">
+        <di:waypoint x="155" y="125"/>
+        <di:waypoint x="205" y="125"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow1" bpmnElement="flow1">
+        <di:waypoint x="385" y="125"/>
+        <di:waypoint x="450" y="125"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow2" bpmnElement="flow2">
+        <di:waypoint x="540" y="167"/>
+        <di:waypoint x="540" y="328"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow3" bpmnElement="flow3">
+        <di:waypoint x="630" y="370"/>
+        <di:waypoint x="700" y="370"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow4" bpmnElement="flow4">
+        <di:waypoint x="880" y="370"/>
+        <di:waypoint x="970" y="370"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow5" bpmnElement="flow5">
+        <di:waypoint x="998" y="342"/>
+        <di:waypoint x="998" y="167"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow6" bpmnElement="flow6">
+        <di:waypoint x="908" y="125"/>
+        <di:waypoint x="630" y="125"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow7" bpmnElement="flow7">
+        <di:waypoint x="998" y="398"/>
+        <di:waypoint x="998" y="490"/>
+        <di:waypoint x="420" y="490"/>
+        <di:waypoint x="420" y="182"/>
+        <di:waypoint x="510" y="182"/>
+        <di:waypoint x="540" y="182"/>
+        <di:waypoint x="540" y="167"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow8" bpmnElement="flow8">
+        <di:waypoint x="1026" y="370"/>
+        <di:waypoint x="1170" y="370"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow9" bpmnElement="flow9">
+        <di:waypoint x="1350" y="370"/>
+        <di:waypoint x="1452" y="370"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow10" bpmnElement="flow10">
+        <di:waypoint x="1480" y="342"/>
+        <di:waypoint x="1480" y="285"/>
+        <di:waypoint x="1610" y="285"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow11" bpmnElement="flow11">
+        <di:waypoint x="1790" y="285"/>
+        <di:waypoint x="1950" y="285"/>
+        <di:waypoint x="1950" y="328"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow12" bpmnElement="flow12">
+        <di:waypoint x="1508" y="370"/>
+        <di:waypoint x="1860" y="370"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow13" bpmnElement="flow13">
+        <di:waypoint x="1480" y="398"/>
+        <di:waypoint x="1480" y="608"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow14" bpmnElement="flow14">
+        <di:waypoint x="1570" y="650"/>
+        <di:waypoint x="1682" y="650"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow15" bpmnElement="flow15">
+        <di:waypoint x="1738" y="650"/>
+        <di:waypoint x="1860" y="650"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow16" bpmnElement="flow16">
+        <di:waypoint x="1710" y="622"/>
+        <di:waypoint x="1710" y="530"/>
+        <di:waypoint x="2100" y="530"/>
+        <di:waypoint x="2100" y="125"/>
+        <di:waypoint x="1800" y="125"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow17" bpmnElement="flow17">
+        <di:waypoint x="1710" y="83"/>
+        <di:waypoint x="1710" y="45"/>
+        <di:waypoint x="540" y="45"/>
+        <di:waypoint x="540" y="83"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow18" bpmnElement="flow18">
+        <di:waypoint x="1710" y="678"/>
+        <di:waypoint x="1710" y="760"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow19" bpmnElement="flow19">
+        <di:waypoint x="2040" y="650"/>
+        <di:waypoint x="2182" y="650"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow20" bpmnElement="flow20">
+        <di:waypoint x="2040" y="370"/>
+        <di:waypoint x="2210" y="370"/>
+        <di:waypoint x="2210" y="622"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow21" bpmnElement="flow21">
+        <di:waypoint x="2238" y="650"/>
+        <di:waypoint x="2340" y="650"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow22" bpmnElement="flow22">
+        <di:waypoint x="2210" y="622"/>
+        <di:waypoint x="2210" y="15"/>
+        <di:waypoint x="650" y="15"/>
+        <di:waypoint x="650" y="64"/>
+        <di:waypoint x="540" y="64"/>
+        <di:waypoint x="540" y="83"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edgeflow23" bpmnElement="flow23">
+        <di:waypoint x="2520" y="650"/>
+        <di:waypoint x="2590" y="650"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>

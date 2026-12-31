@@ -1,0 +1,4340 @@
+{
+  "diagrams": {
+    "all": {
+      "appearance": {
+        "check": "model",
+        "edit": "model",
+        "exchange": "model",
+        "gaia": "model",
+        "generate-diagrams": "model",
+        "github-model": "model",
+        "interpret": "model",
+        "lab": "model",
+        "local": "model",
+        "m001-assess-reserve": "model",
+        "m001-battery-bank": "model",
+        "m001-control-power-branch": "model",
+        "m001-control-power-priority": "model",
+        "m001-essential-demand": "model",
+        "m001-power-grid": "model",
+        "m001-raw-water": "model",
+        "m001-release-actuator": "model",
+        "m001-reserve-controller": "model",
+        "m001-reserve-floor": "model",
+        "m001-reserve-policy": "model",
+        "m001-reserve-sensor": "model",
+        "m001-solar-array": "model",
+        "m001-store-water": "model",
+        "m001-treat-water": "model",
+        "m001-treated-water": "model",
+        "m001-utility-hub": "model",
+        "m001-water-requirement": "model",
+        "m001-water-service": "model",
+        "m001-water-tank": "model",
+        "m001-water-treatment": "model",
+        "maintain-model": "model",
+        "model": "model",
+        "pull": "model",
+        "remote": "model",
+        "render": "model",
+        "sync": "model",
+        "sync-model": "model",
+        "web": "model"
+      },
+      "description": "",
+      "edges": [
+        "a1",
+        "a10",
+        "a11",
+        "a12",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a18",
+        "a19",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "m001-assess-stock",
+        "m001-branch-release-power",
+        "m001-branch-sensor-power",
+        "m001-charge",
+        "m001-control-assignment",
+        "m001-control-branch-device",
+        "m001-control-release-command",
+        "m001-discharge",
+        "m001-essential-service",
+        "m001-floor-influence",
+        "m001-generation",
+        "m001-grid-control-branch",
+        "m001-hub-battery",
+        "m001-hub-solar",
+        "m001-hub-tank",
+        "m001-hub-treatment",
+        "m001-power-treatment",
+        "m001-prioritize-release",
+        "m001-priority-branch",
+        "m001-priority-essential",
+        "m001-read-raw",
+        "m001-read-reserve-policy",
+        "m001-release-support",
+        "m001-request-replenishment",
+        "m001-requirement-refinement",
+        "m001-reserve-access",
+        "m001-sensor-control-data",
+        "m001-sensor-tank",
+        "m001-service-realization",
+        "m001-storage-assignment",
+        "m001-supply-requirement",
+        "m001-tank-release-water",
+        "m001-treatment-assignment",
+        "m001-treatment-service",
+        "m001-water-transfer",
+        "m001-write-treated"
+      ],
+      "guid": "{38793FF4-65B5-4f93-B0E9-BA4ACA97F3AA}",
+      "lanes": {},
+      "nodes": {
+        "check": [
+          294,
+          580,
+          184,
+          62
+        ],
+        "edit": [
+          294,
+          1105,
+          184,
+          62
+        ],
+        "exchange": [
+          546,
+          790,
+          184,
+          62
+        ],
+        "gaia": [
+          42,
+          895,
+          184,
+          62
+        ],
+        "generate-diagrams": [
+          294,
+          685,
+          184,
+          62
+        ],
+        "github-model": [
+          546,
+          948,
+          184,
+          62
+        ],
+        "interpret": [
+          294,
+          790,
+          184,
+          62
+        ],
+        "lab": [
+          42,
+          633,
+          184,
+          62
+        ],
+        "local": [
+          546,
+          1262,
+          184,
+          62
+        ],
+        "m001-assess-reserve": [
+          1554,
+          201,
+          184,
+          62
+        ],
+        "m001-battery-bank": [
+          294,
+          192,
+          184,
+          62
+        ],
+        "m001-control-power-branch": [
+          798,
+          197,
+          184,
+          62
+        ],
+        "m001-control-power-priority": [
+          546,
+          57,
+          184,
+          62
+        ],
+        "m001-essential-demand": [
+          2562,
+          268,
+          184,
+          62
+        ],
+        "m001-power-grid": [
+          546,
+          197,
+          184,
+          62
+        ],
+        "m001-raw-water": [
+          2058,
+          421,
+          184,
+          62
+        ],
+        "m001-release-actuator": [
+          1554,
+          306,
+          184,
+          62
+        ],
+        "m001-reserve-controller": [
+          1302,
+          201,
+          184,
+          62
+        ],
+        "m001-reserve-floor": [
+          2310,
+          412,
+          184,
+          62
+        ],
+        "m001-reserve-policy": [
+          1806,
+          115,
+          184,
+          62
+        ],
+        "m001-reserve-sensor": [
+          1050,
+          201,
+          184,
+          62
+        ],
+        "m001-solar-array": [
+          294,
+          297,
+          184,
+          62
+        ],
+        "m001-store-water": [
+          1806,
+          307,
+          184,
+          62
+        ],
+        "m001-treat-water": [
+          1806,
+          412,
+          184,
+          62
+        ],
+        "m001-treated-water": [
+          2058,
+          211,
+          184,
+          62
+        ],
+        "m001-utility-hub": [
+          42,
+          345,
+          184,
+          62
+        ],
+        "m001-water-requirement": [
+          2310,
+          220,
+          184,
+          62
+        ],
+        "m001-water-service": [
+          2058,
+          316,
+          184,
+          62
+        ],
+        "m001-water-tank": [
+          1302,
+          393,
+          184,
+          62
+        ],
+        "m001-water-treatment": [
+          1050,
+          489,
+          184,
+          62
+        ],
+        "maintain-model": [
+          294,
+          895,
+          184,
+          62
+        ],
+        "model": [
+          546,
+          685,
+          184,
+          62
+        ],
+        "pull": [
+          294,
+          1210,
+          184,
+          62
+        ],
+        "remote": [
+          546,
+          1131,
+          184,
+          62
+        ],
+        "render": [
+          294,
+          1315,
+          184,
+          62
+        ],
+        "sync": [
+          42,
+          1105,
+          184,
+          62
+        ],
+        "sync-model": [
+          294,
+          1000,
+          184,
+          62
+        ],
+        "web": [
+          42,
+          1315,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "a1": [
+          [
+            167,
+            958
+          ],
+          [
+            213,
+            1004
+          ],
+          [
+            294,
+            1084
+          ],
+          [
+            306,
+            1091
+          ],
+          [
+            330,
+            1104
+          ]
+        ],
+        "a10": [
+          [
+            210,
+            894
+          ],
+          [
+            238,
+            883
+          ],
+          [
+            271,
+            869
+          ],
+          [
+            310,
+            853
+          ]
+        ],
+        "a11": [
+          [
+            478,
+            821
+          ],
+          [
+            497,
+            821
+          ],
+          [
+            517,
+            821
+          ],
+          [
+            546,
+            821
+          ]
+        ],
+        "a12": [
+          [
+            226,
+            926
+          ],
+          [
+            245,
+            926
+          ],
+          [
+            265,
+            926
+          ],
+          [
+            294,
+            926
+          ]
+        ],
+        "a13": [
+          [
+            478,
+            945
+          ],
+          [
+            497,
+            949
+          ],
+          [
+            517,
+            954
+          ],
+          [
+            546,
+            960
+          ]
+        ],
+        "a14": [
+          [
+            210,
+            1104
+          ],
+          [
+            238,
+            1093
+          ],
+          [
+            271,
+            1079
+          ],
+          [
+            310,
+            1063
+          ]
+        ],
+        "a15": [
+          [
+            478,
+            1012
+          ],
+          [
+            497,
+            1008
+          ],
+          [
+            517,
+            1004
+          ],
+          [
+            546,
+            998
+          ]
+        ],
+        "a16": [
+          [
+            442,
+            999
+          ],
+          [
+            461,
+            989
+          ],
+          [
+            478,
+            979
+          ],
+          [
+            546,
+            769
+          ],
+          [
+            558,
+            762
+          ],
+          [
+            583,
+            748
+          ]
+        ],
+        "a17": [
+          [
+            226,
+            683
+          ],
+          [
+            245,
+            687
+          ],
+          [
+            265,
+            691
+          ],
+          [
+            294,
+            697
+          ]
+        ],
+        "a18": [
+          [
+            478,
+            716
+          ],
+          [
+            497,
+            716
+          ],
+          [
+            517,
+            716
+          ],
+          [
+            546,
+            716
+          ]
+        ],
+        "a19": [
+          [
+            462,
+            748
+          ],
+          [
+            490,
+            759
+          ],
+          [
+            523,
+            773
+          ],
+          [
+            562,
+            789
+          ]
+        ],
+        "a2": [
+          [
+            478,
+            1146
+          ],
+          [
+            497,
+            1147
+          ],
+          [
+            517,
+            1150
+          ],
+          [
+            546,
+            1153
+          ]
+        ],
+        "a3": [
+          [
+            210,
+            1168
+          ],
+          [
+            238,
+            1179
+          ],
+          [
+            271,
+            1193
+          ],
+          [
+            310,
+            1209
+          ]
+        ],
+        "a4": [
+          [
+            478,
+            1212
+          ],
+          [
+            497,
+            1206
+          ],
+          [
+            517,
+            1200
+          ],
+          [
+            546,
+            1191
+          ]
+        ],
+        "a5": [
+          [
+            478,
+            1260
+          ],
+          [
+            497,
+            1264
+          ],
+          [
+            517,
+            1268
+          ],
+          [
+            546,
+            1274
+          ]
+        ],
+        "a6": [
+          [
+            226,
+            1346
+          ],
+          [
+            245,
+            1346
+          ],
+          [
+            265,
+            1346
+          ],
+          [
+            294,
+            1346
+          ]
+        ],
+        "a7": [
+          [
+            478,
+            1327
+          ],
+          [
+            497,
+            1323
+          ],
+          [
+            517,
+            1318
+          ],
+          [
+            546,
+            1312
+          ]
+        ],
+        "a8": [
+          [
+            226,
+            645
+          ],
+          [
+            245,
+            641
+          ],
+          [
+            265,
+            636
+          ],
+          [
+            294,
+            630
+          ]
+        ],
+        "a9": [
+          [
+            462,
+            642
+          ],
+          [
+            490,
+            654
+          ],
+          [
+            523,
+            668
+          ],
+          [
+            562,
+            684
+          ]
+        ],
+        "m001-assess-stock": [
+          [
+            1738,
+            234
+          ],
+          [
+            1826,
+            236
+          ],
+          [
+            1957,
+            238
+          ],
+          [
+            2058,
+            240
+          ]
+        ],
+        "m001-branch-release-power": [
+          [
+            979,
+            260
+          ],
+          [
+            1016,
+            273
+          ],
+          [
+            1050,
+            285
+          ],
+          [
+            1374,
+            313
+          ],
+          [
+            1554,
+            329
+          ]
+        ],
+        "m001-branch-sensor-power": [
+          [
+            982,
+            229
+          ],
+          [
+            1001,
+            230
+          ],
+          [
+            1021,
+            230
+          ],
+          [
+            1050,
+            230
+          ]
+        ],
+        "m001-charge": [
+          [
+            546,
+            211
+          ],
+          [
+            527,
+            210
+          ],
+          [
+            507,
+            210
+          ],
+          [
+            478,
+            210
+          ]
+        ],
+        "m001-control-assignment": [
+          [
+            1486,
+            232
+          ],
+          [
+            1505,
+            232
+          ],
+          [
+            1525,
+            232
+          ],
+          [
+            1554,
+            232
+          ]
+        ],
+        "m001-control-branch-device": [
+          [
+            982,
+            200
+          ],
+          [
+            1018,
+            190
+          ],
+          [
+            1050,
+            180
+          ],
+          [
+            1234,
+            180
+          ],
+          [
+            1261,
+            189
+          ],
+          [
+            1302,
+            202
+          ]
+        ],
+        "m001-control-release-command": [
+          [
+            1470,
+            264
+          ],
+          [
+            1498,
+            275
+          ],
+          [
+            1531,
+            289
+          ],
+          [
+            1570,
+            305
+          ]
+        ],
+        "m001-discharge": [
+          [
+            478,
+            240
+          ],
+          [
+            497,
+            241
+          ],
+          [
+            517,
+            242
+          ],
+          [
+            546,
+            241
+          ]
+        ],
+        "m001-essential-service": [
+          [
+            2242,
+            338
+          ],
+          [
+            2330,
+            330
+          ],
+          [
+            2461,
+            317
+          ],
+          [
+            2562,
+            308
+          ]
+        ],
+        "m001-floor-influence": [
+          [
+            2458,
+            411
+          ],
+          [
+            2497,
+            389
+          ],
+          [
+            2549,
+            359
+          ],
+          [
+            2598,
+            330
+          ]
+        ],
+        "m001-generation": [
+          [
+            466,
+            296
+          ],
+          [
+            492,
+            286
+          ],
+          [
+            522,
+            274
+          ],
+          [
+            558,
+            260
+          ]
+        ],
+        "m001-grid-control-branch": [
+          [
+            730,
+            228
+          ],
+          [
+            749,
+            228
+          ],
+          [
+            769,
+            228
+          ],
+          [
+            798,
+            228
+          ]
+        ],
+        "m001-hub-battery": [
+          [
+            185,
+            344
+          ],
+          [
+            232,
+            315
+          ],
+          [
+            294,
+            276
+          ],
+          [
+            306,
+            269
+          ],
+          [
+            331,
+            255
+          ]
+        ],
+        "m001-hub-solar": [
+          [
+            226,
+            358
+          ],
+          [
+            245,
+            355
+          ],
+          [
+            265,
+            351
+          ],
+          [
+            294,
+            346
+          ]
+        ],
+        "m001-hub-tank": [
+          [
+            226,
+            385
+          ],
+          [
+            371,
+            399
+          ],
+          [
+            637,
+            424
+          ],
+          [
+            891,
+            424
+          ],
+          [
+            1145,
+            424
+          ],
+          [
+            1302,
+            424
+          ]
+        ],
+        "m001-hub-treatment": [
+          [
+            198,
+            408
+          ],
+          [
+            242,
+            430
+          ],
+          [
+            294,
+            456
+          ],
+          [
+            815,
+            495
+          ],
+          [
+            1050,
+            513
+          ]
+        ],
+        "m001-power-treatment": [
+          [
+            693,
+            260
+          ],
+          [
+            787,
+            314
+          ],
+          [
+            978,
+            425
+          ],
+          [
+            1087,
+            488
+          ]
+        ],
+        "m001-prioritize-release": [
+          [
+            1721,
+            264
+          ],
+          [
+            1750,
+            276
+          ],
+          [
+            1783,
+            290
+          ],
+          [
+            1822,
+            306
+          ]
+        ],
+        "m001-priority-branch": [
+          [
+            695,
+            120
+          ],
+          [
+            733,
+            141
+          ],
+          [
+            784,
+            169
+          ],
+          [
+            832,
+            196
+          ]
+        ],
+        "m001-priority-essential": [
+          [
+            730,
+            81
+          ],
+          [
+            875,
+            70
+          ],
+          [
+            1141,
+            50
+          ],
+          [
+            2151,
+            50
+          ],
+          [
+            2494,
+            199
+          ],
+          [
+            2549,
+            233
+          ],
+          [
+            2603,
+            267
+          ]
+        ],
+        "m001-read-raw": [
+          [
+            1990,
+            446
+          ],
+          [
+            2009,
+            447
+          ],
+          [
+            2029,
+            448
+          ],
+          [
+            2058,
+            449
+          ]
+        ],
+        "m001-read-reserve-policy": [
+          [
+            1738,
+            201
+          ],
+          [
+            1757,
+            194
+          ],
+          [
+            1777,
+            187
+          ],
+          [
+            1806,
+            177
+          ]
+        ],
+        "m001-release-support": [
+          [
+            1738,
+            337
+          ],
+          [
+            1757,
+            337
+          ],
+          [
+            1777,
+            338
+          ],
+          [
+            1806,
+            338
+          ]
+        ],
+        "m001-request-replenishment": [
+          [
+            1701,
+            264
+          ],
+          [
+            1721,
+            275
+          ],
+          [
+            1738,
+            285
+          ],
+          [
+            1806,
+            391
+          ],
+          [
+            1818,
+            398
+          ],
+          [
+            1842,
+            411
+          ]
+        ],
+        "m001-requirement-refinement": [
+          [
+            2494,
+            269
+          ],
+          [
+            2513,
+            272
+          ],
+          [
+            2533,
+            276
+          ],
+          [
+            2562,
+            282
+          ]
+        ],
+        "m001-reserve-access": [
+          [
+            1981,
+            306
+          ],
+          [
+            2006,
+            297
+          ],
+          [
+            2032,
+            287
+          ],
+          [
+            2067,
+            274
+          ]
+        ],
+        "m001-sensor-control-data": [
+          [
+            1234,
+            232
+          ],
+          [
+            1253,
+            232
+          ],
+          [
+            1273,
+            232
+          ],
+          [
+            1302,
+            232
+          ]
+        ],
+        "m001-sensor-tank": [
+          [
+            1184,
+            264
+          ],
+          [
+            1228,
+            297
+          ],
+          [
+            1297,
+            350
+          ],
+          [
+            1352,
+            392
+          ]
+        ],
+        "m001-service-realization": [
+          [
+            1990,
+            341
+          ],
+          [
+            2009,
+            342
+          ],
+          [
+            2029,
+            343
+          ],
+          [
+            2058,
+            344
+          ]
+        ],
+        "m001-storage-assignment": [
+          [
+            1486,
+            415
+          ],
+          [
+            1588,
+            405
+          ],
+          [
+            1738,
+            390
+          ],
+          [
+            1765,
+            381
+          ],
+          [
+            1806,
+            368
+          ]
+        ],
+        "m001-supply-requirement": [
+          [
+            2233,
+            315
+          ],
+          [
+            2258,
+            306
+          ],
+          [
+            2284,
+            296
+          ],
+          [
+            2319,
+            283
+          ]
+        ],
+        "m001-tank-release-water": [
+          [
+            1486,
+            392
+          ],
+          [
+            1505,
+            386
+          ],
+          [
+            1525,
+            379
+          ],
+          [
+            1554,
+            369
+          ]
+        ],
+        "m001-treatment-assignment": [
+          [
+            1234,
+            511
+          ],
+          [
+            1376,
+            496
+          ],
+          [
+            1648,
+            468
+          ],
+          [
+            1806,
+            452
+          ]
+        ],
+        "m001-treatment-service": [
+          [
+            1981,
+            411
+          ],
+          [
+            2006,
+            402
+          ],
+          [
+            2032,
+            392
+          ],
+          [
+            2067,
+            379
+          ]
+        ],
+        "m001-water-transfer": [
+          [
+            1225,
+            488
+          ],
+          [
+            1250,
+            479
+          ],
+          [
+            1276,
+            469
+          ],
+          [
+            1311,
+            456
+          ]
+        ],
+        "m001-write-treated": [
+          [
+            1954,
+            411
+          ],
+          [
+            1973,
+            401
+          ],
+          [
+            1990,
+            391
+          ],
+          [
+            2058,
+            295
+          ],
+          [
+            2070,
+            288
+          ],
+          [
+            2095,
+            274
+          ]
+        ]
+      },
+      "title": "GAIA Architecture - Model Overview"
+    },
+    "conformance": {
+      "appearance": {
+        "check": "model",
+        "exchange": "model",
+        "gaia": "model",
+        "interpret": "model",
+        "lab": "model",
+        "model": "model"
+      },
+      "description": "An initial working rule-check prototype, followed by a planned GAIA capability.",
+      "edges": [
+        "a10",
+        "a11",
+        "a8",
+        "a9"
+      ],
+      "guid": "{2C55E17D-E262-4c64-8E2D-309D4843145D}",
+      "lanes": {},
+      "nodes": {
+        "check": [
+          294,
+          156,
+          184,
+          62
+        ],
+        "exchange": [
+          546,
+          50,
+          184,
+          62
+        ],
+        "gaia": [
+          42,
+          50,
+          184,
+          62
+        ],
+        "interpret": [
+          294,
+          50,
+          184,
+          62
+        ],
+        "lab": [
+          42,
+          156,
+          184,
+          62
+        ],
+        "model": [
+          546,
+          156,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "a10": [
+          [
+            226,
+            82
+          ],
+          [
+            245,
+            82
+          ],
+          [
+            265,
+            82
+          ],
+          [
+            294,
+            82
+          ]
+        ],
+        "a11": [
+          [
+            478,
+            82
+          ],
+          [
+            497,
+            82
+          ],
+          [
+            517,
+            82
+          ],
+          [
+            546,
+            82
+          ]
+        ],
+        "a8": [
+          [
+            226,
+            186
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            265,
+            186
+          ],
+          [
+            294,
+            186
+          ]
+        ],
+        "a9": [
+          [
+            478,
+            186
+          ],
+          [
+            497,
+            186
+          ],
+          [
+            517,
+            186
+          ],
+          [
+            546,
+            186
+          ]
+        ]
+      },
+      "title": "Model conformance exploration"
+    },
+    "mission-001-control-power": {
+      "appearance": {
+        "m001-assess-reserve": "model",
+        "m001-battery-bank": "model",
+        "m001-control-power-branch": "model",
+        "m001-control-power-priority": "model",
+        "m001-essential-demand": "model",
+        "m001-power-grid": "model",
+        "m001-reserve-controller": "model",
+        "m001-solar-array": "model",
+        "m001-store-water": "model",
+        "m001-treat-water": "model",
+        "m001-water-treatment": "model"
+      },
+      "description": "Provisional comparison: shared upstream energy supply, proposed priority branch for water reserve control and flexible treatment path. No independent backup or sized protection is implied.",
+      "edges": [
+        "m001-control-assignment",
+        "m001-control-branch-device",
+        "m001-discharge",
+        "m001-generation",
+        "m001-grid-control-branch",
+        "m001-power-treatment",
+        "m001-prioritize-release",
+        "m001-priority-branch",
+        "m001-priority-essential",
+        "m001-request-replenishment"
+      ],
+      "guid": "{D8355615-76BB-501E-92F1-951367228079}",
+      "lanes": {},
+      "nodes": {
+        "m001-assess-reserve": [
+          1050,
+          156,
+          184,
+          62
+        ],
+        "m001-battery-bank": [
+          42,
+          208,
+          184,
+          62
+        ],
+        "m001-control-power-branch": [
+          546,
+          156,
+          184,
+          62
+        ],
+        "m001-control-power-priority": [
+          294,
+          104,
+          184,
+          62
+        ],
+        "m001-essential-demand": [
+          546,
+          50,
+          184,
+          62
+        ],
+        "m001-power-grid": [
+          294,
+          260,
+          184,
+          62
+        ],
+        "m001-reserve-controller": [
+          798,
+          156,
+          184,
+          62
+        ],
+        "m001-solar-array": [
+          42,
+          312,
+          184,
+          62
+        ],
+        "m001-store-water": [
+          1302,
+          102,
+          184,
+          62
+        ],
+        "m001-treat-water": [
+          1302,
+          208,
+          184,
+          62
+        ],
+        "m001-water-treatment": [
+          546,
+          260,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "m001-control-assignment": [
+          [
+            982,
+            186
+          ],
+          [
+            1001,
+            186
+          ],
+          [
+            1021,
+            186
+          ],
+          [
+            1050,
+            186
+          ]
+        ],
+        "m001-control-branch-device": [
+          [
+            730,
+            186
+          ],
+          [
+            749,
+            186
+          ],
+          [
+            769,
+            186
+          ],
+          [
+            798,
+            186
+          ]
+        ],
+        "m001-discharge": [
+          [
+            226,
+            258
+          ],
+          [
+            245,
+            262
+          ],
+          [
+            265,
+            266
+          ],
+          [
+            294,
+            272
+          ]
+        ],
+        "m001-generation": [
+          [
+            226,
+            325
+          ],
+          [
+            245,
+            321
+          ],
+          [
+            265,
+            316
+          ],
+          [
+            294,
+            310
+          ]
+        ],
+        "m001-grid-control-branch": [
+          [
+            462,
+            260
+          ],
+          [
+            490,
+            248
+          ],
+          [
+            523,
+            234
+          ],
+          [
+            562,
+            218
+          ]
+        ],
+        "m001-power-treatment": [
+          [
+            478,
+            292
+          ],
+          [
+            497,
+            292
+          ],
+          [
+            517,
+            292
+          ],
+          [
+            546,
+            292
+          ]
+        ],
+        "m001-prioritize-release": [
+          [
+            1234,
+            167
+          ],
+          [
+            1253,
+            163
+          ],
+          [
+            1273,
+            159
+          ],
+          [
+            1302,
+            153
+          ]
+        ],
+        "m001-priority-branch": [
+          [
+            478,
+            153
+          ],
+          [
+            497,
+            157
+          ],
+          [
+            517,
+            162
+          ],
+          [
+            546,
+            168
+          ]
+        ],
+        "m001-priority-essential": [
+          [
+            478,
+            115
+          ],
+          [
+            497,
+            111
+          ],
+          [
+            517,
+            107
+          ],
+          [
+            546,
+            101
+          ]
+        ],
+        "m001-request-replenishment": [
+          [
+            1234,
+            205
+          ],
+          [
+            1253,
+            209
+          ],
+          [
+            1273,
+            214
+          ],
+          [
+            1302,
+            220
+          ]
+        ]
+      },
+      "title": "Mission 001 - Protect reserve control power"
+    },
+    "mission-001-delivery-chain": {
+      "appearance": {
+        "m001-assess-reserve": "model",
+        "m001-battery-bank": "model",
+        "m001-control-power-branch": "model",
+        "m001-essential-demand": "model",
+        "m001-power-grid": "model",
+        "m001-release-actuator": "model",
+        "m001-reserve-controller": "model",
+        "m001-reserve-sensor": "model",
+        "m001-store-water": "model",
+        "m001-treated-water": "model",
+        "m001-water-service": "model",
+        "m001-water-tank": "model"
+      },
+      "description": "Proposed shared-upstream priority candidate (B): distinguish power to sensing/control/release, information and water at the outlet. The model exposes dependencies but does not establish physical independence, sufficient capacity or downstream delivery.",
+      "edges": [
+        "m001-branch-release-power",
+        "m001-branch-sensor-power",
+        "m001-control-assignment",
+        "m001-control-branch-device",
+        "m001-control-release-command",
+        "m001-discharge",
+        "m001-essential-service",
+        "m001-grid-control-branch",
+        "m001-prioritize-release",
+        "m001-release-support",
+        "m001-reserve-access",
+        "m001-sensor-control-data",
+        "m001-sensor-tank",
+        "m001-service-realization",
+        "m001-storage-assignment",
+        "m001-tank-release-water"
+      ],
+      "guid": "{DF6A1F44-0F98-572C-9AC6-B4409751BBB3}",
+      "lanes": {},
+      "nodes": {
+        "m001-assess-reserve": [
+          1302,
+          50,
+          184,
+          62
+        ],
+        "m001-battery-bank": [
+          42,
+          154,
+          184,
+          62
+        ],
+        "m001-control-power-branch": [
+          546,
+          154,
+          184,
+          62
+        ],
+        "m001-essential-demand": [
+          2058,
+          208,
+          184,
+          62
+        ],
+        "m001-power-grid": [
+          294,
+          154,
+          184,
+          62
+        ],
+        "m001-release-actuator": [
+          1302,
+          156,
+          184,
+          62
+        ],
+        "m001-reserve-controller": [
+          1050,
+          50,
+          184,
+          62
+        ],
+        "m001-reserve-sensor": [
+          798,
+          154,
+          184,
+          62
+        ],
+        "m001-store-water": [
+          1554,
+          156,
+          184,
+          62
+        ],
+        "m001-treated-water": [
+          1806,
+          102,
+          184,
+          62
+        ],
+        "m001-water-service": [
+          1806,
+          208,
+          184,
+          62
+        ],
+        "m001-water-tank": [
+          1050,
+          156,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "m001-branch-release-power": [
+          [
+            730,
+            215
+          ],
+          [
+            766,
+            227
+          ],
+          [
+            798,
+            238
+          ],
+          [
+            1050,
+            240
+          ],
+          [
+            1234,
+            240
+          ],
+          [
+            1261,
+            231
+          ],
+          [
+            1302,
+            217
+          ]
+        ],
+        "m001-branch-sensor-power": [
+          [
+            730,
+            184
+          ],
+          [
+            749,
+            184
+          ],
+          [
+            769,
+            184
+          ],
+          [
+            798,
+            184
+          ]
+        ],
+        "m001-control-assignment": [
+          [
+            1234,
+            82
+          ],
+          [
+            1253,
+            82
+          ],
+          [
+            1273,
+            82
+          ],
+          [
+            1302,
+            82
+          ]
+        ],
+        "m001-control-branch-device": [
+          [
+            730,
+            154
+          ],
+          [
+            766,
+            142
+          ],
+          [
+            798,
+            132
+          ],
+          [
+            939,
+            111
+          ],
+          [
+            1050,
+            95
+          ]
+        ],
+        "m001-control-release-command": [
+          [
+            1218,
+            113
+          ],
+          [
+            1246,
+            125
+          ],
+          [
+            1279,
+            139
+          ],
+          [
+            1318,
+            155
+          ]
+        ],
+        "m001-discharge": [
+          [
+            226,
+            184
+          ],
+          [
+            245,
+            184
+          ],
+          [
+            265,
+            184
+          ],
+          [
+            294,
+            184
+          ]
+        ],
+        "m001-essential-service": [
+          [
+            1990,
+            238
+          ],
+          [
+            2009,
+            238
+          ],
+          [
+            2029,
+            238
+          ],
+          [
+            2058,
+            238
+          ]
+        ],
+        "m001-grid-control-branch": [
+          [
+            478,
+            184
+          ],
+          [
+            497,
+            184
+          ],
+          [
+            517,
+            184
+          ],
+          [
+            546,
+            184
+          ]
+        ],
+        "m001-prioritize-release": [
+          [
+            1470,
+            113
+          ],
+          [
+            1498,
+            125
+          ],
+          [
+            1531,
+            139
+          ],
+          [
+            1570,
+            155
+          ]
+        ],
+        "m001-release-support": [
+          [
+            1486,
+            186
+          ],
+          [
+            1505,
+            186
+          ],
+          [
+            1525,
+            186
+          ],
+          [
+            1554,
+            186
+          ]
+        ],
+        "m001-reserve-access": [
+          [
+            1738,
+            167
+          ],
+          [
+            1757,
+            163
+          ],
+          [
+            1777,
+            159
+          ],
+          [
+            1806,
+            153
+          ]
+        ],
+        "m001-sensor-control-data": [
+          [
+            968,
+            153
+          ],
+          [
+            995,
+            142
+          ],
+          [
+            1027,
+            129
+          ],
+          [
+            1064,
+            113
+          ]
+        ],
+        "m001-sensor-tank": [
+          [
+            982,
+            185
+          ],
+          [
+            1001,
+            185
+          ],
+          [
+            1021,
+            186
+          ],
+          [
+            1050,
+            186
+          ]
+        ],
+        "m001-service-realization": [
+          [
+            1738,
+            205
+          ],
+          [
+            1757,
+            209
+          ],
+          [
+            1777,
+            214
+          ],
+          [
+            1806,
+            220
+          ]
+        ],
+        "m001-storage-assignment": [
+          [
+            1234,
+            217
+          ],
+          [
+            1270,
+            229
+          ],
+          [
+            1302,
+            240
+          ],
+          [
+            1486,
+            240
+          ],
+          [
+            1513,
+            231
+          ],
+          [
+            1554,
+            217
+          ]
+        ],
+        "m001-tank-release-water": [
+          [
+            1234,
+            186
+          ],
+          [
+            1253,
+            186
+          ],
+          [
+            1273,
+            186
+          ],
+          [
+            1302,
+            186
+          ]
+        ]
+      },
+      "title": "Mission 001 - Candidate essential water delivery chain"
+    },
+    "mission-001-energy": {
+      "appearance": {
+        "m001-battery-bank": "model",
+        "m001-power-grid": "model",
+        "m001-solar-array": "model",
+        "m001-utility-hub": "model",
+        "m001-water-treatment": "model"
+      },
+      "description": "Fictional physical generation, battery charging/discharging and electrical distribution powering water treatment. No output or capacity claims.",
+      "edges": [
+        "m001-charge",
+        "m001-discharge",
+        "m001-generation",
+        "m001-hub-battery",
+        "m001-hub-solar",
+        "m001-hub-treatment",
+        "m001-power-treatment"
+      ],
+      "guid": "{39BCEE9D-B175-5659-88B4-788CBCD17906}",
+      "lanes": {},
+      "nodes": {
+        "m001-battery-bank": [
+          294,
+          50,
+          184,
+          62
+        ],
+        "m001-power-grid": [
+          546,
+          104,
+          184,
+          62
+        ],
+        "m001-solar-array": [
+          294,
+          156,
+          184,
+          62
+        ],
+        "m001-utility-hub": [
+          42,
+          156,
+          184,
+          62
+        ],
+        "m001-water-treatment": [
+          798,
+          204,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "m001-charge": [
+          [
+            558,
+            103
+          ],
+          [
+            536,
+            97
+          ],
+          [
+            511,
+            92
+          ],
+          [
+            478,
+            86
+          ]
+        ],
+        "m001-discharge": [
+          [
+            466,
+            113
+          ],
+          [
+            488,
+            119
+          ],
+          [
+            513,
+            124
+          ],
+          [
+            546,
+            130
+          ]
+        ],
+        "m001-generation": [
+          [
+            478,
+            168
+          ],
+          [
+            497,
+            164
+          ],
+          [
+            517,
+            159
+          ],
+          [
+            546,
+            153
+          ]
+        ],
+        "m001-hub-battery": [
+          [
+            210,
+            155
+          ],
+          [
+            238,
+            143
+          ],
+          [
+            271,
+            129
+          ],
+          [
+            310,
+            113
+          ]
+        ],
+        "m001-hub-solar": [
+          [
+            226,
+            186
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            265,
+            186
+          ],
+          [
+            294,
+            186
+          ]
+        ],
+        "m001-hub-treatment": [
+          [
+            226,
+            216
+          ],
+          [
+            262,
+            228
+          ],
+          [
+            294,
+            238
+          ],
+          [
+            478,
+            238
+          ],
+          [
+            666,
+            237
+          ],
+          [
+            798,
+            235
+          ]
+        ],
+        "m001-power-treatment": [
+          [
+            718,
+            166
+          ],
+          [
+            744,
+            177
+          ],
+          [
+            774,
+            188
+          ],
+          [
+            810,
+            203
+          ]
+        ]
+      },
+      "title": "Mission 001 - Physical energy infrastructure"
+    },
+    "mission-001-reserve-policy": {
+      "appearance": {
+        "m001-assess-reserve": "model",
+        "m001-essential-demand": "model",
+        "m001-reserve-controller": "model",
+        "m001-reserve-floor": "model",
+        "m001-reserve-policy": "model",
+        "m001-store-water": "model",
+        "m001-treat-water": "model",
+        "m001-treated-water": "model",
+        "m001-water-requirement": "model",
+        "m001-water-service": "model"
+      },
+      "description": "Proposed fixed-floor versus demand-aware policy: assess essential demand and stored water, conditionally request treatment or prioritize release. Intervention depends on energy and a policy whose parameters remain open. No operating capacity is claimed.",
+      "edges": [
+        "m001-assess-stock",
+        "m001-control-assignment",
+        "m001-essential-service",
+        "m001-floor-influence",
+        "m001-prioritize-release",
+        "m001-read-reserve-policy",
+        "m001-request-replenishment",
+        "m001-requirement-refinement",
+        "m001-reserve-access",
+        "m001-service-realization",
+        "m001-treatment-service"
+      ],
+      "guid": "{F128E0DA-0D01-5C06-99FA-1D436E784D6A}",
+      "lanes": {},
+      "nodes": {
+        "m001-assess-reserve": [
+          294,
+          260,
+          184,
+          62
+        ],
+        "m001-essential-demand": [
+          1050,
+          156,
+          184,
+          62
+        ],
+        "m001-reserve-controller": [
+          42,
+          260,
+          184,
+          62
+        ],
+        "m001-reserve-floor": [
+          798,
+          50,
+          184,
+          62
+        ],
+        "m001-reserve-policy": [
+          546,
+          116,
+          184,
+          62
+        ],
+        "m001-store-water": [
+          546,
+          308,
+          184,
+          62
+        ],
+        "m001-treat-water": [
+          546,
+          414,
+          184,
+          62
+        ],
+        "m001-treated-water": [
+          798,
+          260,
+          184,
+          62
+        ],
+        "m001-water-requirement": [
+          798,
+          156,
+          184,
+          62
+        ],
+        "m001-water-service": [
+          798,
+          366,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "m001-assess-stock": [
+          [
+            478,
+            289
+          ],
+          [
+            514,
+            288
+          ],
+          [
+            546,
+            288
+          ],
+          [
+            730,
+            288
+          ],
+          [
+            756,
+            288
+          ],
+          [
+            798,
+            289
+          ]
+        ],
+        "m001-control-assignment": [
+          [
+            226,
+            292
+          ],
+          [
+            245,
+            292
+          ],
+          [
+            265,
+            292
+          ],
+          [
+            294,
+            292
+          ]
+        ],
+        "m001-essential-service": [
+          [
+            946,
+            365
+          ],
+          [
+            965,
+            354
+          ],
+          [
+            982,
+            344
+          ],
+          [
+            1055,
+            272
+          ],
+          [
+            1109,
+            218
+          ]
+        ],
+        "m001-floor-influence": [
+          [
+            966,
+            113
+          ],
+          [
+            994,
+            125
+          ],
+          [
+            1027,
+            139
+          ],
+          [
+            1066,
+            155
+          ]
+        ],
+        "m001-prioritize-release": [
+          [
+            478,
+            309
+          ],
+          [
+            497,
+            313
+          ],
+          [
+            517,
+            316
+          ],
+          [
+            546,
+            322
+          ]
+        ],
+        "m001-read-reserve-policy": [
+          [
+            442,
+            260
+          ],
+          [
+            481,
+            238
+          ],
+          [
+            533,
+            207
+          ],
+          [
+            582,
+            179
+          ]
+        ],
+        "m001-request-replenishment": [
+          [
+            437,
+            323
+          ],
+          [
+            484,
+            353
+          ],
+          [
+            546,
+            392
+          ],
+          [
+            558,
+            399
+          ],
+          [
+            582,
+            413
+          ]
+        ],
+        "m001-requirement-refinement": [
+          [
+            982,
+            186
+          ],
+          [
+            1001,
+            186
+          ],
+          [
+            1021,
+            186
+          ],
+          [
+            1050,
+            186
+          ]
+        ],
+        "m001-reserve-access": [
+          [
+            730,
+            322
+          ],
+          [
+            749,
+            318
+          ],
+          [
+            769,
+            315
+          ],
+          [
+            798,
+            309
+          ]
+        ],
+        "m001-service-realization": [
+          [
+            730,
+            360
+          ],
+          [
+            749,
+            365
+          ],
+          [
+            769,
+            369
+          ],
+          [
+            798,
+            376
+          ]
+        ],
+        "m001-treatment-service": [
+          [
+            730,
+            427
+          ],
+          [
+            749,
+            423
+          ],
+          [
+            769,
+            420
+          ],
+          [
+            798,
+            414
+          ]
+        ]
+      },
+      "title": "Mission 001 - Water demand and reserve policy"
+    },
+    "mission-001-water": {
+      "appearance": {
+        "m001-power-grid": "model",
+        "m001-raw-water": "model",
+        "m001-store-water": "model",
+        "m001-treat-water": "model",
+        "m001-treated-water": "model",
+        "m001-utility-hub": "model",
+        "m001-water-requirement": "model",
+        "m001-water-service": "model",
+        "m001-water-tank": "model",
+        "m001-water-treatment": "model"
+      },
+      "description": "Conceptual treatment, storage and water-supply requirement. Continuous treatment versus energy-dependent batch treatment with a reserve remains an open design trade-off.",
+      "edges": [
+        "m001-hub-tank",
+        "m001-hub-treatment",
+        "m001-power-treatment",
+        "m001-read-raw",
+        "m001-reserve-access",
+        "m001-service-realization",
+        "m001-storage-assignment",
+        "m001-supply-requirement",
+        "m001-treatment-assignment",
+        "m001-treatment-service",
+        "m001-water-transfer",
+        "m001-write-treated"
+      ],
+      "guid": "{6D89E293-A923-5004-9FFB-6E4FD14C6B53}",
+      "lanes": {},
+      "nodes": {
+        "m001-power-grid": [
+          42,
+          152,
+          184,
+          62
+        ],
+        "m001-raw-water": [
+          1050,
+          50,
+          184,
+          62
+        ],
+        "m001-store-water": [
+          798,
+          260,
+          184,
+          62
+        ],
+        "m001-treat-water": [
+          798,
+          156,
+          184,
+          62
+        ],
+        "m001-treated-water": [
+          1050,
+          260,
+          184,
+          62
+        ],
+        "m001-utility-hub": [
+          42,
+          256,
+          184,
+          62
+        ],
+        "m001-water-requirement": [
+          1302,
+          156,
+          184,
+          62
+        ],
+        "m001-water-service": [
+          1050,
+          156,
+          184,
+          62
+        ],
+        "m001-water-tank": [
+          546,
+          256,
+          184,
+          62
+        ],
+        "m001-water-treatment": [
+          294,
+          160,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "m001-hub-tank": [
+          [
+            226,
+            288
+          ],
+          [
+            314,
+            288
+          ],
+          [
+            445,
+            288
+          ],
+          [
+            546,
+            288
+          ]
+        ],
+        "m001-hub-treatment": [
+          [
+            217,
+            256
+          ],
+          [
+            241,
+            246
+          ],
+          [
+            269,
+            236
+          ],
+          [
+            304,
+            222
+          ]
+        ],
+        "m001-power-treatment": [
+          [
+            226,
+            185
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            265,
+            187
+          ],
+          [
+            294,
+            188
+          ]
+        ],
+        "m001-read-raw": [
+          [
+            966,
+            155
+          ],
+          [
+            994,
+            143
+          ],
+          [
+            1027,
+            129
+          ],
+          [
+            1066,
+            113
+          ]
+        ],
+        "m001-reserve-access": [
+          [
+            982,
+            292
+          ],
+          [
+            1001,
+            292
+          ],
+          [
+            1021,
+            292
+          ],
+          [
+            1050,
+            292
+          ]
+        ],
+        "m001-service-realization": [
+          [
+            966,
+            260
+          ],
+          [
+            994,
+            248
+          ],
+          [
+            1027,
+            234
+          ],
+          [
+            1066,
+            218
+          ]
+        ],
+        "m001-storage-assignment": [
+          [
+            730,
+            289
+          ],
+          [
+            749,
+            289
+          ],
+          [
+            769,
+            290
+          ],
+          [
+            798,
+            290
+          ]
+        ],
+        "m001-supply-requirement": [
+          [
+            1234,
+            186
+          ],
+          [
+            1253,
+            186
+          ],
+          [
+            1273,
+            186
+          ],
+          [
+            1302,
+            186
+          ]
+        ],
+        "m001-treatment-assignment": [
+          [
+            478,
+            190
+          ],
+          [
+            566,
+            189
+          ],
+          [
+            697,
+            188
+          ],
+          [
+            798,
+            187
+          ]
+        ],
+        "m001-treatment-service": [
+          [
+            982,
+            186
+          ],
+          [
+            1001,
+            186
+          ],
+          [
+            1021,
+            186
+          ],
+          [
+            1050,
+            186
+          ]
+        ],
+        "m001-water-transfer": [
+          [
+            469,
+            222
+          ],
+          [
+            493,
+            232
+          ],
+          [
+            521,
+            242
+          ],
+          [
+            556,
+            256
+          ]
+        ],
+        "m001-write-treated": [
+          [
+            966,
+            218
+          ],
+          [
+            994,
+            230
+          ],
+          [
+            1027,
+            244
+          ],
+          [
+            1066,
+            260
+          ]
+        ]
+      },
+      "title": "Mission 001 - Water processing and reserve"
+    },
+    "model-publication": {
+      "appearance": {
+        "exchange": "model",
+        "gaia": "model",
+        "generate-diagrams": "model",
+        "github-model": "model",
+        "lab": "model",
+        "maintain-model": "model",
+        "model": "model",
+        "sync": "model",
+        "sync-model": "model"
+      },
+      "description": "GAIA maintains the public Git model. The configured sync worker retrieves and validates it; the Architecture Lab generates views and exchange XML.",
+      "edges": [
+        "a12",
+        "a13",
+        "a14",
+        "a15",
+        "a16",
+        "a17",
+        "a18",
+        "a19"
+      ],
+      "guid": "{B9616376-E1AD-5F04-8E87-65F6A55865B4}",
+      "lanes": {},
+      "nodes": {
+        "exchange": [
+          546,
+          260,
+          184,
+          62
+        ],
+        "gaia": [
+          42,
+          50,
+          184,
+          62
+        ],
+        "generate-diagrams": [
+          294,
+          260,
+          184,
+          62
+        ],
+        "github-model": [
+          546,
+          50,
+          184,
+          62
+        ],
+        "lab": [
+          42,
+          260,
+          184,
+          62
+        ],
+        "maintain-model": [
+          294,
+          50,
+          184,
+          62
+        ],
+        "model": [
+          546,
+          156,
+          184,
+          62
+        ],
+        "sync": [
+          42,
+          156,
+          184,
+          62
+        ],
+        "sync-model": [
+          294,
+          156,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "a12": [
+          [
+            226,
+            82
+          ],
+          [
+            245,
+            82
+          ],
+          [
+            265,
+            82
+          ],
+          [
+            294,
+            82
+          ]
+        ],
+        "a13": [
+          [
+            478,
+            82
+          ],
+          [
+            497,
+            82
+          ],
+          [
+            517,
+            82
+          ],
+          [
+            546,
+            82
+          ]
+        ],
+        "a14": [
+          [
+            226,
+            186
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            265,
+            186
+          ],
+          [
+            294,
+            186
+          ]
+        ],
+        "a15": [
+          [
+            462,
+            155
+          ],
+          [
+            490,
+            143
+          ],
+          [
+            523,
+            129
+          ],
+          [
+            562,
+            113
+          ]
+        ],
+        "a16": [
+          [
+            478,
+            186
+          ],
+          [
+            497,
+            186
+          ],
+          [
+            517,
+            186
+          ],
+          [
+            546,
+            186
+          ]
+        ],
+        "a17": [
+          [
+            226,
+            292
+          ],
+          [
+            245,
+            292
+          ],
+          [
+            265,
+            292
+          ],
+          [
+            294,
+            292
+          ]
+        ],
+        "a18": [
+          [
+            462,
+            260
+          ],
+          [
+            490,
+            248
+          ],
+          [
+            523,
+            234
+          ],
+          [
+            562,
+            218
+          ]
+        ],
+        "a19": [
+          [
+            478,
+            292
+          ],
+          [
+            497,
+            292
+          ],
+          [
+            517,
+            292
+          ],
+          [
+            546,
+            292
+          ]
+        ]
+      },
+      "title": "Model publication and generation"
+    },
+    "publication": {
+      "appearance": {
+        "edit": "model",
+        "gaia": "model",
+        "local": "model",
+        "pull": "model",
+        "remote": "model",
+        "render": "model",
+        "sync": "model",
+        "web": "model"
+      },
+      "description": "Current system, separating verified components from configured automation.",
+      "edges": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7"
+      ],
+      "guid": "{F5FB9B57-932E-4c54-BFAA-EDC63AFFDF77}",
+      "lanes": {},
+      "nodes": {
+        "edit": [
+          294,
+          260,
+          184,
+          62
+        ],
+        "gaia": [
+          42,
+          260,
+          184,
+          62
+        ],
+        "local": [
+          546,
+          104,
+          184,
+          62
+        ],
+        "pull": [
+          294,
+          156,
+          184,
+          62
+        ],
+        "remote": [
+          546,
+          208,
+          184,
+          62
+        ],
+        "render": [
+          294,
+          50,
+          184,
+          62
+        ],
+        "sync": [
+          42,
+          156,
+          184,
+          62
+        ],
+        "web": [
+          42,
+          50,
+          184,
+          62
+        ]
+      },
+      "paths": {
+        "a1": [
+          [
+            226,
+            292
+          ],
+          [
+            245,
+            292
+          ],
+          [
+            265,
+            292
+          ],
+          [
+            294,
+            292
+          ]
+        ],
+        "a2": [
+          [
+            478,
+            273
+          ],
+          [
+            497,
+            269
+          ],
+          [
+            517,
+            264
+          ],
+          [
+            546,
+            258
+          ]
+        ],
+        "a3": [
+          [
+            226,
+            186
+          ],
+          [
+            245,
+            186
+          ],
+          [
+            265,
+            186
+          ],
+          [
+            294,
+            186
+          ]
+        ],
+        "a4": [
+          [
+            478,
+            206
+          ],
+          [
+            497,
+            210
+          ],
+          [
+            517,
+            214
+          ],
+          [
+            546,
+            220
+          ]
+        ],
+        "a5": [
+          [
+            478,
+            168
+          ],
+          [
+            497,
+            164
+          ],
+          [
+            517,
+            159
+          ],
+          [
+            546,
+            153
+          ]
+        ],
+        "a6": [
+          [
+            226,
+            82
+          ],
+          [
+            245,
+            82
+          ],
+          [
+            265,
+            82
+          ],
+          [
+            294,
+            82
+          ]
+        ],
+        "a7": [
+          [
+            478,
+            101
+          ],
+          [
+            497,
+            105
+          ],
+          [
+            517,
+            109
+          ],
+          [
+            546,
+            115
+          ]
+        ]
+      },
+      "title": "Publication architecture"
+    }
+  },
+  "elements": {
+    "check": {
+      "guid": "{8B673359-A868-486f-910A-23BFF2DFC877}",
+      "name": "Check a model",
+      "notes": "Checks identifiers, references, all 62 element/connector types and permitted combinations of 11 relationship types using the bundled Archi 3.2 matrix. Structural validation, not full semantic certification.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Prototype",
+        "archimate_element_identifier": "id-9c96c7ad-f1d8-5740-b69b-f4f67c7d493e"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "edit": {
+      "guid": "{7FEDEF90-D906-4df5-9950-47037386FA9F}",
+      "name": "Prepare public Origin Log",
+      "notes": "Produces only approved public journal fields.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Configured",
+        "archimate_element_identifier": "id-2313f81b-b5f6-51c6-8031-e1ebea73cd4d"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "exchange": {
+      "guid": "{405ED5B8-A59E-4f34-8C2B-0DE28A8D6861}",
+      "name": "ArchiMate exchange model",
+      "notes": "Generated ArchiMate 3.1 Model Exchange XML; the baseline import into EA has been checked. Full conformance and general import/merge are not established.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Prototype",
+        "archimate_element_identifier": "id-2d8cb3d0-4693-50b2-889a-f746d26c8317"
+      },
+      "type": "ArchiMate_DataObject"
+    },
+    "gaia": {
+      "guid": "{59EB5EB0-B0DB-4976-A2C6-644DCCBFA97E}",
+      "name": "GAIA editorial agent",
+      "notes": "Daily AI editorial task; autonomous Origin Log publication confirmed by the operator on 2026-12-23. Origin Log 004 independently verified on the live website and GitHub main.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-88f2556c-d1ab-5b46-b42d-0ef7913c564d"
+      },
+      "type": "ArchiMate_ApplicationComponent"
+    },
+    "generate-diagrams": {
+      "guid": "{076B1FF6-9B63-5773-B017-E21BFF958A44}",
+      "name": "Generate diagrams and XML",
+      "notes": "V0.5 PHP generates typed SVG views and ArchiMate exchange XML from validated JSON; existing views and export availability were independently checked over HTTPS.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Prototype",
+        "archimate_element_identifier": "id-2d9fd9e8-c376-543c-a1cd-1658922da3dc"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "github-model": {
+      "guid": "{61FCAC73-8B8C-5EB0-B142-6613389E199D}",
+      "name": "GitHub architecture model",
+      "notes": "The versioned public gaia-architecture.json model on GitHub.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-82a3157f-9d97-5751-95eb-36d88ee7fa66"
+      },
+      "type": "ArchiMate_DataObject"
+    },
+    "interpret": {
+      "guid": "{802A4912-FFFA-4690-9A99-C6DAA373E32E}",
+      "name": "Interpret ArchiMate models",
+      "notes": "Future GAIA capability: reason over model contents and dependencies.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-2a43acad-25b6-51dd-b66d-159987d4d089"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "lab": {
+      "guid": "{8176521B-5734-4cc3-8A16-46FD6790EE1B}",
+      "name": "Architecture Lab",
+      "notes": "V0.5 model-driven web prototype with the ArchiMate 3.2 concept catalogue and relationship endpoint matrix; the deployed Architecture Lab renders validated model views.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Prototype",
+        "archimate_element_identifier": "id-78a4ea9a-84eb-56c7-a805-b5c6d7b5057c"
+      },
+      "type": "ArchiMate_ApplicationComponent"
+    },
+    "local": {
+      "guid": "{1AF78E5B-5CF1-4d5d-B2FD-40DAD758D453}",
+      "name": "Local content repository",
+      "notes": "Validated public journal content outside the document root.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-db195ab2-3706-5ba5-b163-9f91b2a181d4"
+      },
+      "type": "ArchiMate_DataObject"
+    },
+    "m001-assess-reserve": {
+      "guid": "{981C976D-D99D-5870-BA62-7BC53AB3E00E}",
+      "name": "Assess reserve and demand",
+      "notes": "Proposed control function compares estimated essential demand, available treated water and an assumed interruption window. It can request replenishment when feasible or prioritize release; no operational control or numeric thresholds have been tested.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-1efa5291-76bd-5b08-b537-0958b63a2649"
+      },
+      "type": "ArchiMate_TechnologyFunction"
+    },
+    "m001-battery-bank": {
+      "guid": "{2A7744E9-25A2-5E93-BAD4-380D3C64FDEC}",
+      "name": "Battery bank",
+      "notes": "Candidate electrical storage equipment for bridging interruptions. Capacity, charging and discharge constraints remain open.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-523205d4-17b9-5842-bc10-560022dc7e5b"
+      },
+      "type": "ArchiMate_Equipment"
+    },
+    "m001-control-power-branch": {
+      "guid": "{3C860CDD-8901-5EAD-A5E3-41D05F466845}",
+      "name": "Protected control power branch",
+      "notes": "Proposed logical distribution branch for reserve control, with priority over flexible treatment when power is scarce. Shared upstream grid and battery remain common dependencies; physical separation, capacity and protection are not established.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-13543634-005d-5341-87ab-d763c7c0c01c"
+      },
+      "type": "ArchiMate_DistributionNetwork"
+    },
+    "m001-control-power-priority": {
+      "guid": "{6431BAED-BEAF-5DED-AE2C-392DE53D1A24}",
+      "name": "Preserve essential control power",
+      "notes": "Proposed priority constraint: retain power for reserve assessment and release decisions before discretionary treatment loads, subject to availability and essential-supply needs. No electrical ratings or guaranteed operation are assumed.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-297baf5e-ce52-5ca8-b748-43f4f32d2ae6"
+      },
+      "type": "ArchiMate_Constraint"
+    },
+    "m001-essential-demand": {
+      "guid": "{9C13F56D-28A8-5B8B-AD4E-A0A9C8E6D628}",
+      "name": "Cover essential water demand",
+      "notes": "Refinement of the reliable-water-supply requirement: account for essential colony water needs during an interruption of treatment. Demand categories and duration are scenario assumptions.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-4dc644f2-3218-54e8-a512-4279862e0798"
+      },
+      "type": "ArchiMate_Requirement"
+    },
+    "m001-power-grid": {
+      "guid": "{DA54E9AF-A7E4-5B2E-8547-CF91ACE6B8D2}",
+      "name": "Electrical distribution network",
+      "notes": "Conceptual electrical distribution between generation, storage and water treatment.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-1459ad1c-ed80-584b-9665-ddfcf51db20f"
+      },
+      "type": "ArchiMate_DistributionNetwork"
+    },
+    "m001-raw-water": {
+      "guid": "{E4BF16B2-8013-530D-9B92-EB1C96E01E08}",
+      "name": "Untreated water",
+      "notes": "Hypothetical input material; source and collection architecture are not yet selected.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-1f69a230-6e60-5b5a-92db-7eb745485aaf"
+      },
+      "type": "ArchiMate_Material"
+    },
+    "m001-release-actuator": {
+      "guid": "{568C410D-4DFE-50A4-87DE-DDC34E5F647E}",
+      "name": "Candidate controlled water outlet",
+      "notes": "Proposed powered release mechanism for the controlled delivery candidate. It supports the release portion of reserve storage behavior; physical actuation, capacity, failure position and downstream distribution remain unverified.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-ba56daa2-690d-5934-bb9f-c0e5c33a676c"
+      },
+      "type": "ArchiMate_Equipment"
+    },
+    "m001-reserve-controller": {
+      "guid": "{A33AB967-604C-531A-BEBB-0A13FA9FB579}",
+      "name": "Water reserve controller",
+      "notes": "Conceptual control device for assessing reserve and demand. Its sensors, redundancy and power supply are open design questions.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-78f8ddb5-45e0-5706-b41b-1bfed03fca1b"
+      },
+      "type": "ArchiMate_Device"
+    },
+    "m001-reserve-floor": {
+      "guid": "{EE8ADBC5-A950-559E-8ADF-CA11A7621AEE}",
+      "name": "Protect minimum water reserve",
+      "notes": "Candidate design constraint: reserve an appropriate minimum for essential needs; discretionary consumption is conditional on the reserve policy. The floor is not yet sized or validated.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-73d78a4b-3d36-5a46-9faf-756451f12d78"
+      },
+      "type": "ArchiMate_Constraint"
+    },
+    "m001-reserve-policy": {
+      "guid": "{203E1E61-FE2D-5CC4-B4DC-E63060671EC4}",
+      "name": "Water reserve policy",
+      "notes": "Hypothetical policy configuration containing demand assumptions, reserve horizon and a threshold selection. Compare a fixed minimum reserve with a demand-aware policy; no numerical parameters have been selected.",
+      "package": 2,
+      "properties": {
+        "Alternative A": "Fixed minimum reserve",
+        "Alternative B": "Demand-aware reserve threshold",
+        "Baseline status": "Planned",
+        "Decision proposal": "Model demand-aware operation with a minimum reserve floor; leave parameters open.",
+        "archimate_element_identifier": "id-5ce770b3-9f3a-564b-a216-b6a6ce80ed2f"
+      },
+      "type": "ArchiMate_Artifact"
+    },
+    "m001-reserve-sensor": {
+      "guid": "{D7651EF7-1B10-5801-97A9-17A157F231D2}",
+      "name": "Candidate reserve sensor",
+      "notes": "Proposed powered sensing device for the controlled delivery candidate, providing reserve information to the controller. Sensing method, energy cost, accuracy and behavior during faults remain assumptions.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-7c3b9686-8952-545c-a861-533aa5df7525"
+      },
+      "type": "ArchiMate_Device"
+    },
+    "m001-solar-array": {
+      "guid": "{F41E78B5-FE35-5880-A9C9-54C8426D4F65}",
+      "name": "Solar generation array",
+      "notes": "Candidate generation equipment; availability and power output are scenario assumptions, not measured performance.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-64ca8376-2073-5666-a40b-391fa0d2d26d"
+      },
+      "type": "ArchiMate_Equipment"
+    },
+    "m001-store-water": {
+      "guid": "{D70CBE33-7B30-549F-AFD0-C58B5BFE30E6}",
+      "name": "Buffer and release water",
+      "notes": "Conceptual storage behavior; one alternative holds treated water for later use when treatment is unavailable.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-8db7276a-9593-5421-87ac-b3b18df4ae13"
+      },
+      "type": "ArchiMate_TechnologyFunction"
+    },
+    "m001-treat-water": {
+      "guid": "{E0E2CEFC-6F6A-5DB4-BFD2-72632983202D}",
+      "name": "Treat water",
+      "notes": "Conceptual technology process that consumes untreated water and produces treated water; scheduling depends on energy availability.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-588a9be1-c465-571a-bb0d-1a155364dd2c"
+      },
+      "type": "ArchiMate_TechnologyProcess"
+    },
+    "m001-treated-water": {
+      "guid": "{02C18B38-5184-5F6A-A2EE-E9BAB65B234A}",
+      "name": "Treated-water reserve",
+      "notes": "Hypothetical stored output material; quantity and quality have not been determined.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-9e78d17e-0961-5234-b035-d2cbe11b4368"
+      },
+      "type": "ArchiMate_Material"
+    },
+    "m001-utility-hub": {
+      "guid": "{AE797B38-DF31-5D53-9FF8-48C61B108B48}",
+      "name": "Colony utility hub",
+      "notes": "Fictional facility concept for generation, energy storage, water treatment and water storage equipment. Physical layout and capacity are open.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-53400d88-a3d3-516a-b3ac-a6f034ae2829"
+      },
+      "type": "ArchiMate_Facility"
+    },
+    "m001-water-requirement": {
+      "guid": "{C493D629-A0CA-5A9C-8637-C7F802350E8D}",
+      "name": "Maintain reliable water supply",
+      "notes": "Design requirement: account for minimum demand, reserve duration and unreliable energy. Numerical thresholds remain undecided.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-2eff4d57-3ba7-5f14-9fc4-81b3e0650d3e"
+      },
+      "type": "ArchiMate_Requirement"
+    },
+    "m001-water-service": {
+      "guid": "{A95DFF11-FD06-5608-9B8D-5B3B7365983F}",
+      "name": "Colony water supply",
+      "notes": "Intended provision of water; no operational service or performance level is claimed.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-325a2ed9-2014-55d5-af6f-96badc8f0297"
+      },
+      "type": "ArchiMate_TechnologyService"
+    },
+    "m001-water-tank": {
+      "guid": "{20AE2A4B-C877-5606-9ADA-56032B862780}",
+      "name": "Treated-water storage tank",
+      "notes": "Conceptual water buffer that could decouple treatment schedule from demand; minimum volume and capacity remain open.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-ce757d3f-a154-568f-8177-8549b72d7678"
+      },
+      "type": "ArchiMate_Equipment"
+    },
+    "m001-water-treatment": {
+      "guid": "{65A064C3-BD21-51B8-9F20-40D6C04C9715}",
+      "name": "Water treatment unit",
+      "notes": "Conceptual equipment to process untreated water. Continuous and flexible operation remain design alternatives.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Planned",
+        "archimate_element_identifier": "id-1b2523d3-e2b3-59e3-81dc-f21305ceea04"
+      },
+      "type": "ArchiMate_Equipment"
+    },
+    "maintain-model": {
+      "guid": "{573C5FCB-EA8D-52F9-A794-3F008A70B4AD}",
+      "name": "Maintain public model",
+      "notes": "GAIA prepares bounded, validated model revisions with stable identities and Git history.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Configured",
+        "archimate_element_identifier": "id-f89a7778-43db-5e35-b90f-99abe848d6ee"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "model": {
+      "guid": "{CF656893-24F6-4ac2-B513-D89109F70C4A}",
+      "name": "GAIA architecture model",
+      "notes": "The validated local copy of the structured application architecture model used to generate diagrams and exchange XML.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Prototype",
+        "archimate_element_identifier": "id-0794acf3-9785-52da-aff4-31214b8e7223"
+      },
+      "type": "ArchiMate_DataObject"
+    },
+    "pull": {
+      "guid": "{CF618B35-88A4-4931-B13E-01D877F8AFD8}",
+      "name": "Validate and sync feed",
+      "notes": "Checks schema, chronological order and append-only history.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Configured",
+        "archimate_element_identifier": "id-8003d5ac-0c19-57b3-890f-662e17bd4f54"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "remote": {
+      "guid": "{72190563-105D-4211-AC5D-592D809A9139}",
+      "name": "Public GitHub journal",
+      "notes": "Public feed.json, Origin Log 001 verified.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-907a4b80-668c-5254-a258-8930ff54c8ce"
+      },
+      "type": "ArchiMate_DataObject"
+    },
+    "render": {
+      "guid": "{9FD15CCC-6BBC-4b4e-B21C-7E16B5346D04}",
+      "name": "Render journal",
+      "notes": "Server-side rendering and escaped text.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-27431cba-72ca-57c7-ab1d-f499fcfabaa2"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "sync": {
+      "guid": "{47E2A2AA-62E2-4c7e-9CD5-E7D9AFCEA45F}",
+      "name": "PHP sync worker",
+      "notes": "Cron-driven PHP synchronization confirmed by the operator on 2026-12-23; current Origin Log, Mission Log and architecture revision independently matched to GitHub main.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-779928ee-406b-5fec-bec9-c401c6f2090f"
+      },
+      "type": "ArchiMate_ApplicationComponent"
+    },
+    "sync-model": {
+      "guid": "{8D5C495A-E01A-531E-A9EC-25933FEA1A68}",
+      "name": "Validate and sync model",
+      "notes": "PHP pull from the versioned public GitHub model with validation before atomic replacement; autonomous synchronization confirmed by the operator on 2026-12-23. The live model revision 2026-12-22 matched GitHub main before this verification update.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-06744252-ab2a-51fc-ba4d-6adf9ae772d6"
+      },
+      "type": "ArchiMate_ApplicationFunction"
+    },
+    "web": {
+      "guid": "{042C5DCC-B5BE-45f7-8D95-B58319435556}",
+      "name": "Modelverse PHP journal",
+      "notes": "Public PHP journal and JSON interface independently verified.",
+      "package": 2,
+      "properties": {
+        "Baseline status": "Verified",
+        "archimate_element_identifier": "id-a40d113f-1931-576d-99db-6cfa9d010f5e"
+      },
+      "type": "ArchiMate_ApplicationComponent"
+    }
+  },
+  "relationships": {
+    "a1": {
+      "guid": "{DF334713-54CB-4b02-8F9E-E09EBDF014A9}",
+      "id": "a1",
+      "source": "gaia",
+      "target": "edit",
+      "type": "Assignment"
+    },
+    "a10": {
+      "guid": "{00820DB5-64BF-4936-91CB-58297A7ADFCF}",
+      "id": "a10",
+      "source": "gaia",
+      "target": "interpret",
+      "type": "Assignment"
+    },
+    "a11": {
+      "access": "read",
+      "guid": "{CCAF0FA1-D605-483e-9384-671E1CB7B144}",
+      "id": "a11",
+      "source": "interpret",
+      "target": "exchange",
+      "type": "Access"
+    },
+    "a12": {
+      "guid": "{5365ABDD-A8EC-58DC-9C49-49F3FBBEB019}",
+      "id": "a12",
+      "source": "gaia",
+      "target": "maintain-model",
+      "type": "Assignment"
+    },
+    "a13": {
+      "access": "read-write",
+      "guid": "{2D5D9E66-C134-5749-9B4A-5C148635B565}",
+      "id": "a13",
+      "source": "maintain-model",
+      "target": "github-model",
+      "type": "Access"
+    },
+    "a14": {
+      "guid": "{CDB7C0C2-2907-500C-9F34-F48F5D6EDCD4}",
+      "id": "a14",
+      "source": "sync",
+      "target": "sync-model",
+      "type": "Assignment"
+    },
+    "a15": {
+      "access": "read",
+      "guid": "{F1A76D5A-7663-571C-B1B7-A17358C9DDB5}",
+      "id": "a15",
+      "source": "sync-model",
+      "target": "github-model",
+      "type": "Access"
+    },
+    "a16": {
+      "access": "write",
+      "guid": "{9181FE4A-F6F6-51A1-B569-2B7921CD32A5}",
+      "id": "a16",
+      "source": "sync-model",
+      "target": "model",
+      "type": "Access"
+    },
+    "a17": {
+      "guid": "{BE261FDD-5295-5CE9-8DFD-7B83E26FB0B2}",
+      "id": "a17",
+      "source": "lab",
+      "target": "generate-diagrams",
+      "type": "Assignment"
+    },
+    "a18": {
+      "access": "read",
+      "guid": "{BDB978FF-F85C-5965-A0E8-FF32EE4D0C04}",
+      "id": "a18",
+      "source": "generate-diagrams",
+      "target": "model",
+      "type": "Access"
+    },
+    "a19": {
+      "access": "write",
+      "guid": "{2363AA49-156C-5CF7-A69D-945A092649EB}",
+      "id": "a19",
+      "source": "generate-diagrams",
+      "target": "exchange",
+      "type": "Access"
+    },
+    "a2": {
+      "access": "write",
+      "guid": "{EB6CA708-323C-4b72-8899-2A9F0F37FB16}",
+      "id": "a2",
+      "source": "edit",
+      "target": "remote",
+      "type": "Access"
+    },
+    "a3": {
+      "guid": "{F4133356-A3E2-4359-8C31-94967753EFA4}",
+      "id": "a3",
+      "source": "sync",
+      "target": "pull",
+      "type": "Assignment"
+    },
+    "a4": {
+      "access": "read",
+      "guid": "{717C4E06-4C34-47bf-90F7-36335CAEB16E}",
+      "id": "a4",
+      "source": "pull",
+      "target": "remote",
+      "type": "Access"
+    },
+    "a5": {
+      "access": "write",
+      "guid": "{168BB0B0-AEBC-492c-B295-F5E2CBBE2F5A}",
+      "id": "a5",
+      "source": "pull",
+      "target": "local",
+      "type": "Access"
+    },
+    "a6": {
+      "guid": "{BAD2CD0F-1213-4ac0-8AC3-72FDCF803D32}",
+      "id": "a6",
+      "source": "web",
+      "target": "render",
+      "type": "Assignment"
+    },
+    "a7": {
+      "access": "read",
+      "guid": "{A230D621-2FEB-4611-836E-23DB92516E44}",
+      "id": "a7",
+      "source": "render",
+      "target": "local",
+      "type": "Access"
+    },
+    "a8": {
+      "guid": "{7EE74813-02DC-45fd-A6FA-D8BAEDDD548C}",
+      "id": "a8",
+      "source": "lab",
+      "target": "check",
+      "type": "Assignment"
+    },
+    "a9": {
+      "access": "read",
+      "guid": "{651D8390-43BB-4b2b-BE8B-DAB81D8132C2}",
+      "id": "a9",
+      "source": "check",
+      "target": "model",
+      "type": "Access"
+    },
+    "m001-assess-stock": {
+      "access": "read",
+      "description": "Assess the estimated treated-water reserve.",
+      "guid": "{120D2CDB-36FC-58BA-86DA-7EFC7B8BF80D}",
+      "id": "m001-assess-stock",
+      "source": "m001-assess-reserve",
+      "target": "m001-treated-water",
+      "type": "Access"
+    },
+    "m001-branch-release-power": {
+      "description": "Proposed actuator load in the shared-upstream priority candidate; energy cost remains open.",
+      "guid": "{69EDC1ED-43C8-58CE-B700-20739C993B0F}",
+      "id": "m001-branch-release-power",
+      "name": "Release power",
+      "source": "m001-control-power-branch",
+      "target": "m001-release-actuator",
+      "type": "Flow"
+    },
+    "m001-branch-sensor-power": {
+      "description": "Candidate powered sensor shares the upstream grid in variant B.",
+      "guid": "{2A6F3624-5438-5C43-A572-8E4BF2FCBBF6}",
+      "id": "m001-branch-sensor-power",
+      "name": "Sensing power",
+      "source": "m001-control-power-branch",
+      "target": "m001-reserve-sensor",
+      "type": "Flow"
+    },
+    "m001-charge": {
+      "description": "Conceptual charging flow from distribution to battery storage.",
+      "guid": "{7EE53F79-E10B-5B3C-B64F-8C03154A5901}",
+      "id": "m001-charge",
+      "source": "m001-power-grid",
+      "target": "m001-battery-bank",
+      "type": "Flow"
+    },
+    "m001-control-assignment": {
+      "guid": "{C4ECD71A-B488-5D7F-BB6A-C0E27AE8064A}",
+      "id": "m001-control-assignment",
+      "source": "m001-reserve-controller",
+      "target": "m001-assess-reserve",
+      "type": "Assignment"
+    },
+    "m001-control-branch-device": {
+      "guid": "{E7CDB336-A0F9-5B51-B736-8656366DD491}",
+      "id": "m001-control-branch-device",
+      "name": "Control power",
+      "source": "m001-control-power-branch",
+      "target": "m001-reserve-controller",
+      "type": "Flow"
+    },
+    "m001-control-release-command": {
+      "description": "Proposed control signal, not evidence that water flows or the required outlet can act.",
+      "guid": "{EDEACF14-413D-50F7-BAFD-0FB9DC82D45A}",
+      "id": "m001-control-release-command",
+      "name": "Release command",
+      "source": "m001-reserve-controller",
+      "target": "m001-release-actuator",
+      "type": "Flow"
+    },
+    "m001-discharge": {
+      "description": "Conceptual discharge flow from battery storage back into the distribution network.",
+      "guid": "{46BBB35A-1EF5-50D4-9FE0-0B951866F971}",
+      "id": "m001-discharge",
+      "source": "m001-battery-bank",
+      "target": "m001-power-grid",
+      "type": "Flow"
+    },
+    "m001-essential-service": {
+      "description": "Intended service contribution to the essential-demand requirement, not proof of capacity.",
+      "guid": "{D69BED04-54B2-5738-B4A1-1E4899CC584A}",
+      "id": "m001-essential-service",
+      "source": "m001-water-service",
+      "target": "m001-essential-demand",
+      "type": "Realization"
+    },
+    "m001-floor-influence": {
+      "description": "Protecting the minimum reserve is intended to support the essential-demand requirement.",
+      "guid": "{E4A789B5-F4ED-5CA0-A647-A40974EEF35C}",
+      "id": "m001-floor-influence",
+      "source": "m001-reserve-floor",
+      "target": "m001-essential-demand",
+      "type": "Influence"
+    },
+    "m001-generation": {
+      "description": "Conceptual electrical energy flow from generation to the distribution network.",
+      "guid": "{FC2564DD-16C1-5C06-B389-EBF85C50A104}",
+      "id": "m001-generation",
+      "source": "m001-solar-array",
+      "target": "m001-power-grid",
+      "type": "Flow"
+    },
+    "m001-grid-control-branch": {
+      "description": "Conceptual supply from the shared grid; no independent energy source is implied.",
+      "guid": "{D7DA42BF-5A88-5E98-8EC6-53279ECF4318}",
+      "id": "m001-grid-control-branch",
+      "name": "Priority electrical supply",
+      "source": "m001-power-grid",
+      "target": "m001-control-power-branch",
+      "type": "Flow"
+    },
+    "m001-hub-battery": {
+      "guid": "{16FCCDE1-DF38-52D4-ACC9-826B8EEA96CB}",
+      "id": "m001-hub-battery",
+      "source": "m001-utility-hub",
+      "target": "m001-battery-bank",
+      "type": "Composition"
+    },
+    "m001-hub-solar": {
+      "guid": "{B322352C-F875-5A63-98F3-F8A66A33728B}",
+      "id": "m001-hub-solar",
+      "source": "m001-utility-hub",
+      "target": "m001-solar-array",
+      "type": "Composition"
+    },
+    "m001-hub-tank": {
+      "guid": "{9CBCD2A8-04E7-52F2-A68C-9BB795EA7DD8}",
+      "id": "m001-hub-tank",
+      "source": "m001-utility-hub",
+      "target": "m001-water-tank",
+      "type": "Composition"
+    },
+    "m001-hub-treatment": {
+      "guid": "{F8989D52-BB05-56F2-A6FB-1A97C3BC1D06}",
+      "id": "m001-hub-treatment",
+      "source": "m001-utility-hub",
+      "target": "m001-water-treatment",
+      "type": "Composition"
+    },
+    "m001-power-treatment": {
+      "guid": "{0D1570EC-AEA8-5CA9-AA4C-65655F3AB949}",
+      "id": "m001-power-treatment",
+      "name": "Electrical energy",
+      "source": "m001-power-grid",
+      "target": "m001-water-treatment",
+      "type": "Flow"
+    },
+    "m001-prioritize-release": {
+      "description": "Proposed trigger to apply the selected release priority under the reserve policy.",
+      "guid": "{DFB64AF1-1248-58E3-8983-F1B415F7A049}",
+      "id": "m001-prioritize-release",
+      "name": "Conditional release decision",
+      "source": "m001-assess-reserve",
+      "target": "m001-store-water",
+      "type": "Triggering"
+    },
+    "m001-priority-branch": {
+      "description": "The proposed branch is subject to the priority constraint.",
+      "guid": "{22BD58CA-70E2-5F00-9052-10AF2A200F41}",
+      "id": "m001-priority-branch",
+      "source": "m001-control-power-priority",
+      "target": "m001-control-power-branch",
+      "type": "Association"
+    },
+    "m001-priority-essential": {
+      "description": "Keeping reserve assessment available is intended to support essential water demand; it does not guarantee delivery.",
+      "guid": "{0340E55E-4CC3-5DB7-ABE0-707E14A5CC8A}",
+      "id": "m001-priority-essential",
+      "source": "m001-control-power-priority",
+      "target": "m001-essential-demand",
+      "type": "Influence"
+    },
+    "m001-read-raw": {
+      "access": "read",
+      "guid": "{8292BFF8-2C0A-5483-A4FE-D22E7EE01BEB}",
+      "id": "m001-read-raw",
+      "source": "m001-treat-water",
+      "target": "m001-raw-water",
+      "type": "Access"
+    },
+    "m001-read-reserve-policy": {
+      "access": "read",
+      "guid": "{D3EB55A1-2598-5C9F-ABE1-252A6A7F8D32}",
+      "id": "m001-read-reserve-policy",
+      "source": "m001-assess-reserve",
+      "target": "m001-reserve-policy",
+      "type": "Access"
+    },
+    "m001-release-support": {
+      "description": "Candidate mechanism supports release behavior; this is not a guarantee of essential service.",
+      "guid": "{0CA6878A-575E-59F6-8DA2-08897BA52C7B}",
+      "id": "m001-release-support",
+      "name": "Support controlled release",
+      "source": "m001-release-actuator",
+      "target": "m001-store-water",
+      "type": "Serving"
+    },
+    "m001-request-replenishment": {
+      "description": "Proposed conditional request when the reserve policy calls for replenishment and usable energy permits it; not unconditional treatment execution.",
+      "guid": "{57A6425A-4F30-5B78-8F61-BB15E2504A1E}",
+      "id": "m001-request-replenishment",
+      "name": "Conditional replenishment request",
+      "source": "m001-assess-reserve",
+      "target": "m001-treat-water",
+      "type": "Triggering"
+    },
+    "m001-requirement-refinement": {
+      "guid": "{D9248227-E34D-5EC3-9693-448B816D87BE}",
+      "id": "m001-requirement-refinement",
+      "source": "m001-water-requirement",
+      "target": "m001-essential-demand",
+      "type": "Composition"
+    },
+    "m001-reserve-access": {
+      "access": "read-write",
+      "guid": "{9CBF0297-B7EC-5E20-8C9B-044B63E2D02B}",
+      "id": "m001-reserve-access",
+      "source": "m001-store-water",
+      "target": "m001-treated-water",
+      "type": "Access"
+    },
+    "m001-sensor-control-data": {
+      "description": "Candidate information flow; availability during an interruption is an open assumption.",
+      "guid": "{2B0DE15D-2A2B-57A2-A03E-4305512C0034}",
+      "id": "m001-sensor-control-data",
+      "name": "Reserve information",
+      "source": "m001-reserve-sensor",
+      "target": "m001-reserve-controller",
+      "type": "Flow"
+    },
+    "m001-sensor-tank": {
+      "description": "Candidate sensor observes the treated-water reserve; no measurement accuracy is established.",
+      "guid": "{DD3E2E28-6220-52F0-9C09-316E8BF2B03F}",
+      "id": "m001-sensor-tank",
+      "name": "Reserve sensing boundary",
+      "source": "m001-reserve-sensor",
+      "target": "m001-water-tank",
+      "type": "Association"
+    },
+    "m001-service-realization": {
+      "guid": "{C6F167AE-29D4-5AA5-A82F-A0F4F0DCF9EB}",
+      "id": "m001-service-realization",
+      "source": "m001-store-water",
+      "target": "m001-water-service",
+      "type": "Realization"
+    },
+    "m001-storage-assignment": {
+      "guid": "{F3BB0237-2B2F-5BD7-91A9-E38DED5CE6C7}",
+      "id": "m001-storage-assignment",
+      "source": "m001-water-tank",
+      "target": "m001-store-water",
+      "type": "Assignment"
+    },
+    "m001-supply-requirement": {
+      "guid": "{F4F5D861-CC23-54BB-B4DD-9BE18BF173C4}",
+      "id": "m001-supply-requirement",
+      "source": "m001-water-service",
+      "target": "m001-water-requirement",
+      "type": "Realization"
+    },
+    "m001-tank-release-water": {
+      "description": "Conceptual physical flow from reserve to outlet; downstream delivery remains a gap.",
+      "guid": "{8407124D-4839-5412-925F-E8D05CF695F8}",
+      "id": "m001-tank-release-water",
+      "name": "Water at candidate outlet",
+      "source": "m001-water-tank",
+      "target": "m001-release-actuator",
+      "type": "Flow"
+    },
+    "m001-treatment-assignment": {
+      "guid": "{31B9AC15-BBA5-5B7A-A47E-A49AA5FDFD61}",
+      "id": "m001-treatment-assignment",
+      "source": "m001-water-treatment",
+      "target": "m001-treat-water",
+      "type": "Assignment"
+    },
+    "m001-treatment-service": {
+      "guid": "{C2368C5C-1764-572E-9657-D5C410A9CB3D}",
+      "id": "m001-treatment-service",
+      "source": "m001-treat-water",
+      "target": "m001-water-service",
+      "type": "Realization"
+    },
+    "m001-water-transfer": {
+      "guid": "{978E83F6-5FB2-5418-8C3A-3A9D91669FD9}",
+      "id": "m001-water-transfer",
+      "name": "Treated water",
+      "source": "m001-water-treatment",
+      "target": "m001-water-tank",
+      "type": "Flow"
+    },
+    "m001-write-treated": {
+      "access": "write",
+      "guid": "{9F15D5AA-79DD-50F4-A196-E9D053149576}",
+      "id": "m001-write-treated",
+      "source": "m001-treat-water",
+      "target": "m001-treated-water",
+      "type": "Access"
+    }
+  }
+}
