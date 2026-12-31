@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-25",
+  "revision": "2026-12-31",
   "standard": "ArchiMate 3.2",
   "title": "GAIA - Architecture and Mission 001 Studies",
   "elements": [
@@ -274,6 +274,181 @@
       "name": "Candidate controlled water outlet",
       "state": "Planned",
       "description": "Proposed powered release mechanism for the controlled delivery candidate. It supports the release portion of reserve storage behavior; physical actuation, capacity, failure position and downstream distribution remain unverified."
+    },
+    {
+      "id": "gov-owner",
+      "type": "BusinessRole",
+      "name": "Human decision authority",
+      "description": "Decides escalations and retains any reserved merge.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-author",
+      "type": "BusinessRole",
+      "name": "Proposal author",
+      "description": "Prepares the change and keeps corrections on its original proposal.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-reviewer",
+      "type": "BusinessRole",
+      "name": "Independent reviewer",
+      "description": "Evaluates the current evidence and identifies concrete findings.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-cycle",
+      "type": "BusinessProcess",
+      "name": "Review and release a proposal",
+      "description": "Coordinate one change from proposal through independently checked release.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-create",
+      "type": "BusinessProcess",
+      "name": "Prepare proposal",
+      "description": "Record intent, scope and evidence before asking for review.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-review",
+      "type": "BusinessProcess",
+      "name": "Review current revision",
+      "description": "Review the submitted version against its baseline.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-revise",
+      "type": "BusinessProcess",
+      "name": "Correct proposal",
+      "description": "Apply a verified finding to the same proposal and request another review.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-decide",
+      "type": "BusinessProcess",
+      "name": "Determine release authority",
+      "description": "Separate a review verdict from the right to merge.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-resolve",
+      "type": "BusinessProcess",
+      "name": "Resolve exceptions",
+      "description": "Refer unsupported cases, conflicting evidence and unresolved findings for a human decision.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-release",
+      "type": "BusinessProcess",
+      "name": "Merge approved revision",
+      "description": "Check the current revision and authority once more before accepting the change.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-publish",
+      "type": "BusinessProcess",
+      "name": "Verify publication",
+      "description": "Check the intended destination independently of the merge result.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-proposal",
+      "type": "BusinessObject",
+      "name": "Change proposal",
+      "description": "Business record for one proposal and its exact revision.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-report",
+      "type": "BusinessObject",
+      "name": "Independent review record",
+      "description": "Business record for one proposal and its exact revision.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-decision",
+      "type": "BusinessObject",
+      "name": "Release decision",
+      "description": "Business record for one proposal and its exact revision.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-checker",
+      "type": "ApplicationComponent",
+      "name": "Independent review agent",
+      "description": "Technical support for the reviewer role within supported content scopes.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-git",
+      "type": "ApplicationComponent",
+      "name": "GitHub",
+      "description": "Hosts change proposals and their review records.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-inspect",
+      "type": "ApplicationFunction",
+      "name": "Check a submitted change",
+      "description": "Check a submitted change.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-version",
+      "type": "ApplicationFunction",
+      "name": "Track proposal revisions",
+      "description": "Track proposal revisions.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-evidence",
+      "type": "ApplicationService",
+      "name": "Review evidence service",
+      "description": "Review evidence service supports the business process.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-tracking",
+      "type": "ApplicationService",
+      "name": "Change tracking service",
+      "description": "Change tracking service supports the business process.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-same",
+      "type": "Requirement",
+      "name": "Keep corrections on one proposal",
+      "description": "Keep corrections on one proposal.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-fresh",
+      "type": "Requirement",
+      "name": "Bind review to the current revision",
+      "description": "Bind review to the current revision.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-limit",
+      "type": "Requirement",
+      "name": "Limit autonomous revisions to two",
+      "description": "Limit autonomous revisions to two.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-human",
+      "type": "Requirement",
+      "name": "Honor the human merge reservation",
+      "description": "Honor the human merge reservation.",
+      "state": "Configured"
+    },
+    {
+      "id": "gov-safe",
+      "type": "Requirement",
+      "name": "Keep mandatory checks binding",
+      "description": "Keep mandatory checks binding.",
+      "state": "Configured"
     }
   ],
   "relationships": [
@@ -653,6 +828,246 @@
       "target": "m001-store-water",
       "name": "Support controlled release",
       "description": "Candidate mechanism supports release behavior; this is not a guarantee of essential service."
+    },
+    {
+      "id": "g-author-create",
+      "source": "gov-author",
+      "type": "Assignment",
+      "target": "gov-create"
+    },
+    {
+      "id": "g-author-revise",
+      "source": "gov-author",
+      "type": "Assignment",
+      "target": "gov-revise"
+    },
+    {
+      "id": "g-reviewer-review",
+      "source": "gov-reviewer",
+      "type": "Assignment",
+      "target": "gov-review"
+    },
+    {
+      "id": "g-owner-resolve",
+      "source": "gov-owner",
+      "type": "Assignment",
+      "target": "gov-resolve"
+    },
+    {
+      "id": "g-owner-release",
+      "source": "gov-owner",
+      "type": "Assignment",
+      "target": "gov-release"
+    },
+    {
+      "id": "g-create-review",
+      "source": "gov-create",
+      "type": "Triggering",
+      "target": "gov-review"
+    },
+    {
+      "id": "g-review-revise",
+      "source": "gov-review",
+      "type": "Triggering",
+      "target": "gov-revise"
+    },
+    {
+      "id": "g-revise-review",
+      "source": "gov-revise",
+      "type": "Triggering",
+      "target": "gov-review"
+    },
+    {
+      "id": "g-review-decide",
+      "source": "gov-review",
+      "type": "Triggering",
+      "target": "gov-decide"
+    },
+    {
+      "id": "g-decide-resolve",
+      "source": "gov-decide",
+      "type": "Triggering",
+      "target": "gov-resolve"
+    },
+    {
+      "id": "g-decide-release",
+      "source": "gov-decide",
+      "type": "Triggering",
+      "target": "gov-release"
+    },
+    {
+      "id": "g-release-publish",
+      "source": "gov-release",
+      "type": "Triggering",
+      "target": "gov-publish"
+    },
+    {
+      "id": "g-cycle-create",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-create"
+    },
+    {
+      "id": "g-cycle-review",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-review"
+    },
+    {
+      "id": "g-cycle-revise",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-revise"
+    },
+    {
+      "id": "g-cycle-decide",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-decide"
+    },
+    {
+      "id": "g-cycle-resolve",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-resolve"
+    },
+    {
+      "id": "g-cycle-release",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-release"
+    },
+    {
+      "id": "g-cycle-publish",
+      "source": "gov-cycle",
+      "type": "Composition",
+      "target": "gov-publish"
+    },
+    {
+      "id": "g-create-proposal",
+      "source": "gov-create",
+      "type": "Access",
+      "target": "gov-proposal",
+      "access": "write"
+    },
+    {
+      "id": "g-review-proposal",
+      "source": "gov-review",
+      "type": "Access",
+      "target": "gov-proposal",
+      "access": "read"
+    },
+    {
+      "id": "g-review-report",
+      "source": "gov-review",
+      "type": "Access",
+      "target": "gov-report",
+      "access": "write"
+    },
+    {
+      "id": "g-decide-report",
+      "source": "gov-decide",
+      "type": "Access",
+      "target": "gov-report",
+      "access": "read"
+    },
+    {
+      "id": "g-decide-decision",
+      "source": "gov-decide",
+      "type": "Access",
+      "target": "gov-decision",
+      "access": "write"
+    },
+    {
+      "id": "g-release-decision",
+      "source": "gov-release",
+      "type": "Access",
+      "target": "gov-decision",
+      "access": "read"
+    },
+    {
+      "id": "g-edit-create",
+      "source": "edit",
+      "type": "Serving",
+      "target": "gov-create"
+    },
+    {
+      "id": "g-checker-inspect",
+      "source": "gov-checker",
+      "type": "Assignment",
+      "target": "gov-inspect"
+    },
+    {
+      "id": "g-inspect-evidence",
+      "source": "gov-inspect",
+      "type": "Realization",
+      "target": "gov-evidence"
+    },
+    {
+      "id": "g-evidence-review",
+      "source": "gov-evidence",
+      "type": "Serving",
+      "target": "gov-review"
+    },
+    {
+      "id": "g-git-version",
+      "source": "gov-git",
+      "type": "Assignment",
+      "target": "gov-version"
+    },
+    {
+      "id": "g-version-tracking",
+      "source": "gov-version",
+      "type": "Realization",
+      "target": "gov-tracking"
+    },
+    {
+      "id": "g-tracking-revise",
+      "source": "gov-tracking",
+      "type": "Serving",
+      "target": "gov-revise"
+    },
+    {
+      "id": "g-pull-publish",
+      "source": "pull",
+      "type": "Serving",
+      "target": "gov-publish"
+    },
+    {
+      "id": "g-render-publish",
+      "source": "render",
+      "type": "Serving",
+      "target": "gov-publish"
+    },
+    {
+      "id": "g-revise-same",
+      "source": "gov-revise",
+      "type": "Realization",
+      "target": "gov-same"
+    },
+    {
+      "id": "g-review-fresh",
+      "source": "gov-review",
+      "type": "Realization",
+      "target": "gov-fresh"
+    },
+    {
+      "id": "g-revise-limit",
+      "source": "gov-revise",
+      "type": "Realization",
+      "target": "gov-limit"
+    },
+    {
+      "id": "g-decide-human",
+      "source": "gov-decide",
+      "type": "Realization",
+      "target": "gov-human"
+    },
+    {
+      "id": "g-release-safe",
+      "source": "gov-release",
+      "type": "Realization",
+      "target": "gov-safe"
     }
   ],
   "views": [
@@ -817,6 +1232,76 @@
         "m001-control-release-command",
         "m001-tank-release-water",
         "m001-release-support"
+      ]
+    },
+    {
+      "id": "gov-lifecycle",
+      "title": "One proposal, multiple reviews",
+      "description": "Responsibility and possible handoffs. Detailed conditions belong to the process and decision tables.",
+      "relationships": [
+        "g-author-create",
+        "g-author-revise",
+        "g-reviewer-review",
+        "g-owner-resolve",
+        "g-owner-release",
+        "g-create-review",
+        "g-review-revise",
+        "g-revise-review",
+        "g-review-decide",
+        "g-decide-resolve",
+        "g-decide-release",
+        "g-release-publish"
+      ]
+    },
+    {
+      "id": "gov-records",
+      "title": "Evidence for a release",
+      "description": "What gets written and what must be checked before release.",
+      "relationships": [
+        "g-cycle-create",
+        "g-cycle-review",
+        "g-cycle-revise",
+        "g-cycle-decide",
+        "g-cycle-resolve",
+        "g-cycle-release",
+        "g-cycle-publish",
+        "g-create-proposal",
+        "g-review-proposal",
+        "g-review-report",
+        "g-decide-report",
+        "g-decide-decision",
+        "g-release-decision"
+      ]
+    },
+    {
+      "id": "gov-support",
+      "title": "Applications behind the roles",
+      "description": "Services support business responsibilities. A service does not inherit authority.",
+      "relationships": [
+        "a1",
+        "a3",
+        "a6",
+        "g-edit-create",
+        "g-checker-inspect",
+        "g-inspect-evidence",
+        "g-evidence-review",
+        "g-git-version",
+        "g-version-tracking",
+        "g-tracking-revise",
+        "g-pull-publish",
+        "g-render-publish"
+      ]
+    },
+    {
+      "id": "gov-controls",
+      "title": "Release safeguards",
+      "description": "Each control has a business process responsible for satisfying it.",
+      "relationships": [
+        "g-revise-same",
+        "g-review-fresh",
+        "g-revise-limit",
+        "g-decide-human",
+        "g-release-safe"
       ]
     }
   ]
