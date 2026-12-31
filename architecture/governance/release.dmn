@@ -391,102 +391,99 @@
   <dmndi:DMNDI>
     <dmndi:DMNDiagram id="rules-di">
       <dmndi:DMNShape id="ds-Supported" dmnElementRef="Supported">
-        <dc:Bounds x="42" y="50" width="184" height="62"/>
+        <dc:Bounds x="204" y="180" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Current" dmnElementRef="Current">
-        <dc:Bounds x="42" y="156" width="184" height="62"/>
+        <dc:Bounds x="204" y="348" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Verdict" dmnElementRef="Verdict">
-        <dc:Bounds x="42" y="260" width="184" height="62"/>
+        <dc:Bounds x="204" y="516" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-CanCorrect" dmnElementRef="CanCorrect">
-        <dc:Bounds x="42" y="366" width="184" height="62"/>
+        <dc:Bounds x="204" y="684" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Rounds" dmnElementRef="Rounds">
-        <dc:Bounds x="42" y="470" width="184" height="62"/>
+        <dc:Bounds x="204" y="852" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Mandatory" dmnElementRef="Mandatory">
-        <dc:Bounds x="294" y="366" width="184" height="62"/>
+        <dc:Bounds x="600" y="684" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Reserved" dmnElementRef="Reserved">
-        <dc:Bounds x="294" y="470" width="184" height="62"/>
+        <dc:Bounds x="600" y="852" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-Delegated" dmnElementRef="Delegated">
-        <dc:Bounds x="294" y="576" width="184" height="62"/>
+        <dc:Bounds x="600" y="1020" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-ProvenPair" dmnElementRef="ProvenPair">
-        <dc:Bounds x="294" y="680" width="184" height="62"/>
+        <dc:Bounds x="600" y="1188" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-ReviewAction" dmnElementRef="ReviewAction">
-        <dc:Bounds x="294" y="260" width="184" height="62"/>
+        <dc:Bounds x="600" y="516" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNShape id="ds-ReleaseAuthority" dmnElementRef="ReleaseAuthority">
-        <dc:Bounds x="546" y="470" width="184" height="62"/>
+        <dc:Bounds x="1008" y="852" width="180" height="60"/>
       </dmndi:DMNShape>
       <dmndi:DMNEdge id="de-depends-Supported" dmnElementRef="depends-Supported">
-        <di:waypoint x="190" y="113"/>
-        <di:waypoint x="209" y="124"/>
-        <di:waypoint x="226" y="134"/>
-        <di:waypoint x="299" y="206"/>
-        <di:waypoint x="353" y="260"/>
+        <di:waypoint x="384" y="228"/>
+        <di:waypoint x="612" y="228"/>
+        <di:waypoint x="612" y="516"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Current" dmnElementRef="depends-Current">
-        <di:waypoint x="210" y="218"/>
-        <di:waypoint x="238" y="230"/>
-        <di:waypoint x="271" y="244"/>
-        <di:waypoint x="310" y="260"/>
+        <di:waypoint x="384" y="396"/>
+        <di:waypoint x="588" y="396"/>
+        <di:waypoint x="588" y="528"/>
+        <di:waypoint x="600" y="528"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Verdict" dmnElementRef="depends-Verdict">
-        <di:waypoint x="226" y="292"/>
-        <di:waypoint x="245" y="292"/>
-        <di:waypoint x="265" y="292"/>
-        <di:waypoint x="294" y="292"/>
+        <di:waypoint x="384" y="540"/>
+        <di:waypoint x="600" y="540"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-CanCorrect" dmnElementRef="depends-CanCorrect">
-        <di:waypoint x="210" y="365"/>
-        <di:waypoint x="238" y="353"/>
-        <di:waypoint x="271" y="339"/>
-        <di:waypoint x="310" y="323"/>
+        <di:waypoint x="384" y="696"/>
+        <di:waypoint x="588" y="696"/>
+        <di:waypoint x="588" y="564"/>
+        <di:waypoint x="600" y="564"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Rounds" dmnElementRef="depends-Rounds">
-        <di:waypoint x="189" y="470"/>
-        <di:waypoint x="209" y="459"/>
-        <di:waypoint x="226" y="448"/>
-        <di:waypoint x="294" y="344"/>
-        <di:waypoint x="306" y="337"/>
-        <di:waypoint x="330" y="323"/>
+        <di:waypoint x="384" y="864"/>
+        <di:waypoint x="396" y="864"/>
+        <di:waypoint x="396" y="756"/>
+        <di:waypoint x="192" y="756"/>
+        <di:waypoint x="192" y="588"/>
+        <di:waypoint x="576" y="588"/>
+        <di:waypoint x="576" y="552"/>
+        <di:waypoint x="600" y="552"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Mandatory" dmnElementRef="depends-Mandatory">
-        <di:waypoint x="462" y="428"/>
-        <di:waypoint x="490" y="440"/>
-        <di:waypoint x="523" y="454"/>
-        <di:waypoint x="562" y="470"/>
+        <di:waypoint x="780" y="732"/>
+        <di:waypoint x="996" y="732"/>
+        <di:waypoint x="996" y="864"/>
+        <di:waypoint x="1008" y="864"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Reserved" dmnElementRef="depends-Reserved">
-        <di:waypoint x="478" y="502"/>
-        <di:waypoint x="497" y="502"/>
-        <di:waypoint x="517" y="502"/>
-        <di:waypoint x="546" y="502"/>
+        <di:waypoint x="780" y="876"/>
+        <di:waypoint x="1008" y="876"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-Delegated" dmnElementRef="depends-Delegated">
-        <di:waypoint x="462" y="575"/>
-        <di:waypoint x="490" y="563"/>
-        <di:waypoint x="523" y="549"/>
-        <di:waypoint x="562" y="533"/>
+        <di:waypoint x="780" y="1032"/>
+        <di:waypoint x="996" y="1032"/>
+        <di:waypoint x="996" y="900"/>
+        <di:waypoint x="1008" y="900"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-ProvenPair" dmnElementRef="depends-ProvenPair">
-        <di:waypoint x="442" y="680"/>
-        <di:waypoint x="461" y="669"/>
-        <di:waypoint x="478" y="660"/>
-        <di:waypoint x="551" y="587"/>
-        <di:waypoint x="605" y="533"/>
+        <di:waypoint x="780" y="1200"/>
+        <di:waypoint x="792" y="1200"/>
+        <di:waypoint x="792" y="1092"/>
+        <di:waypoint x="588" y="1092"/>
+        <di:waypoint x="588" y="924"/>
+        <di:waypoint x="984" y="924"/>
+        <di:waypoint x="984" y="888"/>
+        <di:waypoint x="1008" y="888"/>
       </dmndi:DMNEdge>
       <dmndi:DMNEdge id="de-depends-ReviewAction" dmnElementRef="depends-ReviewAction">
-        <di:waypoint x="442" y="323"/>
-        <di:waypoint x="461" y="334"/>
-        <di:waypoint x="478" y="344"/>
-        <di:waypoint x="551" y="416"/>
-        <di:waypoint x="605" y="470"/>
+        <di:waypoint x="780" y="564"/>
+        <di:waypoint x="1020" y="564"/>
+        <di:waypoint x="1020" y="852"/>
       </dmndi:DMNEdge>
     </dmndi:DMNDiagram>
   </dmndi:DMNDI>
