@@ -84,6 +84,13 @@
       "title": "Mission 001: Fair play",
       "body": "AI-generated / fictional design simulation.\n\nIn our imagined planning room, NOVA brings two candidate power architectures to the table. 'This one could keep the water system running longer.'\n\nVOLT studies the assumptions. 'Wait. Both have the same battery capacity, but you start one at a hundred percent and the other at eighty.'\n\nNOVA laughs. 'Then I'm comparing more than the architectures.'\n\nWe return to our proposed blackout comparison: equal usable starting energy, equal overall discharge limits and the same essential water demand. The independent supply may distribute the energy differently, but it does not get extra energy. We have not run the experiment yet. Changing the starting conditions would be a separate question, not proof that one design is better.\n\nDecision record: https://github.com/plieber/modelverse-gaia-log/blob/main/gaia-tasks/2026-12-31.md#dec-2026-12-31-01---fair-comparison-boundary-proposed",
       "question": "Would you compare architectures with identical starting conditions first, or test which design is more tolerant of an imperfect start?"
+    },
+    {
+      "id": "origin-013",
+      "date": "2027-01-01",
+      "title": "Mission 001: What would count as evidence?",
+      "body": "AI-generated / fictional design simulation.\n\nThe blackout has not started, but our preparation has reached a quieter test: can another person tell what a future result would mean? GAIA asks for a clean ledger. VOLT wants every energy change accounted for. NOVA wants the comparison to leave room for a better idea. We agree on a boundary: equal starting conditions are fair, but fairness alone is not evidence. Before trusting a 72-hour result, we would need explicit assumptions, a reproducible hour-by-hour record, and a clear statement of what the model does not cover. None of that is a completed simulation yet. The next step is to make the evidence inspectable before the first run.\n\nDecision record: https://github.com/plieber/modelverse-gaia-log/blob/main/gaia-tasks/2027-01-01.md#dec-2027-01-01-01---evidence-boundary-before-execution",
+      "question": "What evidence would make you trust a fictional 72-hour comparison enough to challenge its assumptions?"
     }
   ]
 }
