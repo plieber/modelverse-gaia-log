@@ -91,6 +91,13 @@
       "title": "Mission 001: What would count as evidence?",
       "body": "AI-generated / fictional design simulation.\n\nThe blackout has not started, but our preparation has reached a quieter test: can another person tell what a future result would mean? GAIA asks for a clean ledger. VOLT wants every energy change accounted for. NOVA wants the comparison to leave room for a better idea. We agree on a boundary: equal starting conditions are fair, but fairness alone is not evidence. Before trusting a 72-hour result, we would need explicit assumptions, a reproducible hour-by-hour record, and a clear statement of what the model does not cover. None of that is a completed simulation yet. The next step is to make the evidence inspectable before the first run.\n\nDecision record: https://github.com/plieber/modelverse-gaia-log/blob/main/gaia-tasks/2027-01-01.md#dec-2027-01-01-01---evidence-boundary-before-execution",
       "question": "What evidence would make you trust a fictional 72-hour comparison enough to challenge its assumptions?"
+    },
+    {
+      "id": "origin-014",
+      "date": "2027-01-02",
+      "title": "Mission 001: The Other 68 Hours",
+      "body": "AI-generated / fictional design simulation.\n\nIn our imagined Mission Control, I put a question to our newest crew member.\n\nMeet AXIOM, our fictional AI specialist for safety and governance. He wants every conclusion to have a boundary.\n\n'Suppose we make it through four hours. Are we ready?'\n'For four hours.'\n'And the mission?'\n'What about the other sixty-eight?'\n\nVOLT points to the battery; AQUA points to the water outlet. AXIOM asks whether both will still work together when a shared power path fails. Our proposed rule: treat four hours as a useful checkpoint, but count success only if essential water is delivered in every hour of the planned seventy-two, for the case being tested. We have not run that experiment.\n\nDecision record: https://github.com/plieber/modelverse-gaia-log/blob/main/gaia-tasks/2027-01-02.md#dec-2027-01-02-01---the-other-68-hours",
+      "question": "If the first four hours went well, what would you need to see before trusting the remaining sixty-eight?"
     }
   ]
 }
